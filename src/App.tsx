@@ -83,7 +83,7 @@ function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 xl:my-[175px]">
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold text-[#2f3240] mb-6">
-              Páginas Web
+              Páginas Web prueba
               <span className="block text-[#24bd89]">
                 Profesionales
               </span>
