@@ -1,0 +1,134 @@
+import type React from 'react';
+import { useState } from 'react';
+
+const Navigation: React.FC = () => {
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+    const toggleMenu = () => {
+        setIsMenuOpen(!isMenuOpen);
+    };
+
+    const closeMenu = () => {
+        setIsMenuOpen(false);
+    };
+
+    return (
+        <nav className="bg-white shadow-lg fixed w-full z-50">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="flex justify-between h-16">
+                    {/* Logo */}
+                    <div className="flex items-center">
+                        <h1 className="text-2xl font-bold text-[#2f3240]">
+                            WebCreator Pro
+                        </h1>
+                    </div>
+
+                    {/* Desktop Menu */}
+                    <div className="hidden md:flex items-center space-x-6">
+                        <a href="#inicio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Inicio</a>
+                        <a href="#sobre-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Nosotros</a>
+                        <a href="#por-que-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">¿Por qué?</a>
+                        <a href="#servicios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Servicios</a>
+                        <a href="#planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Planes</a>
+                        <a href="#portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Portafolio</a>
+                        <a href="#contacto" className="bg-[#24bd89] text-white px-6 py-2 rounded-full hover:shadow-lg transition-all">
+                            Contactar
+                        </a>
+                    </div>
+
+                    {/* Mobile Menu Button */}
+                    <div className="md:hidden flex items-center">
+                        <button
+                            onClick={toggleMenu}
+                            className="text-[#2f3240] hover:text-[#24bd89] focus:outline-none focus:text-[#24bd89] transition-colors"
+                            aria-label="Toggle menu"
+                        >
+                            <svg
+                                className="h-6 w-6"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor"
+                            >
+                                {isMenuOpen ? (
+                                    <path
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                        strokeWidth={2}
+                                        d="M6 18L18 6M6 6l12 12"
+                                    />
+                                ) : (
+                                    <path
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                        strokeWidth={2}
+                                        d="M4 6h16M4 12h16M4 18h16"
+                                    />
+                                )}
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                {/* Mobile Menu */}
+                <div className={`md:hidden transition-all duration-300 ease-in-out ${isMenuOpen
+                        ? 'max-h-96 opacity-100'
+                        : 'max-h-0 opacity-0'
+                    } overflow-hidden`}>
+                    <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t border-gray-200">
+                        <a
+                            href="#inicio"
+                            onClick={closeMenu}
+                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                        >
+                            Inicio
+                        </a>
+                        <a
+                            href="#sobre-nosotros"
+                            onClick={closeMenu}
+                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                        >
+                            Nosotros
+                        </a>
+                        <a
+                            href="#por-que-nosotros"
+                            onClick={closeMenu}
+                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                        >
+                            ¿Por qué?
+                        </a>
+                        <a
+                            href="#servicios"
+                            onClick={closeMenu}
+                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                        >
+                            Servicios
+                        </a>
+                        <a
+                            href="#planes"
+                            onClick={closeMenu}
+                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                        >
+                            Planes
+                        </a>
+                        <a
+                            href="#portafolio"
+                            onClick={closeMenu}
+                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                        >
+                            Portafolio
+                        </a>
+                        <a
+                            href="#contacto"
+                            onClick={closeMenu}
+                            className="block mx-3 mt-3 mb-2 px-4 py-2 bg-[#24bd89] text-white text-center rounded-full hover:bg-[#1fa876] hover:shadow-lg transition-all"
+                        >
+                            Contactar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    );
+};
+
+export default Navigation;
