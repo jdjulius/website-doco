@@ -27,7 +27,7 @@ const Navigation: React.FC = () => {
                     <div className="hidden md:flex items-center space-x-6">
                         <a href="#inicio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Inicio</a>
                         <a href="#sobre-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Nosotros</a>
-                        <a href="#por-que-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">¿Por qué?</a>
+                        <a href="#por-que-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Beneficios</a>
                         <a href="#servicios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Servicios</a>
                         <a href="#planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Planes</a>
                         <a href="#portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Portafolio</a>
@@ -71,8 +71,8 @@ const Navigation: React.FC = () => {
 
                 {/* Mobile Menu */}
                 <div className={`md:hidden transition-all duration-300 ease-in-out ${isMenuOpen
-                        ? 'max-h-96 opacity-100'
-                        : 'max-h-0 opacity-0'
+                    ? 'max-h-96 opacity-100'
+                    : 'max-h-0 opacity-0'
                     } overflow-hidden`}>
                     <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t border-gray-200">
                         <a
