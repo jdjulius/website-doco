@@ -29,9 +29,3 @@ jobs:
           protocol: ftps
           port: 21
           timeout: 60000
-      - name: Clear cache
-        run: |
-          curl -X POST https://qualyzer.com/clear-cache \
-          -u ${{ secrets.CPANEL_USERNAME }}:${{ secrets.CPANEL_PASSWORD }} \
-          -H "Content-Type: application/json" \
-          -d '{"action": "clear"}'

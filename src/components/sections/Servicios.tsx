@@ -5,50 +5,53 @@ const Servicios: React.FC = () => {
         {
             title: "Diseño Web",
             description: "Diseños modernos y atractivos que convierten visitantes en clientes",
-            icon: "🎨"
+            icon: "fi fi-ss-palette"
         },
         {
             title: "Desarrollo Frontend",
             description: "Interfaces interactivas con las últimas tecnologías web",
-            icon: "💻"
+            icon: "fi fi-ss-laptop"
         },
         {
             title: "E-commerce",
             description: "Tiendas online completas con sistemas de pago integrados",
-            icon: "🛒"
+            icon: "fi fi-ss-shopping-cart"
         },
         {
             title: "SEO Optimización",
             description: "Optimización para motores de búsqueda y mayor visibilidad",
-            icon: "📈"
+            icon: "fi fi-ss-search"
         },
         {
             title: "Hosting & Dominio",
             description: "Hosting confiable y gestión completa de dominios",
-            icon: "🌐"
+            icon: "fi fi-ss-globe"
         },
         {
             title: "Mantenimiento",
             description: "Soporte técnico continuo y actualizaciones regulares",
-            icon: "🔧"
+            icon: "fi fi-ss-settings"
         }
     ];
 
     return (
         <section id="servicios" className="py-20 bg-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="text-center mb-16">
-                    <h2 className="text-3xl md:text-4xl font-bold text-[#2f3240] mb-4">Nuestros Servicios</h2>
-                    <p className="text-xl text-[#2f3240] max-w-3xl mx-auto">
-                        Ofrecemos una gama completa de servicios digitales para hacer crecer tu presencia online
-                    </p>
-                </div>
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">                <div className="text-center mb-16">
+                <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                    <span className="text-gray-900">Nuestros</span>
+                    <span className="block text-[#24bd89]">Servicios</span>
+                </h2>
+                <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ofrecemos una gama completa de servicios digitales para hacer crecer tu presencia online
+                </p>
+            </div><div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
                     {services.map((service) => (
-                        <div key={service.title} className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
-                            <div className="text-4xl mb-4">{service.icon}</div>
-                            <h3 className="text-xl font-semibold mb-3 text-[#2f3240]">{service.title}</h3>
-                            <p className="text-[#2f3240]">{service.description}</p>
+                        <div key={service.title} className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow max-w-sm w-full">
+                            <div className="mb-4 text-center">
+                                <i className={`${service.icon} text-4xl text-[#24bd89]`}></i>
+                            </div>
+                            <h3 className="text-xl font-semibold mb-3 text-[#2f3240] text-center">{service.title}</h3>
+                            <p className="text-[#2f3240] text-center">{service.description}</p>
                         </div>
                     ))}
                 </div>

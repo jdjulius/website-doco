@@ -7,13 +7,15 @@ interface PlanesProps {
 const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
     return (
         <section id="planes" className="py-20 bg-[#2f3240]">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="text-center mb-16">
-                    <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Planes de Páginas Web</h2>
-                    <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-                        Elige el plan perfecto para tu negocio. Todos incluyen diseño profesional y hosting
-                    </p>
-                </div>
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">                <div className="text-center mb-16">
+                <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                    <span className="text-white">Planes de</span>
+                    <span className="block text-[#24bd89]">Páginas Web</span>
+                </h2>
+                <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Elige el plan perfecto para tu negocio. Todos incluyen diseño profesional y hosting
+                </p>
+            </div>
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
                     {/* Plan Básico */}
                     <div className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-[#24bd89] transition-colors">

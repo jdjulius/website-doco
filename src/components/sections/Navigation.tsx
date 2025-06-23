@@ -26,8 +26,7 @@ const Navigation: React.FC = () => {
                     {/* Desktop Menu */}
                     <div className="hidden md:flex items-center space-x-6">
                         <a href="#inicio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Inicio</a>
-                        <a href="#sobre-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Nosotros</a>
-                        <a href="#por-que-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Beneficios</a>
+                        <a href="#por-que-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Nosotros</a>
                         <a href="#servicios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Servicios</a>
                         <a href="#planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Planes</a>
                         <a href="#portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Portafolio</a>
@@ -83,18 +82,11 @@ const Navigation: React.FC = () => {
                             Inicio
                         </a>
                         <a
-                            href="#sobre-nosotros"
-                            onClick={closeMenu}
-                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
-                        >
-                            Nosotros
-                        </a>
-                        <a
                             href="#por-que-nosotros"
                             onClick={closeMenu}
                             className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
                         >
-                            ¿Por qué?
+                            Nosotros
                         </a>
                         <a
                             href="#servicios"

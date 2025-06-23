@@ -6,8 +6,9 @@ import Navigation from './components/sections/Navigation';
 import HeroSection from './components/sections/HeroSection';
 import SobreNosotros from './components/sections/SobreNosotros';
 import PorQueTrabajarConNosotros from './components/sections/PorQueTrabajarConNosotros';
+import NuestroProceso from './components/sections/NuestroProceso';
 import Partners from './components/sections/Partners';
-import Tecnologias from './components/sections/Tecnologias';
+import Tecnologias from './components/sections/TecnologiasNew';
 import Servicios from './components/sections/Servicios';
 import Planes from './components/sections/Planes';
 import Portafolio from './components/sections/Portafolio';
@@ -70,10 +71,13 @@ function App() {
       <HeroSection />
       {/* <SobreNosotros /> */}
       <PorQueTrabajarConNosotros />
+      <NuestroProceso />
       <Servicios />
-      <Partners />
-      <Tecnologias />
+
       <Planes handlePlanSelection={handlePlanSelection} />
+
+      <Tecnologias />
+      <Partners />
       <Portafolio />
       <Contacto
         formData={formData}
