@@ -21,22 +21,32 @@ const Contacto: React.FC<ContactoProps> = ({
     handleInputChange,
     handleSubmit
 }) => {
-    return (
-        <section id="contacto" className="py-20 bg-[#2f3240]">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">                <div className="text-center mb-16">
-                <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                    <span className="text-white">Hablemos de tu</span>
-                    <span className="block text-[#24bd89]">Proyecto</span>
-                </h2>
-                <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-                    ¿Listo para llevar tu negocio al siguiente nivel? Contáctanos y recibe una cotización personalizada
-                </p>
+    return (<section id="contacto" className="py-20 bg-gradient-to-br from-gray-50 to-gray-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            {/* Decoración de fondo */}
+            <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                <div className="absolute -top-40 -right-40 w-80 h-80 bg-[#24bd89] rounded-full opacity-5"></div>
+                <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-[#24bd89] rounded-full opacity-5"></div>
             </div>
 
+            <div className="relative z-10">
+                <div className="text-center mb-16">
+                    <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                        <span className="text-[#2f3240]">Hablemos de tu</span>
+                        <span className="block text-[#24bd89]">Proyecto</span>
+                    </h2>
+                    <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                        ¿Listo para llevar tu negocio al siguiente nivel? Contáctanos y recibe una cotización personalizada
+                    </p>
+                    <div className="w-24 h-1 bg-[#24bd89] mx-auto mt-6 rounded-full"></div>
+                </div>
+
                 <div className="grid lg:grid-cols-2 gap-12">
-                    {/* Formulario de Contacto */}
-                    <div className="bg-white p-8 rounded-xl">
-                        <h3 className="text-2xl font-bold text-[#2f3240] mb-6">Envíanos un mensaje</h3>
+                    {/* Formulario de Contacto */}                    <div className="bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                        <h3 className="text-2xl font-bold text-[#2f3240] mb-6 flex items-center">
+                            <i className="fi fi-ss-envelope mr-3 text-[#24bd89]"></i>
+                            Envíanos un mensaje
+                        </h3>
 
                         {submitMessage && (
                             <div className="mb-6 p-4 bg-green-100 border border-green-400 text-green-700 rounded-lg">
@@ -146,80 +156,85 @@ const Contacto: React.FC<ContactoProps> = ({
                         </form>
                     </div>
 
-                    {/* Información de Contacto */}
-                    <div className="space-y-8">
-                        <div>
-                            <h3 className="text-2xl font-bold text-white mb-6">Información de Contacto</h3>
+                    {/* Información de Contacto */}                    <div className="space-y-8">
+                        <div className="bg-[#2f3240] p-8 rounded-xl shadow-lg border border-gray-700">
+                            <h3 className="text-2xl font-bold text-white mb-6 flex items-center">
+                                <i className="fi fi-ss-phone-call mr-3 text-[#24bd89]"></i>
+                                Información de Contacto
+                            </h3>
                             <p className="text-gray-300 mb-8">
                                 Estamos aquí para ayudarte a crear la página web perfecta para tu negocio.
                                 Contáctanos por cualquiera de estos medios:
                             </p>
-                        </div>
 
-                        <div className="space-y-6">
-                            <div className="flex items-start space-x-4">
-                                <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0">
-                                    <span className="text-white text-xl">📧</span>
+                            <div className="space-y-6">
+                                <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transition-colors">
+                                    <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <i className="fi fi-ss-envelope text-white text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h4 className="text-lg font-semibold text-white">Email</h4>
+                                        <p className="text-gray-300">info@qualyzer.com</p>
+                                        <p className="text-gray-300">ventas@qualyzer.com</p>
+                                    </div>
                                 </div>
-                                <div>
-                                    <h4 className="text-lg font-semibold text-white">Email</h4>
-                                    <p className="text-gray-300">info@webcreatorpro.com</p>
-                                    <p className="text-gray-300">ventas@webcreatorpro.com</p>
+
+                                <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transition-colors">
+                                    <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <i className="fi fi-ss-phone-call text-white text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h4 className="text-lg font-semibold text-white">Teléfono</h4>
+                                        <p className="text-gray-300">+502 1234-5678</p>
+                                        <p className="text-gray-300">WhatsApp: +502 9876-5432</p>
+                                    </div>
                                 </div>
+
+                                <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transition-colors">
+                                    <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <i className="fi fi-ss-marker text-white text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h4 className="text-lg font-semibold text-white">Ubicación</h4>
+                                        <p className="text-gray-300">Ciudad de Guatemala</p>
+                                        <p className="text-gray-300">Guatemala, CA</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transition-colors">
+                                    <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <i className="fi fi-ss-clock text-white text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h4 className="text-lg font-semibold text-white">Horario</h4>
+                                        <p className="text-gray-300">Lun - Vie: 8:00 AM - 6:00 PM</p>
+                                        <p className="text-gray-300">Sab: 9:00 AM - 2:00 PM</p>
+                                    </div>                                </div>
+                            </div>                            {/* Línea separadora */}
+                            <div className="my-8 border-t border-gray-600"></div>
+
+                            {/* Call to Action integrado con fondo verde */}
+                            <div className="bg-[#24bd89] p-6 rounded-lg text-center">
+                                <h4 className="text-xl font-bold text-white mb-4">
+                                    ¿Necesitas ayuda inmediata?
+                                </h4>
+                                <p className="text-green-100 mb-6">
+                                    Nuestro equipo está listo para atenderte. ¡Contáctanos ahora mismo!
+                                </p>
+                                <a
+                                    href="https://wa.me/50212345678"
+                                    className="inline-flex items-center bg-white text-[#24bd89] px-6 py-3 rounded-lg font-semibold hover:bg-green-50 transition-colors"
+                                >
+                                    <i className="fi fi-brands-whatsapp mr-2 text-lg"></i>
+                                    Chatear por WhatsApp
+                                </a>
                             </div>
-
-                            <div className="flex items-start space-x-4">
-                                <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0">
-                                    <span className="text-white text-xl">📱</span>
-                                </div>
-                                <div>
-                                    <h4 className="text-lg font-semibold text-white">Teléfono</h4>
-                                    <p className="text-gray-300">+1 (555) 123-4567</p>
-                                    <p className="text-gray-300">WhatsApp: +1 (555) 987-6543</p>
-                                </div>
-                            </div>
-
-                            <div className="flex items-start space-x-4">
-                                <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0">
-                                    <span className="text-white text-xl">📍</span>
-                                </div>
-                                <div>
-                                    <h4 className="text-lg font-semibold text-white">Ubicación</h4>
-                                    <p className="text-gray-300">123 Web Street</p>
-                                    <p className="text-gray-300">Digital City, DC 12345</p>
-                                </div>
-                            </div>
-
-                            <div className="flex items-start space-x-4">
-                                <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0">
-                                    <span className="text-white text-xl">⏰</span>
-                                </div>
-                                <div>
-                                    <h4 className="text-lg font-semibold text-white">Horarios</h4>
-                                    <p className="text-gray-300">Lunes - Viernes: 9:00 AM - 6:00 PM</p>
-                                    <p className="text-gray-300">Sábados: 10:00 AM - 2:00 PM</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        {/* Call to Action adicional */}
-                        <div className="bg-[#24bd89] p-6 rounded-xl text-white">
-                            <h4 className="text-xl font-bold mb-2">¿Necesitas una cotización rápida?</h4>
-                            <p className="mb-4 opacity-90">
-                                Llámanos directamente y recibe una cotización personalizada en minutos.
-                            </p>
-                            <a
-                                href="tel:+15551234567"
-                                className="inline-flex items-center bg-white text-[#24bd89] px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
-                            >
-                                <span className="mr-2">📞</span>
-                                Llamar Ahora
-                            </a>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
     );
 };
 
