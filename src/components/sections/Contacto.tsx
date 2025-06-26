@@ -23,13 +23,7 @@ const Contacto: React.FC<ContactoProps> = ({
 }) => {
     return (<section id="contacto" className="py-20 bg-gradient-to-br from-gray-50 to-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            {/* Decoración de fondo */}
-            <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                <div className="absolute -top-40 -right-40 w-80 h-80 bg-[#24bd89] rounded-full opacity-5"></div>
-                <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-[#24bd89] rounded-full opacity-5"></div>
-            </div>
-
-            <div className="relative z-10">
+            <div>
                 <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-4xl font-bold mb-4">
                         <span className="text-[#2f3240]">Hablemos de tu</span>
@@ -230,8 +224,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                 </a>
                             </div>
                         </div>
-                    </div>
-                </div>
+                    </div>                </div>
             </div>
         </div>
     </section>

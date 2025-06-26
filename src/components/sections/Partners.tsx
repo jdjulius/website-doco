@@ -17,18 +17,18 @@ const Partners: React.FC = () => {
     ];
 
     // Duplicamos los partners para crear el efecto infinito
-    const duplicatedPartners = [...partners, ...partners];    return (
+    const duplicatedPartners = [...partners, ...partners]; return (
         <section id="partners" className="py-16 pb-32 bg-[#2f3240]">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-12">
-                <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                    <span className="text-white">Aliados</span>
-                    <span className="block text-[#24bd89]">Asociados</span>
-                </h2>
-                <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-                    Trabajamos con las mejores tecnologías y plataformas del mercado
-                </p>
-            </div>
+                    <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                        <span className="text-white">Aliados</span>
+                        <span className="block text-[#24bd89]">Asociados</span>
+                    </h2>
+                    <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+                        Trabajamos con las mejores tecnologías y plataformas del mercado
+                    </p>
+                </div>
 
                 {/* Carrusel de partners */}
                 <div className="overflow-hidden">
