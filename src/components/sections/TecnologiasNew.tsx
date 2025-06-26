@@ -2,70 +2,28 @@ import type React from 'react';
 import { useState } from 'react';
 
 const Tecnologias: React.FC = () => {
-    const [hoveredTech, setHoveredTech] = useState<number | null>(null); const technologies = [
-        // Frontend Technologies (Primer anillo)
-        {
-            name: "React",
-            icon: "fi fi-ss-rocket",
-            description: "Interfaces modernas y dinámicas"
-        },
-        {
-            name: "Next.js",
-            icon: "fi fi-ss-globe",
-            description: "Aplicaciones web de alto rendimiento"
-        },
-        {
-            name: "JavaScript",
-            icon: "fi fi-ss-settings",
-            description: "Funcionalidad interactiva"
-        },
-        {
-            name: "Tailwind",
-            icon: "fi fi-ss-brush",
-            description: "Estilos modernos y responsive"
-        },
-        {
-            name: "Figma",
-            icon: "fi fi-ss-palette",
-            description: "Diseño colaborativo profesional"
-        },
+    const [hoveredTech, setHoveredTech] = useState<number | null>(null);    const technologies = [
         {
             name: "WordPress",
             icon: "fi fi-ss-document",
-            description: "CMS flexible y potente"
-        },
-        // Backend & Infrastructure (Segundo anillo)
-        {
-            name: "PHP",
-            icon: "fi fi-ss-terminal",
-            description: "Backend robusto y confiable"
+            description: "CMS flexible y potente para sitios web profesionales"
         },
         {
-            name: "Laravel",
-            icon: "fi fi-ss-layers",
-            description: "Framework PHP elegante"
-        },
-        {
-            name: "Node.js",
-            icon: "fi fi-ss-database",
-            description: "Desarrollo full-stack"
-        },
-        {
-            name: "MySQL",
-            icon: "fi fi-ss-archive",
-            description: "Gestión eficiente de datos"
-        },
-        {
-            name: "Git",
-            icon: "fi fi-ss-source-data",
-            description: "Control de versiones profesional"
+            name: "WooCommerce",
+            icon: "fi fi-ss-shopping-cart",
+            description: "Plataforma de e-commerce completa y personalizable"
         },
         {
             name: "Shopify",
-            icon: "fi fi-ss-shopping-cart",
-            description: "E-commerce escalable"
+            icon: "fi fi-ss-shop",
+            description: "Tiendas online escalables y profesionales"
+        },
+        {
+            name: "Desarrollo a Medida",
+            icon: "fi fi-ss-settings",
+            description: "Soluciones personalizadas para tus necesidades específicas"
         }
-    ]; return (
+    ];return (
         <section id="tecnologias" className="relative py-20 bg-gradient-to-b from-white via-gray-50 to-white overflow-hidden">
             {/* Efectos de fondo modernos */}
             <div className="absolute inset-0">
@@ -103,12 +61,11 @@ const Tecnologias: React.FC = () => {
                 {/* Layout de cards flotantes */}
                 <div className="relative">
                     {/* Cards principales en layout masonry */}
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-12">
+                    <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 mb-12">
                         {technologies.map((tech, index) => (
                             <div
-                                key={tech.name}
-                                className={`
-                                    group relative bg-white rounded-3xl p-6 shadow-lg hover:shadow-2xl 
+                                key={tech.name}                                className={`
+                                    group relative bg-white rounded-3xl p-3 sm:p-4 lg:p-6 shadow-lg hover:shadow-2xl 
                                     transition-all duration-500 cursor-pointer border border-gray-100
                                     ${index % 3 === 0 ? 'transform hover:-translate-y-2' : ''}
                                     ${index % 3 === 1 ? 'transform hover:translate-y-1 hover:-translate-x-1' : ''}
@@ -117,7 +74,7 @@ const Tecnologias: React.FC = () => {
                                 `}
                                 style={{
                                     animationDelay: `${index * 0.1}s`,
-                                    minHeight: index % 4 === 0 ? '200px' : index % 4 === 1 ? '180px' : '160px'
+                                    minHeight: index % 4 === 0 ? '160px' : index % 4 === 1 ? '140px' : '120px'
                                 }}
                                 onMouseEnter={() => setHoveredTech(index)}
                                 onMouseLeave={() => setHoveredTech(null)}
@@ -133,10 +90,9 @@ const Tecnologias: React.FC = () => {
 
                                 {/* Contenido de la card */}
                                 <div className="relative z-10">
-                                    {/* Icono con efecto flotante */}
-                                    <div className="mb-4 relative">
+                                    {/* Icono con efecto flotante */}                                    <div className="mb-3 sm:mb-4 relative">
                                         <div className={`
-                                            w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-gray-50 to-gray-100
+                                            w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 mx-auto rounded-2xl bg-gradient-to-br from-gray-50 to-gray-100
                                             flex items-center justify-center transition-all duration-500
                                             ${hoveredTech === index
                                                 ? 'transform scale-110 bg-gradient-to-br from-[#24bd89] to-[#1fa876] shadow-lg shadow-[#24bd89]/25'
@@ -144,7 +100,7 @@ const Tecnologias: React.FC = () => {
                                             }
                                         `}>
                                             <i className={`
-                                                ${tech.icon} text-2xl transition-colors duration-300
+                                                ${tech.icon} text-lg sm:text-xl lg:text-2xl transition-colors duration-300
                                                 ${hoveredTech === index ? 'text-white' : 'text-gray-600 group-hover:text-[#24bd89]'}
                                             `}></i>
                                         </div>
@@ -156,9 +112,8 @@ const Tecnologias: React.FC = () => {
                                         `}></div>
                                     </div>
 
-                                    {/* Nombre de la tecnología */}
-                                    <h3 className={`
-                                        text-lg font-bold mb-2 text-center transition-colors duration-300
+                                    {/* Nombre de la tecnología */}                                    <h3 className={`
+                                        text-sm sm:text-base lg:text-lg font-bold mb-2 text-center transition-colors duration-300
                                         ${hoveredTech === index ? 'text-[#24bd89]' : 'text-gray-800'}
                                     `}>
                                         {tech.name}
@@ -166,7 +121,7 @@ const Tecnologias: React.FC = () => {
 
                                     {/* Descripción */}
                                     <p className={`
-                                        text-sm text-center leading-relaxed transition-all duration-300
+                                        text-xs sm:text-sm leading-relaxed transition-all duration-300 text-center
                                         ${hoveredTech === index ? 'text-gray-700' : 'text-gray-500'}
                                     `}>
                                         {tech.description}
@@ -208,7 +163,7 @@ const Tecnologias: React.FC = () => {
                             <div className="w-20 h-1 bg-[#24bd89] mx-auto rounded-full"></div>
                         </div>
 
-                        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+                        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
                             {[
                                 { number: '50+', label: 'Proyectos', sublabel: 'Completados' },
                                 { number: '12+', label: 'Tecnologías', sublabel: 'Dominadas' },
@@ -217,14 +172,13 @@ const Tecnologias: React.FC = () => {
                             ].map((stat, index) => (
                                 <div
                                     key={stat.label}
-                                    className="text-center p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 group border border-gray-100 hover:border-[#24bd89]/30"
+                                    className="text-center p-4 sm:p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 group border border-gray-100 hover:border-[#24bd89]/30"
                                     style={{ animationDelay: `${index * 0.2}s` }}
-                                >
-                                    <div className="text-3xl font-bold text-[#24bd89] mb-2 group-hover:scale-110 transition-transform">
+                                >                                    <div className="text-2xl sm:text-3xl font-bold text-[#24bd89] mb-2 group-hover:scale-110 transition-transform">
                                         {stat.number}
                                     </div>
-                                    <div className="text-gray-800 font-semibold">{stat.label}</div>
-                                    <div className="text-sm text-gray-500">{stat.sublabel}</div>
+                                    <div className="text-sm sm:text-base text-gray-800 font-semibold">{stat.label}</div>
+                                    <div className="text-xs sm:text-sm text-gray-500">{stat.sublabel}</div>
 
                                     {/* Línea de progreso */}
                                     <div className="mt-3 w-full bg-gray-200 rounded-full h-1 overflow-hidden">
