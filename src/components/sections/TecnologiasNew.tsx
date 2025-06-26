@@ -43,14 +43,12 @@ const Tecnologias: React.FC = () => {
             <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 {/* Título moderno */}
                 <div className="text-center mb-16">
-                    <div className="inline-block relative">
-                        <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                            <span className="text-gray-900">Tecnologías</span>
-                            <span className="block text-[#24bd89] relative">
-                                Innovadoras
-                                <div className="absolute -bottom-2 left-0 w-full h-1 bg-gradient-to-r from-[#24bd89] to-transparent rounded-full"></div>
-                            </span>
-                        </h2>
+                    <div className="inline-block relative">                        <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                        <span className="text-gray-900">Tecnologías</span>
+                        <span className="block text-[#24bd89]">
+                            Innovadoras
+                        </span>
+                    </h2>
                     </div>
                     <p className="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
                         Utilizamos las herramientas más avanzadas para crear
@@ -90,20 +88,19 @@ const Tecnologias: React.FC = () => {
 
                                 {/* Contenido de la card */}
                                 <div className="relative z-10">
-                                    {/* Icono con efecto flotante */}                                    <div className="mb-3 sm:mb-4 relative">
-                                        <div className={`
+                                    {/* Icono con efecto flotante */}                                    <div className="mb-3 sm:mb-4 relative">                                        <div className={`
                                             w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 mx-auto rounded-2xl bg-gradient-to-br from-gray-50 to-gray-100
                                             flex items-center justify-center transition-all duration-500
                                             ${hoveredTech === index
-                                                ? 'transform scale-110 bg-gradient-to-br from-[#24bd89] to-[#1fa876] shadow-lg shadow-[#24bd89]/25'
-                                                : 'group-hover:scale-105'
-                                            }
+                                            ? 'transform scale-110 bg-gradient-to-br from-[#24bd89] to-[#1fa876] shadow-lg shadow-[#24bd89]/25'
+                                            : 'group-hover:scale-105'
+                                        }
                                         `}>
-                                            <i className={`
+                                        <i className={`
                                                 ${tech.icon} text-lg sm:text-xl lg:text-2xl transition-colors duration-300
-                                                ${hoveredTech === index ? 'text-white' : 'text-gray-600 group-hover:text-[#24bd89]'}
+                                                ${hoveredTech === index ? 'text-black' : 'text-black'}
                                             `}></i>
-                                        </div>
+                                    </div>
                                         {/* Efecto de resplandor */}
                                         <div className={`
                                             absolute inset-0 rounded-2xl transition-opacity duration-300
