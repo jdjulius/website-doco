@@ -75,9 +75,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#24bd89] focus:border-transparent transition-all"
                                     placeholder="tu@email.com"
                                 />
-                            </div>
-
-                            <div>
+                            </div>                            <div>
                                 <label htmlFor="telefono" className="block text-sm font-medium text-[#2f3240] mb-2">
                                     Teléfono
                                 </label>
@@ -88,7 +86,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                     value={formData.telefono}
                                     onChange={handleInputChange}
                                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#24bd89] focus:border-transparent transition-all"
-                                    placeholder="+1 (555) 123-4567"
+                                    placeholder="Ej: +502 1234 5678"
                                 />
                             </div>
 
