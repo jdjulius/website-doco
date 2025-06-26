@@ -21,16 +21,17 @@ const Navigation: React.FC = () => {
                         <h1 className="text-2xl font-bold text-[#2f3240]">
                             WebCreator Pro
                         </h1>
-                    </div>
-
-                    {/* Desktop Menu */}
-                    <div className="hidden md:flex items-center space-x-6">
-                        <a href="#inicio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Inicio</a>
-                        <a href="#por-que-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Nosotros</a>
-                        <a href="#servicios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Servicios</a>
-                        <a href="#planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Planes</a>
-                        <a href="#portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors">Portafolio</a>
-                        <a href="#contacto" className="bg-[#24bd89] text-white px-6 py-2 rounded-full hover:shadow-lg transition-all">
+                    </div>                    {/* Desktop Menu */}
+                    <div className="hidden md:flex items-center space-x-4 lg:space-x-6">
+                        <a href="#inicio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Inicio</a>
+                        <a href="#por-que-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Nosotros</a>
+                        <a href="#nuestro-proceso" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Proceso</a>
+                        <a href="#servicios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Servicios</a>
+                        <a href="#planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Planes</a>
+                        <a href="#tecnologias" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Tech</a>
+                        <a href="#partners" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Partners</a>
+                        <a href="#portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Portafolio</a>
+                        <a href="#contacto" className="bg-[#24bd89] text-white px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base">
                             Contactar
                         </a>
                     </div>
@@ -66,14 +67,11 @@ const Navigation: React.FC = () => {
                             </svg>
                         </button>
                     </div>
-                </div>
-
-                {/* Mobile Menu */}
+                </div>                {/* Mobile Menu */}
                 <div className={`md:hidden transition-all duration-300 ease-in-out ${isMenuOpen
-                    ? 'max-h-96 opacity-100'
+                    ? 'max-h-screen opacity-100'
                     : 'max-h-0 opacity-0'
-                    } overflow-hidden`}>
-                    <div className="px-2 pt-2 pb-3 space-y-1 bg-white border-t border-gray-200">
+                    } overflow-hidden`}>                    <div className="px-2 pt-2 pb-4 space-y-1 bg-white border-t border-gray-200">
                         <a
                             href="#inicio"
                             onClick={closeMenu}
@@ -87,6 +85,13 @@ const Navigation: React.FC = () => {
                             className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
                         >
                             Nosotros
+                        </a>
+                        <a
+                            href="#nuestro-proceso"
+                            onClick={closeMenu}
+                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                        >
+                            Proceso
                         </a>
                         <a
                             href="#servicios"
@@ -103,6 +108,20 @@ const Navigation: React.FC = () => {
                             Planes
                         </a>
                         <a
+                            href="#tecnologias"
+                            onClick={closeMenu}
+                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                        >
+                            Tecnologías
+                        </a>
+                        <a
+                            href="#partners"
+                            onClick={closeMenu}
+                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                        >
+                            Partners
+                        </a>
+                        <a
                             href="#portafolio"
                             onClick={closeMenu}
                             className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
@@ -112,7 +131,7 @@ const Navigation: React.FC = () => {
                         <a
                             href="#contacto"
                             onClick={closeMenu}
-                            className="block mx-3 mt-3 mb-2 px-4 py-2 bg-[#24bd89] text-white text-center rounded-full hover:bg-[#1fa876] hover:shadow-lg transition-all"
+                            className="block mx-3 mt-4 mb-2 px-4 py-3 bg-[#24bd89] text-white text-center rounded-full hover:bg-[#1fa876] hover:shadow-lg transition-all font-medium"
                         >
                             Contactar
                         </a>
