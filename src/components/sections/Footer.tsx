@@ -73,11 +73,10 @@ const Footer: React.FC = () => {
                         {/* Columna 3: Enlaces útiles */}
                         <div>
                             <h4 className="text-lg font-semibold mb-6 text-[#24bd89]">Empresa</h4>
-                            <ul className="space-y-3 text-gray-300">
-                                <li><a href="#por-que-nosotros" className="hover:text-[#24bd89] transition-colors">¿Por qué Qualyzer?</a></li>
+                            <ul className="space-y-3 text-gray-300">                                <li><a href="#por-que-nosotros" className="hover:text-[#24bd89] transition-colors">¿Por qué Qualyzer?</a></li>
                                 <li><a href="#nuestro-proceso" className="hover:text-[#24bd89] transition-colors">Nuestro Proceso</a></li>
                                 <li><a href="#tecnologias" className="hover:text-[#24bd89] transition-colors">Tecnologías</a></li>
-                                <li><a href="#partners" className="hover:text-[#24bd89] transition-colors">Partners</a></li>
+                                <li><a href="#partners" className="hover:text-[#24bd89] transition-colors">Aliados</a></li>
                                 <li><a href="#portafolio" className="hover:text-[#24bd89] transition-colors">Portafolio</a></li>
                                 <li><a href="#planes" className="hover:text-[#24bd89] transition-colors">Planes y Precios</a></li>
                             </ul>
