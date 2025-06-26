@@ -80,3 +80,13 @@ body {
 .animate-marquee-mobile {
   animation: marquee 15s linear infinite;
 }
+
+/* Animación lenta para la flecha del acordeón */
+@keyframes slowPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}

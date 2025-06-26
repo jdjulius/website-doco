@@ -128,24 +128,22 @@ const NuestroProceso: React.FC = () => {
                             ))}
                         </div>
                     </div>
-                </div>
-
-                {/* Versión Móvil - Acordeón */}
+                </div>                {/* Versión Móvil - Acordeón */}
                 <div className="lg:hidden col-span-2 space-y-4">
                     {processSteps.map((step, index) => (
-                        <div key={step.id} className="border border-gray-200 rounded-xl overflow-hidden">                            {/* Cabecera del acordeón */}
+                        <div key={step.id} className="border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                            {/* Cabecera del acordeón */}
                             <div
                                 onClick={() => toggleMobileStep(index)}
-                                className={`p-4 cursor-pointer transition-all duration-300 ${expandedMobileStep === index
-                                        ? 'bg-[#24bd89] text-white'
-                                        : 'bg-white text-gray-900 hover:bg-gray-50'
-                                    }`}
-                            >
+                                className={`p-4 cursor-pointer transition-all duration-300 relative ${expandedMobileStep === index
+                                    ? 'bg-[#24bd89] text-white'
+                                    : 'bg-white text-gray-900 hover:bg-gray-50'
+                                    }`}                            >
                                 <div className="flex items-center justify-between">
                                     <div className="flex items-center space-x-4">
                                         <div className={`w-10 h-10 rounded-full flex items-center justify-center ${expandedMobileStep === index
-                                                ? 'bg-white text-[#24bd89]'
-                                                : 'bg-[#24bd89] text-white'
+                                            ? 'bg-white text-[#24bd89]'
+                                            : 'bg-[#24bd89] text-white'
                                             }`}>
                                             <span className="text-sm font-bold">0{step.id}</span>
                                         </div>
@@ -155,14 +153,18 @@ const NuestroProceso: React.FC = () => {
                                             <p className={`text-sm ${expandedMobileStep === index ? 'text-green-100' : 'text-gray-500'
                                                 }`}>{step.subtitle}</p>
                                         </div>
-                                    </div>
-                                    <div className="flex items-center space-x-2">
-                                        <i className={`${step.icon} text-xl ${expandedMobileStep === index ? 'text-white' : 'text-[#24bd89]'
-                                            }`}></i>
-                                        <i className={`fi fi-sr-angle-down transition-all duration-300 ${expandedMobileStep === index
-                                                ? 'rotate-180 text-white'
-                                                : 'text-gray-400'
-                                            }`}></i>
+                                    </div>                                    <div className="flex items-center">
+                                        <div className={`transition-all duration-300 ${expandedMobileStep === index
+                                            ? 'rotate-180 text-white'
+                                            : 'text-[#24bd89]'
+                                            }`}
+                                            style={{
+                                                animation: expandedMobileStep !== index ? 'slowPulse 3s ease-in-out infinite' : 'none'
+                                            }}>
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                                <path d="M7 10l5 5 5-5z" />
+                                            </svg>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
