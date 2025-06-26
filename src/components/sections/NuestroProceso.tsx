@@ -3,6 +3,7 @@ import { useState } from 'react';
 
 const NuestroProceso: React.FC = () => {
     const [selectedStep, setSelectedStep] = useState(0);
+    const [expandedMobileStep, setExpandedMobileStep] = useState<number | null>(null);
 
     const processSteps = [
         {
@@ -47,6 +48,10 @@ const NuestroProceso: React.FC = () => {
         }
     ];
 
+    const toggleMobileStep = (index: number) => {
+        setExpandedMobileStep(expandedMobileStep === index ? null : index);
+    };
+
     return (<section id="nuestro-proceso" className="py-12 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">            <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
@@ -56,9 +61,9 @@ const NuestroProceso: React.FC = () => {
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                 Un enfoque estructurado y probado que garantiza resultados excepcionales en cada proyecto
             </p>
-        </div><div className="grid lg:grid-cols-2 gap-8 items-stretch">
-                {/* Lado izquierdo - Lista de pasos */}
-                <div className="space-y-3">
+        </div>        <div className="grid lg:grid-cols-2 gap-8 items-stretch">
+                {/* Versión Desktop - Lista de pasos */}
+                <div className="hidden lg:block space-y-3">
                     {processSteps.map((step, index) => (
                         <div
                             key={step.id}
@@ -86,19 +91,22 @@ const NuestroProceso: React.FC = () => {
                             </div>
                         </div>
                     ))}
-                </div>                    {/* Lado derecho - Contenido dinámico */}
-                <div className="h-full">
-                    <div className="bg-[#2f3240] rounded-2xl p-8 text-white h-full flex flex-col justify-center">                        <div className="text-center mb-6">
-                        <div className="mb-4">
-                            <i className={`${processSteps[selectedStep].icon} text-5xl text-[#24bd89]`}></i>
+                </div>
+
+                {/* Versión Desktop - Contenido dinámico */}
+                <div className="hidden lg:block h-full">
+                    <div className="bg-[#2f3240] rounded-2xl p-8 text-white h-full flex flex-col justify-center">
+                        <div className="text-center mb-6">
+                            <div className="mb-4">
+                                <i className={`${processSteps[selectedStep].icon} text-5xl text-[#24bd89]`}></i>
+                            </div>
+                            <h3 className="text-2xl font-bold text-[#24bd89] mb-3">
+                                {processSteps[selectedStep].title}
+                            </h3>
+                            <p className="text-lg text-gray-300 mb-6">
+                                {processSteps[selectedStep].subtitle}
+                            </p>
                         </div>
-                        <h3 className="text-2xl font-bold text-[#24bd89] mb-3">
-                            {processSteps[selectedStep].title}
-                        </h3>
-                        <p className="text-lg text-gray-300 mb-6">
-                            {processSteps[selectedStep].subtitle}
-                        </p>
-                    </div>
 
                         <div className="flex-1 flex items-center justify-center px-4">
                             <p className="text-gray-300 leading-relaxed text-lg text-center max-w-md mx-auto">
@@ -120,6 +128,60 @@ const NuestroProceso: React.FC = () => {
                             ))}
                         </div>
                     </div>
+                </div>
+
+                {/* Versión Móvil - Acordeón */}
+                <div className="lg:hidden col-span-2 space-y-4">
+                    {processSteps.map((step, index) => (
+                        <div key={step.id} className="border border-gray-200 rounded-xl overflow-hidden">                            {/* Cabecera del acordeón */}
+                            <div
+                                onClick={() => toggleMobileStep(index)}
+                                className={`p-4 cursor-pointer transition-all duration-300 ${expandedMobileStep === index
+                                        ? 'bg-[#24bd89] text-white'
+                                        : 'bg-white text-gray-900 hover:bg-gray-50'
+                                    }`}
+                            >
+                                <div className="flex items-center justify-between">
+                                    <div className="flex items-center space-x-4">
+                                        <div className={`w-10 h-10 rounded-full flex items-center justify-center ${expandedMobileStep === index
+                                                ? 'bg-white text-[#24bd89]'
+                                                : 'bg-[#24bd89] text-white'
+                                            }`}>
+                                            <span className="text-sm font-bold">0{step.id}</span>
+                                        </div>
+                                        <div>
+                                            <h3 className={`text-lg font-bold ${expandedMobileStep === index ? 'text-white' : 'text-gray-900'
+                                                }`}>{step.title}</h3>
+                                            <p className={`text-sm ${expandedMobileStep === index ? 'text-green-100' : 'text-gray-500'
+                                                }`}>{step.subtitle}</p>
+                                        </div>
+                                    </div>
+                                    <div className="flex items-center space-x-2">
+                                        <i className={`${step.icon} text-xl ${expandedMobileStep === index ? 'text-white' : 'text-[#24bd89]'
+                                            }`}></i>
+                                        <i className={`fi fi-sr-angle-down transition-all duration-300 ${expandedMobileStep === index
+                                                ? 'rotate-180 text-white'
+                                                : 'text-gray-400'
+                                            }`}></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {/* Contenido expandible del acordeón */}
+                            <div className={`overflow-hidden transition-all duration-300 ease-in-out ${expandedMobileStep === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+                                }`}>
+                                <div className="bg-[#2f3240] p-6 text-white">
+                                    <div className="text-center mb-4">
+                                        <i className={`${step.icon} text-4xl text-[#24bd89] mb-3`}></i>
+                                        <h4 className="text-xl font-bold text-[#24bd89] mb-2">{step.title}</h4>
+                                    </div>
+                                    <p className="text-gray-300 leading-relaxed text-center">
+                                        {step.description}
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    ))}
                 </div>
             </div>
 

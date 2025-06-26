@@ -29,17 +29,16 @@ const Partners: React.FC = () => {
                 <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                     Trabajamos con las mejores tecnologías y plataformas del mercado
                 </p>
-            </div>{/* Carrusel de partners */}
-                <div className="overflow-hidden">
-                    <div className="flex animate-marquee space-x-16">
+            </div>{/* Carrusel de partners */}                <div className="overflow-hidden">
+                    <div className="flex animate-marquee-mobile md:animate-marquee space-x-8 md:space-x-16">
                         {duplicatedPartners.map((partner, index) => (
                             <div
                                 key={`${partner.name}-${index}`}
-                                className="flex flex-col items-center justify-center min-w-[120px] group"
-                            >                                <div className="w-16 h-16 flex items-center justify-center mb-2 transition-all duration-300">
-                                    <i className={`${partner.icon} text-4xl text-gray-800 group-hover:text-[#24bd89] transition-colors`}></i>
+                                className="flex flex-col items-center justify-center min-w-[100px] md:min-w-[120px] group"
+                            >                                <div className="w-12 h-12 md:w-16 md:h-16 flex items-center justify-center mb-2 transition-all duration-300">
+                                    <i className={`${partner.icon} text-3xl md:text-4xl text-gray-800 group-hover:text-[#24bd89] transition-colors`}></i>
                                 </div>
-                                <span className="text-sm font-medium text-gray-500 group-hover:text-gray-700 transition-colors">
+                                <span className="text-xs md:text-sm font-medium text-gray-500 group-hover:text-gray-700 transition-colors">
                                     {partner.name}
                                 </span>
                             </div>
