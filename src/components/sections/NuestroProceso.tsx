@@ -3,7 +3,7 @@ import { useState } from 'react';
 
 const NuestroProceso: React.FC = () => {
     const [selectedStep, setSelectedStep] = useState(0);
-    const [expandedMobileStep, setExpandedMobileStep] = useState<number | null>(null);
+    const [expandedMobileStep, setExpandedMobileStep] = useState<number | null>(0);
 
     const processSteps = [
         {
