@@ -95,18 +95,25 @@ const Contacto: React.FC<ContactoProps> = ({
                             <div>
                                 <label htmlFor="tipoPlan" className="block text-sm font-medium text-[#2f3240] mb-2">
                                     Plan de Interés *
-                                </label>
-                                <select
+                                </label>                                <select
                                     id="tipoPlan"
                                     name="tipoPlan"
                                     value={formData.tipoPlan}
                                     onChange={handleInputChange}
                                     required
-                                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#24bd89] focus:border-transparent transition-all bg-white"
+                                    className={`w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#24bd89] focus:border-transparent transition-all appearance-none bg-white cursor-pointer ${!formData.tipoPlan ? 'text-gray-400' : 'text-gray-900'}`}
+                                    style={{
+                                        backgroundImage: `url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e")`,
+                                        backgroundPosition: 'right 0.75rem center',
+                                        backgroundRepeat: 'no-repeat',
+                                        backgroundSize: '1.5em 1.5em'
+                                    }}
                                 >
                                     <option value="">Selecciona un plan</option>
                                     <option value="Plan Básico">Plan Básico - $299</option>
-                                    <option value="Plan Premium">Plan Premium - $599</option>
+                                    <option value="Plan Medio">Plan Medio - $449</option>
+                                    <option value="Plan Avanzado">Plan Avanzado - $599 (Más Popular)</option>
+                                    <option value="Plan Premium">Plan Premium - $799</option>
                                     <option value="Consulta Personalizada">Consulta Personalizada</option>
                                 </select>
                             </div>
