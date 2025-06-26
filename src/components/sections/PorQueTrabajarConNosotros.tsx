@@ -18,16 +18,6 @@ const PorQueTrabajarConNosotros: React.FC = () => {
             icon: "fi fi-ss-shield"
         },
         {
-            title: "Precios Competitivos",
-            description: "La mejor relación calidad-precio del mercado mexicano",
-            icon: "fi fi-ss-dollar"
-        },
-        {
-            title: "Entrega Puntual",
-            description: "Cumplimos los plazos acordados sin excepciones",
-            icon: "fi fi-ss-clock"
-        },
-        {
             title: "Comunicación Clara",
             description: "Te mantenemos informado en cada etapa del proceso",
             icon: "fi fi-ss-comment"
@@ -36,11 +26,6 @@ const PorQueTrabajarConNosotros: React.FC = () => {
             title: "Equipo Especializado",
             description: "Desarrolladores y diseñadores expertos en tu industria",
             icon: "fi fi-ss-users"
-        },
-        {
-            title: "Escalabilidad Garantizada",
-            description: "Soluciones que crecen junto con tu negocio",
-            icon: "fi fi-ss-arrow-up"
         },
         {
             title: "Metodología Ágil",
@@ -58,15 +43,14 @@ const PorQueTrabajarConNosotros: React.FC = () => {
                     Más que un proveedor, somos tu socio estratégico en el crecimiento digital de tu empresa
                 </p>
             </div>
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-                    {features.map((feature) => (
-                        <div key={feature.title} className="text-center p-6 rounded-xl hover:shadow-lg transition-shadow">
-                            <div className="flex items-center justify-center mx-auto mb-4">
-                                <i className={`${feature.icon} text-4xl text-[#24bd89]`}></i>
-                            </div>
-                            <h3 className="text-lg font-semibold text-white mb-3">{feature.title}</h3>
-                            <p className="text-gray-300">{feature.description}</p>
+                <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 mb-16">
+                    {features.map((feature) => (<div key={feature.title} className="text-center p-4 sm:p-6 rounded-xl hover:shadow-lg transition-shadow">
+                        <div className="flex items-center justify-center mx-auto mb-3 sm:mb-4">
+                            <i className={`${feature.icon} text-2xl sm:text-3xl lg:text-4xl text-[#24bd89]`}></i>
                         </div>
+                        <h3 className="text-sm sm:text-base lg:text-lg font-semibold text-white mb-2 sm:mb-3">{feature.title}</h3>
+                        <p className="text-xs sm:text-sm lg:text-base text-gray-300">{feature.description}</p>
+                    </div>
                     ))}
                 </div>
             </div>
