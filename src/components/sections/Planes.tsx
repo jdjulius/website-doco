@@ -15,8 +15,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                 <p className="text-xl text-gray-300 max-w-3xl mx-auto">
                     Elige el plan perfecto para tu negocio. Todos incluyen diseño profesional y hosting
                 </p>
-            </div>
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            </div>                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
                     {/* Plan Básico */}
                     <div className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-[#24bd89] transition-colors">
                         <div className="text-center">
@@ -52,7 +51,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                 </li>
                             </ul>                            <button
                                 onClick={() => handlePlanSelection('Plan Básico')}
-                                className="w-full bg-[#24bd89] text-white py-3 rounded-lg font-semibold hover:bg-[#1fa876] transition-colors xl:my-[34px]"
+                                className="w-full bg-[#24bd89] text-white py-3 rounded-lg font-semibold hover:bg-[#1fa876] transition-colors"
                             >
                                 Elegir Plan Básico
                             </button>
@@ -60,7 +59,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     </div>
 
                     {/* Plan Medio */}
-                    <div className="bg-white border-2 border-[#24bd89] rounded-xl p-8 hover:border-[#1fa876] transition-colors">
+                    <div className="bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-[#24bd89] transition-colors">
                         <div className="text-center">
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2">Plan Medio</h3>
                             <div className="text-4xl font-bold text-[#24bd89] mb-6">
@@ -104,13 +103,15 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                 Elegir Plan Medio
                             </button>
                         </div>
-                    </div>{/* Plan Premium */}
+                    </div>
+
+                    {/* Plan Avanzado - Más Popular */}
                     <div className="bg-[#24bd89] text-white rounded-xl p-8 relative">
                         <div className="absolute -top-3 right-4 bg-yellow-400 text-gray-900 px-3 py-1 rounded-full text-sm font-semibold">
                             Más Popular
                         </div>
                         <div className="text-center">
-                            <h3 className="text-2xl font-bold mb-2">Plan Premium</h3>
+                            <h3 className="text-2xl font-bold mb-2">Plan Avanzado</h3>
                             <div className="text-4xl font-bold mb-6">
                                 $599
                                 <span className="text-lg opacity-80 font-normal">/único pago</span>
@@ -118,19 +119,19 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             <ul className="text-left space-y-3 mb-8">
                                 <li className="flex items-center">
                                     <span className="text-green-300 mr-2">✓</span>
-                                    Todo lo del Plan Básico
+                                    Todo lo del Plan Medio
                                 </li>
                                 <li className="flex items-center">
                                     <span className="text-green-300 mr-2">✓</span>
-                                    Hasta 10 páginas
+                                    Hasta 12 páginas
                                 </li>
                                 <li className="flex items-center">
                                     <span className="text-green-300 mr-2">✓</span>
-                                    Blog integrado
+                                    Blog avanzado con categorías
                                 </li>
                                 <li className="flex items-center">
                                     <span className="text-green-300 mr-2">✓</span>
-                                    E-commerce básico (hasta 20 productos)
+                                    E-commerce básico (hasta 30 productos)
                                 </li>
                                 <li className="flex items-center">
                                     <span className="text-green-300 mr-2">✓</span>
@@ -138,7 +139,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                 </li>
                                 <li className="flex items-center">
                                     <span className="text-green-300 mr-2">✓</span>
-                                    Análiticas web
+                                    Sistema de reservas/citas
                                 </li>
                                 <li className="flex items-center">
                                     <span className="text-green-300 mr-2">✓</span>
@@ -146,8 +147,55 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                 </li>
                             </ul>
                             <button
-                                onClick={() => handlePlanSelection('Plan Premium')}
+                                onClick={() => handlePlanSelection('Plan Avanzado')}
                                 className="w-full bg-white text-[#24bd89] py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
+                            >
+                                Elegir Plan Avanzado
+                            </button>
+                        </div>
+                    </div>
+
+                    {/* Plan Premium */}
+                    <div className="bg-white border-2 border-gray-300 rounded-xl p-8 hover:border-[#24bd89] transition-colors">
+                        <div className="text-center">
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2">Plan Premium</h3>
+                            <div className="text-4xl font-bold text-[#24bd89] mb-6">
+                                $799
+                                <span className="text-lg text-gray-500 font-normal">/único pago</span>
+                            </div>
+                            <ul className="text-left space-y-3 mb-8">
+                                <li className="flex items-center">
+                                    <span className="text-green-500 mr-2">✓</span>
+                                    Todo lo del Plan Avanzado
+                                </li>
+                                <li className="flex items-center">
+                                    <span className="text-green-500 mr-2">✓</span>
+                                    Páginas ilimitadas
+                                </li>
+                                <li className="flex items-center">
+                                    <span className="text-green-500 mr-2">✓</span>
+                                    E-commerce completo (productos ilimitados)
+                                </li>
+                                <li className="flex items-center">
+                                    <span className="text-green-500 mr-2">✓</span>
+                                    Panel de administración avanzado
+                                </li>
+                                <li className="flex items-center">
+                                    <span className="text-green-500 mr-2">✓</span>
+                                    Múltiples idiomas
+                                </li>
+                                <li className="flex items-center">
+                                    <span className="text-green-500 mr-2">✓</span>
+                                    API personalizada
+                                </li>
+                                <li className="flex items-center">
+                                    <span className="text-green-500 mr-2">✓</span>
+                                    Soporte 24/7 dedicado
+                                </li>
+                            </ul>
+                            <button
+                                onClick={() => handlePlanSelection('Plan Premium')}
+                                className="w-full bg-[#24bd89] text-white py-3 rounded-lg font-semibold hover:bg-[#1fa876] transition-colors"
                             >
                                 Elegir Plan Premium
                             </button>
