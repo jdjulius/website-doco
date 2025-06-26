@@ -44,22 +44,21 @@ const Portafolio: React.FC = () => {
                 <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                     Algunos de nuestros trabajos más recientes que demuestran nuestra calidad y creatividad
                 </p>
-            </div>
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            </div>                <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
                     {projects.map((project) => (
                         <div key={project.title} className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
                             <div className="relative overflow-hidden">
                                 <img
                                     src={project.image}
                                     alt={project.title}
-                                    className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+                                    className="w-full h-32 sm:h-40 lg:h-48 object-cover group-hover:scale-105 transition-transform duration-300"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                             </div>
-                            <div className="p-6">
-                                <span className="text-sm text-[#24bd89] font-semibold">{project.category}</span>
-                                <h3 className="text-xl font-semibold text-[#2f3240] mt-1">{project.title}</h3>
-                                <button className="mt-3 text-[#24bd89] hover:text-[#1fa876] font-medium transition-colors">
+                            <div className="p-3 sm:p-4 lg:p-6">
+                                <span className="text-xs sm:text-sm text-[#24bd89] font-semibold">{project.category}</span>
+                                <h3 className="text-sm sm:text-lg lg:text-xl font-semibold text-[#2f3240] mt-1">{project.title}</h3>
+                                <button className="mt-2 sm:mt-3 text-xs sm:text-sm lg:text-base text-[#24bd89] hover:text-[#1fa876] font-medium transition-colors">
                                     Ver Proyecto →
                                 </button>
                             </div>
