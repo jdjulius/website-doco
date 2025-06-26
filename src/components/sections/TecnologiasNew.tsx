@@ -2,7 +2,7 @@ import type React from 'react';
 import { useState } from 'react';
 
 const Tecnologias: React.FC = () => {
-    const [hoveredTech, setHoveredTech] = useState<number | null>(null);    const technologies = [
+    const [hoveredTech, setHoveredTech] = useState<number | null>(null); const technologies = [
         {
             name: "WordPress",
             icon: "fi fi-ss-document",
@@ -23,7 +23,7 @@ const Tecnologias: React.FC = () => {
             icon: "fi fi-ss-settings",
             description: "Soluciones personalizadas para tus necesidades específicas"
         }
-    ];return (
+    ]; return (
         <section id="tecnologias" className="relative py-20 bg-gradient-to-b from-white via-gray-50 to-white overflow-hidden">
             {/* Efectos de fondo modernos */}
             <div className="absolute inset-0">
@@ -64,7 +64,7 @@ const Tecnologias: React.FC = () => {
                     <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6 mb-12">
                         {technologies.map((tech, index) => (
                             <div
-                                key={tech.name}                                className={`
+                                key={tech.name} className={`
                                     group relative bg-white rounded-3xl p-3 sm:p-4 lg:p-6 shadow-lg hover:shadow-2xl 
                                     transition-all duration-500 cursor-pointer border border-gray-100
                                     ${index % 3 === 0 ? 'transform hover:-translate-y-2' : ''}
