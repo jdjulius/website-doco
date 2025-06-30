@@ -64,7 +64,7 @@ const Portafolio: React.FC = () => {
     return (
         <section ref={sectionRef} id="portafolio" className="py-20 bg-white">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+                <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                     <h2 className="text-4xl md:text-5xl font-bold mb-4">
                         <span className="text-gray-900">Nuestro</span>
                         <span className="block text-[#24bd89]">Portafolio</span>
@@ -79,8 +79,8 @@ const Portafolio: React.FC = () => {
                     {projects.map((project, index) => (
                         <div
                             key={project.title}
-                            className={`bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transform hover:-translate-y-1 transition-all duration-700 group ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                            style={{ transitionDelay: isVisible ? `${index * 100}ms` : '0ms' }}
+                            className={`bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transform hover:-translate-y-1 transition-all duration-1000 group ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                            style={{ transitionDelay: isVisible ? `${200 + index * 150}ms` : '0ms' }}
                         >
                             <div className="relative overflow-hidden">
                                 <img

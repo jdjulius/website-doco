@@ -136,14 +136,6 @@ body {
   }
 }
 
-.benefit-card:hover .benefit-icon {
-  animation: pulse-icon 0.6s ease-in-out;
-}
-
-.benefit-card:hover {
-  animation: glow 2s ease-in-out infinite;
-}
-
 /* Efectos de entrada escalonados */
 @keyframes slideInLeft {
   0% {
