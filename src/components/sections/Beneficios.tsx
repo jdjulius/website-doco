@@ -1,5 +1,5 @@
-import type React from 'react';
-import { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+import { trackSectionView, trackButtonClick } from '../../utils/analytics';
 
 const Beneficios: React.FC = () => {
     const [isVisible, setIsVisible] = useState(false);
@@ -10,6 +10,8 @@ const Beneficios: React.FC = () => {
             ([entry]) => {
                 if (entry.isIntersecting) {
                     setIsVisible(true);
+                    // Track when section becomes visible
+                    trackSectionView('beneficios');
                 }
             },
             {
@@ -28,6 +30,10 @@ const Beneficios: React.FC = () => {
             }
         };
     }, []);
+
+    const handleBenefitClick = (benefitTitle: string) => {
+        trackButtonClick('benefit_card', benefitTitle);
+    };
 
     const features = [
         {
@@ -78,8 +84,9 @@ const Beneficios: React.FC = () => {
                     {features.map((feature, index) => (
                         <div
                             key={feature.title}
-                            className={`benefit-card text-center p-4 sm:p-6 rounded-xl hover:shadow-xl hover:bg-gray-800/30 transition-all duration-500 hover:scale-105 transform hover:-translate-y-2 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}
+                            className={`benefit-card text-center p-4 sm:p-6 rounded-xl hover:shadow-xl hover:bg-gray-800/30 transition-all duration-500 hover:scale-105 transform hover:-translate-y-2 cursor-pointer ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}
                             style={{ animationDelay: isVisible ? `${0.6 + index * 0.1}s` : '0s' }}
+                            onClick={() => handleBenefitClick(feature.title)}
                         >
                             <div className={`benefit-icon flex items-center justify-center mx-auto mb-3 sm:mb-4 transform transition-transform duration-300 hover:scale-110 ${isVisible ? 'animate-pulse-icon' : ''}`}>
                                 <i className={`${feature.icon} text-2xl sm:text-3xl lg:text-4xl text-[#24bd89] transition-all duration-300 hover:text-[#1fa876] ${isVisible ? 'animate-glow' : ''}`} style={{ animationDelay: isVisible ? `${0.8 + index * 0.1}s` : '0s' }}></i>

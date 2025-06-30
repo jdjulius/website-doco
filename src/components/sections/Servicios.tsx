@@ -1,5 +1,5 @@
-import type React from 'react';
-import { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+import { trackSectionView, trackServiceInterest } from '../../utils/analytics';
 
 const Servicios: React.FC = () => {
     const [isVisible, setIsVisible] = useState(false);
@@ -10,6 +10,7 @@ const Servicios: React.FC = () => {
             ([entry]) => {
                 if (entry.isIntersecting) {
                     setIsVisible(true);
+                    trackSectionView('servicios');
                 }
             },
             {
@@ -28,6 +29,10 @@ const Servicios: React.FC = () => {
             }
         };
     }, []);
+
+    const handleServiceClick = (serviceName: string) => {
+        trackServiceInterest(serviceName);
+    };
 
     const services = [
         {
@@ -76,7 +81,12 @@ const Servicios: React.FC = () => {
                 </div>
                 <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 justify-items-center">
                     {services.map((service, index) => (
-                        <div key={service.title} className={`bg-white p-4 sm:p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-500 max-w-sm w-full hover:scale-105 hover:-translate-y-2 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? `${0.6 + index * 0.1}s` : '0s' }}>
+                        <div
+                            key={service.title}
+                            className={`bg-white p-4 sm:p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-500 max-w-sm w-full hover:scale-105 hover:-translate-y-2 cursor-pointer ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}
+                            style={{ animationDelay: isVisible ? `${0.6 + index * 0.1}s` : '0s' }}
+                            onClick={() => handleServiceClick(service.title)}
+                        >
                             <div className={`mb-3 sm:mb-4 text-center transition-all duration-300 ${isVisible ? 'animate-pulse-icon' : ''}`}>
                                 <i className={`${service.icon} text-2xl sm:text-3xl lg:text-4xl text-[#24bd89] transition-all duration-300 hover:scale-110 ${isVisible ? 'animate-glow' : ''}`} style={{ animationDelay: isVisible ? `${0.8 + index * 0.1}s` : '0s' }}></i>
                             </div>

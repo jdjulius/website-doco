@@ -1,6 +1,11 @@
-import type React from 'react';
+import React from 'react';
+import { trackWhatsAppClick } from '../../utils/analytics';
 
 const WhatsAppButton: React.FC = () => {
+    const handleWhatsAppClick = () => {
+        trackWhatsAppClick();
+    };
+
     return (
         <>
             {/* Botón WhatsApp Sticky */}
@@ -10,6 +15,7 @@ const WhatsAppButton: React.FC = () => {
                 rel="noopener noreferrer"
                 className="fixed bottom-6 right-6 z-50 bg-[#24bd89] text-white p-4 rounded-full shadow-lg hover:bg-[#1fa876] transition-all duration-300 hover:scale-110 group"
                 aria-label="Contactar por WhatsApp"
+                onClick={handleWhatsAppClick}
             >
                 {/* Ícono de WhatsApp SVG */}
                 <svg

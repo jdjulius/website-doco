@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
-import type React from 'react';
+import React from 'react';
+import { trackSectionView, trackPortfolioView } from '../../utils/analytics';
 
 const Portafolio: React.FC = () => {
     const [isVisible, setIsVisible] = useState(false);
@@ -10,6 +11,7 @@ const Portafolio: React.FC = () => {
             ([entry]) => {
                 if (entry.isIntersecting) {
                     setIsVisible(true);
+                    trackSectionView('portafolio');
                 }
             },
             { threshold: 0.1 }
@@ -21,6 +23,10 @@ const Portafolio: React.FC = () => {
 
         return () => observer.disconnect();
     }, []);
+
+    const handleProjectClick = (projectTitle: string) => {
+        trackPortfolioView(projectTitle);
+    };
 
     const projects = [
         {
@@ -89,7 +95,10 @@ const Portafolio: React.FC = () => {
                             <div className="p-3 sm:p-4 lg:p-6">
                                 <span className="text-xs sm:text-sm text-[#24bd89] font-semibold">{project.category}</span>
                                 <h3 className="text-sm sm:text-lg lg:text-xl font-semibold text-[#2f3240] mt-1 group-hover:text-[#24bd89] transition-colors duration-300">{project.title}</h3>
-                                <button className="mt-2 sm:mt-3 text-xs sm:text-sm lg:text-base text-[#24bd89] hover:text-[#1fa876] font-medium transition-all duration-300 transform hover:translate-x-1">
+                                <button
+                                    className="mt-2 sm:mt-3 text-xs sm:text-sm lg:text-base text-[#24bd89] hover:text-[#1fa876] font-medium transition-all duration-300 transform hover:translate-x-1"
+                                    onClick={() => handleProjectClick(project.title)}
+                                >
                                     Ver Proyecto →
                                 </button>
                             </div>

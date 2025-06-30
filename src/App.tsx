@@ -1,5 +1,4 @@
-import type React from 'react';
-import { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
 // Import components
 import Navigation from './components/sections/Navigation';
@@ -19,6 +18,9 @@ import WhatsAppButton from './components/sections/WhatsAppButton';
 // Import email service
 import { sendContactEmail } from './services/emailService';
 
+// Import analytics
+import { initGA, trackPageView, trackFormSubmission } from './utils/analytics';
+
 function App() {
   const [formData, setFormData] = useState({
     nombre: '',
@@ -27,6 +29,12 @@ function App() {
     tipoPlan: '',
     mensaje: ''
   });
+
+  // Initialize Google Analytics
+  useEffect(() => {
+    initGA();
+    trackPageView(window.location.pathname, 'DogmaCode - Desarrollo Web Profesional');
+  }, []);
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitMessage, setSubmitMessage] = useState('');
@@ -68,12 +76,18 @@ function App() {
         return;
       }
 
+      // Track form submission attempt
+      trackFormSubmission('contact_form', formData.tipoPlan);
+
       // Enviar email usando el servicio
       const emailSent = await sendContactEmail(formData);
 
       if (emailSent) {
         setSubmitMessage('¡Gracias por tu mensaje! Te contactaremos pronto a info@dogmacode.com');
         setFormData({ nombre: '', email: '', telefono: '', tipoPlan: '', mensaje: '' });
+
+        // Track successful form submission
+        trackFormSubmission('contact_form_success', formData.tipoPlan);
       } else {
         setSubmitMessage('Para activar el envío automático, configura EmailJS siguiendo las instrucciones en EMAILJS_SETUP.md. Mientras tanto, se abrirá tu cliente de email.');
       }
