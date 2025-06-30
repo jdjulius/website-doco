@@ -48,7 +48,7 @@ const Footer: React.FC = () => {
 
                         {/* Columna 2: Servicios */}
                         <div>
-                            <h4 className="text-lg font-semibold mb-6 text-[#24bd89]">Nuestros Servicios</h4>
+                            <h4 className="text-2xl font-semibold mb-6 text-[#24bd89]">Nuestros Servicios</h4>
                             <ul className="space-y-3 text-gray-300">
                                 <li><a href="#servicios" className="hover:text-[#24bd89] transition-colors flex items-center">
                                     <i className="fi fi-ss-globe text-sm mr-2"></i>
@@ -75,7 +75,7 @@ const Footer: React.FC = () => {
 
                         {/* Columna 3: Enlaces útiles */}
                         <div>
-                            <h4 className="text-lg font-semibold mb-6 text-[#24bd89]">Empresa</h4>
+                            <h4 className="text-2xl font-semibold mb-6 text-[#24bd89]">Empresa</h4>
                             <ul className="space-y-3 text-gray-300">
                                 <li><a href="#por-que-nosotros" className="hover:text-[#24bd89] transition-colors">¿Por qué DogmaCode?</a></li>
                                 <li><a href="#nuestro-proceso" className="hover:text-[#24bd89] transition-colors">Nuestro Proceso</a></li>
@@ -88,7 +88,7 @@ const Footer: React.FC = () => {
 
                         {/* Columna 4: Información de contacto */}
                         <div>
-                            <h4 className="text-lg font-semibold mb-6 text-[#24bd89]">Contacto</h4>
+                            <h4 className="text-2xl font-semibold mb-6 text-[#24bd89]">Contacto</h4>
                             <div className="space-y-4 text-gray-300">
                                 <div className="flex items-start">
                                     <i className="fi fi-ss-marker text-[#24bd89] text-lg mr-3 mt-1"></i>

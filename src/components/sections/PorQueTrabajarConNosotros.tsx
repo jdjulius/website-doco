@@ -35,7 +35,7 @@ const PorQueTrabajarConNosotros: React.FC = () => {
     ]; return (
         <section id="por-que-nosotros" className="py-20 bg-[#2f3240]">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">                <div className="text-center mb-16">
-                <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">
+                <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
                     ¿Por qué elegir
                     <span className="block text-[#24bd89]">DogmaCode?</span>
                 </h2>

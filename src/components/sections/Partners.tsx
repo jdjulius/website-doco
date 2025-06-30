@@ -21,7 +21,7 @@ const Partners: React.FC = () => {
         <section id="partners" className="py-16 pb-32 bg-[#2f3240]">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-12">
-                    <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                    <h2 className="text-4xl md:text-5xl font-bold mb-4">
                         <span className="text-white">Aliados</span>
                         <span className="block text-[#24bd89]">Asociados</span>
                     </h2>

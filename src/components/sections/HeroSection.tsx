@@ -4,7 +4,7 @@ const HeroSection: React.FC = () => {
     return (<section id="inicio" className="pt-16 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-40 lg:py-48 relative z-10">
             <div className="text-center">
-                <h1 className="text-4xl md:text-6xl font-bold text-[#2f3240] mb-6">
+                <h1 className="text-5xl md:text-7xl font-bold text-[#2f3240] mb-6">
                     Páginas Web
                     <span className="block text-[#24bd89]">
                         Profesionales
