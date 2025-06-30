@@ -35,7 +35,7 @@ const Navigation: React.FC = () => {
                     </div>                    {/* Desktop Menu */}
                     <div className="hidden md:flex items-center space-x-4 lg:space-x-6">
                         <a href="#inicio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Inicio</a>
-                        <a href="#por-que-nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Nosotros</a>
+                        <a href="#beneficios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Beneficios</a>
                         <a href="#nuestro-proceso" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Proceso</a>
                         <a href="#servicios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Servicios</a>
                         <a href="#planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Planes</a>
@@ -91,11 +91,11 @@ const Navigation: React.FC = () => {
                             Inicio
                         </a>
                         <a
-                            href="#por-que-nosotros"
+                            href="#beneficios"
                             onClick={closeMenu}
                             className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
                         >
-                            Nosotros
+                            Beneficios
                         </a>
                         <a
                             href="#nuestro-proceso"

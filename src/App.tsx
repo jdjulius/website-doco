@@ -5,7 +5,7 @@ import { useState } from 'react';
 import Navigation from './components/sections/Navigation';
 import HeroSection from './components/sections/HeroSection';
 import SobreNosotros from './components/sections/SobreNosotros';
-import PorQueTrabajarConNosotros from './components/sections/PorQueTrabajarConNosotros';
+import Beneficios from './components/sections/Beneficios';
 import NuestroProceso from './components/sections/NuestroProceso';
 import Partners from './components/sections/Partners';
 import Tecnologias from './components/sections/TecnologiasNew';
@@ -90,7 +90,7 @@ function App() {
       <Navigation />
       <HeroSection />
       {/* <SobreNosotros /> */}
-      <PorQueTrabajarConNosotros />
+      <Beneficios />
       <NuestroProceso />
       <Servicios />
 
