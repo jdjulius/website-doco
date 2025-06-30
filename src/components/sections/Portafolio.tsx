@@ -1,6 +1,27 @@
+import { useState, useEffect, useRef } from 'react';
 import type React from 'react';
 
 const Portafolio: React.FC = () => {
+    const [isVisible, setIsVisible] = useState(false);
+    const sectionRef = useRef<HTMLElement>(null);
+
+    useEffect(() => {
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setIsVisible(true);
+                }
+            },
+            { threshold: 0.1 }
+        );
+
+        if (sectionRef.current) {
+            observer.observe(sectionRef.current);
+        }
+
+        return () => observer.disconnect();
+    }, []);
+
     const projects = [
         {
             title: "Restaurante Gourmet",
@@ -35,18 +56,26 @@ const Portafolio: React.FC = () => {
     ];
 
     return (
-        <section id="portafolio" className="py-20 bg-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">                <div className="text-center mb-16">
-                <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                    <span className="text-gray-900">Nuestro</span>
-                    <span className="block text-[#24bd89]">Portafolio</span>
-                </h2>
-                <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                    Algunos de nuestros trabajos más recientes que demuestran nuestra calidad y creatividad
-                </p>
-            </div>                <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
-                    {projects.map((project) => (
-                        <div key={project.title} className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+        <section ref={sectionRef} id="portafolio" className="py-20 bg-white">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+                    <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                        <span className="text-gray-900">Nuestro</span>
+                        <span className="block text-[#24bd89]">Portafolio</span>
+                    </h2>
+                    <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Algunos de nuestros trabajos más recientes que demuestran nuestra calidad y creatividad
+                    </p>
+                    <div className="w-24 h-1 bg-[#24bd89] mx-auto mt-6 rounded-full"></div>
+                </div>
+
+                <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
+                    {projects.map((project, index) => (
+                        <div
+                            key={project.title}
+                            className={`bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transform hover:-translate-y-1 transition-all duration-700 group ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                            style={{ transitionDelay: isVisible ? `${index * 100}ms` : '0ms' }}
+                        >
                             <div className="relative overflow-hidden">
                                 <img
                                     src={project.image}
@@ -54,11 +83,13 @@ const Portafolio: React.FC = () => {
                                     className="w-full h-32 sm:h-40 lg:h-48 object-cover group-hover:scale-105 transition-transform duration-300"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                                {/* Overlay con efecto de glow */}
+                                <div className="absolute inset-0 bg-[#24bd89]/0 group-hover:bg-[#24bd89]/10 transition-all duration-300"></div>
                             </div>
                             <div className="p-3 sm:p-4 lg:p-6">
                                 <span className="text-xs sm:text-sm text-[#24bd89] font-semibold">{project.category}</span>
-                                <h3 className="text-sm sm:text-lg lg:text-xl font-semibold text-[#2f3240] mt-1">{project.title}</h3>
-                                <button className="mt-2 sm:mt-3 text-xs sm:text-sm lg:text-base text-[#24bd89] hover:text-[#1fa876] font-medium transition-colors">
+                                <h3 className="text-sm sm:text-lg lg:text-xl font-semibold text-[#2f3240] mt-1 group-hover:text-[#24bd89] transition-colors duration-300">{project.title}</h3>
+                                <button className="mt-2 sm:mt-3 text-xs sm:text-sm lg:text-base text-[#24bd89] hover:text-[#1fa876] font-medium transition-all duration-300 transform hover:translate-x-1">
                                     Ver Proyecto →
                                 </button>
                             </div>

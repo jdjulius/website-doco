@@ -1,8 +1,34 @@
 import type React from 'react';
-import { useState } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 const Tecnologias: React.FC = () => {
-    const [hoveredTech, setHoveredTech] = useState<number | null>(null); const technologies = [
+    const [hoveredTech, setHoveredTech] = useState<number | null>(null);
+    const [isVisible, setIsVisible] = useState(false);
+    const sectionRef = useRef<HTMLElement>(null);
+
+    useEffect(() => {
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setIsVisible(true);
+                }
+            },
+            {
+                threshold: 0.2,
+                rootMargin: '0px 0px -50px 0px'
+            }
+        );
+
+        if (sectionRef.current) {
+            observer.observe(sectionRef.current);
+        }
+
+        return () => {
+            if (sectionRef.current) {
+                observer.unobserve(sectionRef.current);
+            }
+        };
+    }, []); const technologies = [
         {
             name: "WordPress",
             icon: "fi fi-ss-document",
@@ -24,7 +50,7 @@ const Tecnologias: React.FC = () => {
             description: "Soluciones personalizadas para tus necesidades específicas"
         }
     ]; return (
-        <section id="tecnologias" className="relative py-20 bg-gradient-to-b from-white via-gray-50 to-white overflow-hidden">
+        <section id="tecnologias" ref={sectionRef} className="relative py-20 bg-gradient-to-b from-white via-gray-50 to-white overflow-hidden">
             {/* Efectos de fondo modernos */}
             <div className="absolute inset-0">
                 {/* Grid de puntos animado */}
@@ -42,16 +68,16 @@ const Tecnologias: React.FC = () => {
 
             <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 {/* Título moderno */}
-                <div className="text-center mb-16">
+                <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
                     <div className="inline-block relative">
-                        <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                        <h2 className={`text-5xl md:text-6xl font-bold mb-4 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.2s' : '0s' }}>
                             <span className="text-gray-900">Tecnologías</span>
                             <span className="block text-[#24bd89]">
                                 Innovadoras
                             </span>
                         </h2>
                     </div>
-                    <p className="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    <p className={`text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
                         Utilizamos las herramientas más avanzadas para crear
                         <span className="text-[#24bd89] font-semibold"> experiencias digitales extraordinarias</span>
                     </p>
@@ -70,9 +96,10 @@ const Tecnologias: React.FC = () => {
                                     ${index % 3 === 1 ? 'transform hover:translate-y-1 hover:-translate-x-1' : ''}
                                     ${index % 3 === 2 ? 'transform hover:-translate-y-1 hover:translate-x-1' : ''}
                                     hover:border-[#24bd89]/30
+                                    ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}
                                 `}
                                 style={{
-                                    animationDelay: `${index * 0.1}s`,
+                                    animationDelay: isVisible ? `${0.6 + index * 0.1}s` : '0s',
                                     minHeight: index % 4 === 0 ? '160px' : index % 4 === 1 ? '140px' : '120px'
                                 }}
                                 onMouseEnter={() => setHoveredTech(index)}
@@ -89,7 +116,7 @@ const Tecnologias: React.FC = () => {
 
                                 {/* Contenido de la card */}
                                 <div className="relative z-10">
-                                    {/* Icono con efecto flotante */}                                    <div className="mb-3 sm:mb-4 relative">                                        <div className={`
+                                    {/* Icono con efecto flotante */}                                    <div className={`mb-3 sm:mb-4 relative transition-all duration-300 ${isVisible ? 'animate-pulse-icon' : ''}`}>                                        <div className={`
                                             w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 mx-auto rounded-2xl bg-gradient-to-br from-gray-50 to-gray-100
                                             flex items-center justify-center transition-all duration-500
                                             ${hoveredTech === index
@@ -100,7 +127,8 @@ const Tecnologias: React.FC = () => {
                                         <i className={`
                                                 ${tech.icon} text-lg sm:text-xl lg:text-2xl transition-colors duration-300
                                                 ${hoveredTech === index ? 'text-black' : 'text-black'}
-                                            `}></i>
+                                                ${isVisible ? 'animate-glow' : ''}
+                                            `} style={{ animationDelay: isVisible ? `${0.8 + index * 0.1}s` : '0s' }}></i>
                                     </div>
                                         {/* Efecto de resplandor */}
                                         <div className={`
@@ -155,8 +183,8 @@ const Tecnologias: React.FC = () => {
                     </div>
 
                     {/* Sección de estadísticas modernas */}
-                    <div className="relative mt-16">
-                        <div className="text-center mb-8">
+                    <div className={`relative mt-16 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '1.2s' : '0s' }}>
+                        <div className={`text-center mb-8 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '1.3s' : '0s' }}>
                             <h3 className="text-2xl font-bold text-gray-800 mb-2">Nuestro Impacto</h3>
                             <div className="w-20 h-1 bg-[#24bd89] mx-auto rounded-full"></div>
                         </div>
@@ -170,17 +198,17 @@ const Tecnologias: React.FC = () => {
                             ].map((stat, index) => (
                                 <div
                                     key={stat.label}
-                                    className="text-center p-4 sm:p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 group border border-gray-100 hover:border-[#24bd89]/30"
-                                    style={{ animationDelay: `${index * 0.2}s` }}
-                                >                                    <div className="text-2xl sm:text-3xl font-bold text-[#24bd89] mb-2 group-hover:scale-110 transition-transform">
+                                    className={`text-center p-4 sm:p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 group border border-gray-100 hover:border-[#24bd89]/30 hover:scale-105 hover:-translate-y-2 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}
+                                    style={{ animationDelay: isVisible ? `${1.4 + index * 0.1}s` : '0s' }}
+                                >                                    <div className={`text-2xl sm:text-3xl font-bold text-[#24bd89] mb-2 group-hover:scale-110 transition-transform duration-300 ${isVisible ? 'animate-glow' : ''}`} style={{ animationDelay: isVisible ? `${1.6 + index * 0.1}s` : '0s' }}>
                                         {stat.number}
                                     </div>
                                     <div className="text-sm sm:text-base text-gray-800 font-semibold">{stat.label}</div>
-                                    <div className="text-xs sm:text-sm text-gray-500">{stat.sublabel}</div>
+                                    <div className={`text-xs sm:text-sm text-gray-500 ${isVisible ? 'animate-shimmer' : ''}`} style={{ animationDelay: isVisible ? `${1.7 + index * 0.1}s` : '0s' }}>{stat.sublabel}</div>
 
                                     {/* Línea de progreso */}
                                     <div className="mt-3 w-full bg-gray-200 rounded-full h-1 overflow-hidden">
-                                        <div className="h-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] rounded-full transition-all duration-1000 ease-out group-hover:w-full w-3/4"></div>
+                                        <div className={`h-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] rounded-full transition-all duration-1000 ease-out group-hover:w-full ${isVisible ? 'w-3/4 animate-glow' : 'w-0'}`} style={{ animationDelay: isVisible ? `${1.8 + index * 0.1}s` : '0s' }}></div>
                                     </div>
                                 </div>
                             ))}
