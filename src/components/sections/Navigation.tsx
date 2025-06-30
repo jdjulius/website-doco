@@ -15,12 +15,23 @@ const Navigation: React.FC = () => {
     return (
         <nav className="bg-white shadow-lg fixed w-full z-50">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="flex justify-between h-16">
+                <div className="flex justify-between h-28">
                     {/* Logo */}
                     <div className="flex items-center">
-                        <h1 className="text-2xl font-bold text-[#2f3240]">
-                            WebCreator Pro
-                        </h1>
+                        <a href="#inicio" className="flex items-center space-x-3">
+                            <img
+                                src="/logo-dcode.png"
+                                alt="Dogma Code Logo"
+                                className="h-20 w-auto object-contain hover:scale-105 transition-transform duration-200"
+                            />
+                            <div className="flex flex-col">
+                                <h1 className="text-3xl font-bold leading-tight">
+                                    <span className="text-[#bbbbbbb]">Dogma</span>
+                                    <span className="text-[#24bd89]">Code</span>
+                                </h1>
+                                <span className="text-base text-gray-500 leading-none hidden sm:block">Web Solutions</span>
+                            </div>
+                        </a>
                     </div>                    {/* Desktop Menu */}
                     <div className="hidden md:flex items-center space-x-4 lg:space-x-6">
                         <a href="#inicio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Inicio</a>

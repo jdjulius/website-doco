@@ -16,6 +16,9 @@ import Contacto from './components/sections/Contacto';
 import Footer from './components/sections/Footer';
 import WhatsAppButton from './components/sections/WhatsAppButton';
 
+// Import email service
+import { sendContactEmail } from './services/emailService';
+
 function App() {
   const [formData, setFormData] = useState({
     nombre: '',
@@ -55,16 +58,33 @@ function App() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setSubmitMessage('');
 
-    // Simular envío del formulario
-    setTimeout(() => {
-      setSubmitMessage('¡Gracias por tu mensaje! Te contactaremos pronto.');
-      setFormData({ nombre: '', email: '', telefono: '', tipoPlan: '', mensaje: '' });
+    try {
+      // Validar que los campos requeridos estén llenos
+      if (!formData.nombre || !formData.email || !formData.tipoPlan || !formData.mensaje) {
+        setSubmitMessage('Por favor, completa todos los campos obligatorios.');
+        setIsSubmitting(false);
+        return;
+      }
+
+      // Enviar email usando el servicio
+      const emailSent = await sendContactEmail(formData);
+
+      if (emailSent) {
+        setSubmitMessage('¡Gracias por tu mensaje! Te contactaremos pronto a info@dogmacode.com');
+        setFormData({ nombre: '', email: '', telefono: '', tipoPlan: '', mensaje: '' });
+      } else {
+        setSubmitMessage('Para activar el envío automático, configura EmailJS siguiendo las instrucciones en EMAILJS_SETUP.md. Mientras tanto, se abrirá tu cliente de email.');
+      }
+    } catch (error) {
+      console.error('Error en el envío:', error);
+      setSubmitMessage('Para activar el envío automático, configura EmailJS siguiendo las instrucciones en EMAILJS_SETUP.md. Mientras tanto, se abrirá tu cliente de email.');
+    } finally {
       setIsSubmitting(false);
-
-      // Limpiar mensaje después de 5 segundos
-      setTimeout(() => setSubmitMessage(''), 5000);
-    }, 1000);
+      // Limpiar mensaje después de 8 segundos
+      setTimeout(() => setSubmitMessage(''), 8000);
+    }
   }; return (
     <div className="min-h-screen bg-gray-50">
       <Navigation />
