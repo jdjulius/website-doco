@@ -12,9 +12,12 @@ const Footer: React.FC = () => {
                         {/* Columna 1: Información de la empresa */}
                         <div className="lg:col-span-1">
                             <div className="mb-6">
-                                <h3 className="text-2xl font-bold text-white mb-4">
-                                    Qualyzer
-                                </h3>
+                                <div className="flex flex-col">
+                                    <h1 className="text-3xl font-bold leading-tight mb-4">
+                                        <span className="text-[#bbbbbbb]">Dogma</span>
+                                        <span className="text-[#24bd89]">Code</span>
+                                    </h1>
+                                </div>
                                 <p className="text-gray-300 mb-6 leading-relaxed">
                                     Más de 5 años creando soluciones web profesionales que impulsan el crecimiento de tu negocio. Tu socio estratégico en el mundo digital.
                                 </p>                                {/* Redes sociales */}
@@ -73,7 +76,8 @@ const Footer: React.FC = () => {
                         {/* Columna 3: Enlaces útiles */}
                         <div>
                             <h4 className="text-lg font-semibold mb-6 text-[#24bd89]">Empresa</h4>
-                            <ul className="space-y-3 text-gray-300">                                <li><a href="#por-que-nosotros" className="hover:text-[#24bd89] transition-colors">¿Por qué Qualyzer?</a></li>
+                            <ul className="space-y-3 text-gray-300">
+                                <li><a href="#por-que-nosotros" className="hover:text-[#24bd89] transition-colors">¿Por qué DogmaCode?</a></li>
                                 <li><a href="#nuestro-proceso" className="hover:text-[#24bd89] transition-colors">Nuestro Proceso</a></li>
                                 <li><a href="#tecnologias" className="hover:text-[#24bd89] transition-colors">Tecnologías</a></li>
                                 <li><a href="#partners" className="hover:text-[#24bd89] transition-colors">Aliados</a></li>
@@ -104,7 +108,7 @@ const Footer: React.FC = () => {
                                     <i className="fi fi-ss-envelope text-[#24bd89] text-lg mr-3"></i>
                                     <div>
                                         <p className="font-medium">Email</p>
-                                        <a href="mailto:info@qualyzer.com" className="text-sm hover:text-[#24bd89] transition-colors">info@qualyzer.com</a>
+                                        <a href="mailto:info@qualyzer.com" className="text-sm hover:text-[#24bd89] transition-colors">info@dogmacode.com</a>
                                     </div>
                                 </div>
                                 <div className="flex items-center">
@@ -126,24 +130,27 @@ const Footer: React.FC = () => {
                         </div>
                     </div>
                 </div>
-            </div>            {/* Footer bottom - Sección verde */}
+            </div>
+            {/* Footer bottom - Sección verde */}
             <div className="py-8 bg-[#24bd89]">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="flex flex-col lg:flex-row justify-between items-center gap-6">
                         {/* Logo y derechos */}
                         <div className="flex flex-col md:flex-row items-center gap-4">
                             <div className="flex items-center gap-3">
-                                <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center">
-                                    <span className="text-[#24bd89] font-bold text-lg">Q</span>
-                                </div>
+                                <img
+                                    src="/logo-dcode.png"
+                                    alt="DogmaCode"
+                                    className="w-12 h-12 object-contain filter brightness-0 invert"
+                                />
                                 <div className="text-white">
-                                    <h4 className="font-bold text-lg">Qualyzer</h4>
-                                    <p className="text-sm text-green-100">Soluciones Web Profesionales</p>
+                                    <h4 className="font-bold text-lg">DogmaCode</h4>
+                                    <p className="text-sm text-green-100">Web Solutions</p>
                                 </div>
                             </div>
                             <div className="hidden md:block w-px h-12 bg-green-300 mx-4"></div>
                             <div className="text-white text-sm text-center md:text-left">
-                                <p>&copy; {currentYear} Qualyzer. Todos los derechos reservados.</p>
+                                <p>&copy; {currentYear} DogmaCode. Todos los derechos reservados.</p>
                             </div>
                         </div>
 
