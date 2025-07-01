@@ -40,7 +40,7 @@ const HeroSection: React.FC = () => {
                 </h1>
                 <p className={`text-xl text-[#2f3240] mb-8 max-w-3xl mx-auto transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
                     Creamos páginas web modernas, elegantes y funcionales que impulsan tu negocio.
-                    Diseños únicos y experiencias excepcionales para tus clientes.
+                    Transformamos tus ideas en soluciones confiables.
                 </p>
                 <div className={`flex flex-col sm:flex-row gap-4 justify-center transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
                     <a href="#planes" className="bg-[#24bd89] text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl hover-scale transition-all text-center">

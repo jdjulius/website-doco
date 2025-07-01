@@ -34,41 +34,41 @@ const NuestroProceso: React.FC = () => {
     const processSteps = [
         {
             id: 1,
-            title: "Ideate",
+            title: "Idea",
             subtitle: "Conceptualización y Estrategia",
-            description: "Comenzamos entendiendo tu visión y objetivos. Realizamos una investigación profunda de tu mercado, competencia y audiencia objetivo para crear una estrategia sólida que guíe todo el proyecto.",
+            description: "Comprendemos a fondo la visión del cliente. Realizamos un análisis del mercado, competidores y usuarios objetivo para definir una estrategia clara y alineada al propósito del proyecto.",
             icon: "fi fi-ss-bulb",
             color: "bg-gray-100 text-gray-700"
         },
         {
             id: 2,
-            title: "Design",
-            subtitle: "Wireframes, Mockups y Prototipos",
-            description: "Creamos wireframes detallados y prototipos interactivos. Diseñamos la experiencia de usuario (UX) y la interfaz (UI) enfocándonos en la usabilidad, accesibilidad y conversión.",
+            title: "Diseño",
+            subtitle: "Experiencia de Usuario y Prototipado",
+            description: "Creamos wireframes y mockups funcionales que permiten visualizar la experiencia del usuario. El cliente participa activamente validando los flujos antes de pasar a desarrollo.",
             icon: "fi fi-ss-palette",
             color: "bg-gray-100 text-gray-700"
         },
         {
             id: 3,
-            title: "Develop",
+            title: "Desarrollo",
             subtitle: "Construcción y Codificación",
-            description: "Aquí es donde la magia sucede. Nuestros ingenieros de software altamente calificados construyen tu producto utilizando las tecnologías más avanzadas y las mejores prácticas de la industria. Adoptamos metodologías ágiles para garantizar un desarrollo eficiente, transparente y adaptable, entregando funcionalidades de alta calidad en cada iteración.",
+            description: "Codificamos el sitio o aplicación según el diseño aprobado, siguiendo estándares modernos de desarrollo web, frameworks actualizados y buenas prácticas. Se realizan pruebas internas de calidad en cada módulo.",
             icon: "fi fi-ss-rocket",
             color: "bg-[#24bd89] text-white"
         },
         {
             id: 4,
-            title: "Maintain",
-            subtitle: "Soporte y Optimización Continua",
-            description: "Proporcionamos mantenimiento continuo, actualizaciones de seguridad, optimización de rendimiento y soporte técnico para asegurar que tu sitio web funcione perfectamente a largo plazo.",
+            title: "Aceptación",
+            subtitle: "Validación del Cliente",
+            description: "Antes del lanzamiento oficial, realizamos una fase UAT con el cliente. Esta etapa permite validar que el sistema cumpla con los requerimientos funcionales, expectativas del negocio y experiencia final del usuario.",
             icon: "fi fi-ss-settings",
             color: "bg-gray-100 text-gray-700"
         },
         {
             id: 5,
-            title: "Scale",
-            subtitle: "Crecimiento y Evolución",
-            description: "Analizamos métricas de rendimiento y comportamiento del usuario para implementar mejoras continuas. Escalamos tu solución conforme crece tu negocio, añadiendo nuevas funcionalidades y optimizaciones.",
+            title: "Lanzamiento",
+            subtitle: "Publicacion de pagina web",
+            description: "Publicamos el sitio en el entorno de producción y aseguramos su correcto funcionamiento. Acompañamos el crecimiento del proyecto con soporte, mantenimiento y mejoras escalables según las necesidades del cliente.",
             icon: "fi fi-ss-arrow-up",
             color: "bg-gray-100 text-gray-700"
         }
