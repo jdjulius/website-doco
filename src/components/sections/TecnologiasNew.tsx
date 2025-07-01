@@ -153,31 +153,9 @@ const Tecnologias: React.FC = () => {
                                         {tech.description}
                                     </p>
 
-                                    {/* Indicador de progreso animado */}
-                                    <div className="mt-4">
-                                        <div className="w-full bg-gray-200 rounded-full h-1 overflow-hidden">
-                                            <div className={`
-                                                h-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] rounded-full
-                                                transition-all duration-1000 ease-out
-                                                ${hoveredTech === index ? 'w-full' : 'w-0'}
-                                            `}></div>
-                                        </div>
-                                    </div>
                                 </div>
 
-                                {/* Efectos de borde animados */}
-                                <div className={`
-                                    absolute inset-0 rounded-3xl transition-opacity duration-300
-                                    bg-gradient-to-r from-[#24bd89]/20 via-transparent to-[#24bd89]/20
-                                    ${hoveredTech === index ? 'opacity-100' : 'opacity-0'}
-                                `} style={{
-                                        background: hoveredTech === index
-                                            ? 'conic-gradient(from 0deg, #24bd89, transparent, #24bd89)'
-                                            : 'transparent',
-                                        WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
-                                        WebkitMaskComposite: 'xor',
-                                        padding: '2px'
-                                    }}></div>
+
                             </div>
                         ))}
                     </div>
@@ -206,10 +184,6 @@ const Tecnologias: React.FC = () => {
                                     <div className="text-sm sm:text-base text-gray-800 font-semibold">{stat.label}</div>
                                     <div className={`text-xs sm:text-sm text-gray-500 ${isVisible ? 'animate-shimmer' : ''}`} style={{ animationDelay: isVisible ? `${1.7 + index * 0.1}s` : '0s' }}>{stat.sublabel}</div>
 
-                                    {/* Línea de progreso */}
-                                    <div className="mt-3 w-full bg-gray-200 rounded-full h-1 overflow-hidden">
-                                        <div className={`h-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] rounded-full transition-all duration-1000 ease-out group-hover:w-full ${isVisible ? 'w-3/4 animate-glow' : 'w-0'}`} style={{ animationDelay: isVisible ? `${1.8 + index * 0.1}s` : '0s' }}></div>
-                                    </div>
                                 </div>
                             ))}
                         </div>

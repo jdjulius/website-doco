@@ -38,7 +38,7 @@ const Beneficios: React.FC = () => {
     const features = [
         {
             title: "Experiencia Comprobada",
-            description: "Más de 5 años creando soluciones web exitosas para empresas",
+            description: "Desarrollando sitios web que impulsan negocios y generan resultados reales.",
             icon: "fi fi-ss-trophy"
         },
         {
