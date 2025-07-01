@@ -8,6 +8,7 @@ import Beneficios from './components/sections/Beneficios';
 import NuestroProceso from './components/sections/NuestroProceso';
 import Partners from './components/sections/Partners';
 import Tecnologias from './components/sections/TecnologiasNew';
+import NuestroImpacto from './components/sections/NuestroImpacto';
 import Servicios from './components/sections/Servicios';
 import Planes from './components/sections/Planes';
 import Portafolio from './components/sections/Portafolio';
@@ -111,6 +112,7 @@ function App() {
       <Planes handlePlanSelection={handlePlanSelection} />
 
       <Tecnologias />
+      <NuestroImpacto />
       <Partners />
       <Portafolio />
       <Contacto

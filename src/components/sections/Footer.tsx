@@ -80,6 +80,7 @@ const Footer: React.FC = () => {
                                 <li><a href="#beneficios" className="hover:text-[#24bd89] transition-colors">Nuestros Beneficios</a></li>
                                 <li><a href="#nuestro-proceso" className="hover:text-[#24bd89] transition-colors">Nuestro Proceso</a></li>
                                 <li><a href="#tecnologias" className="hover:text-[#24bd89] transition-colors">Tecnologías</a></li>
+                                <li><a href="#nuestro-impacto" className="hover:text-[#24bd89] transition-colors">Nuestro Impacto</a></li>
                                 <li><a href="#partners" className="hover:text-[#24bd89] transition-colors">Aliados</a></li>
                                 <li><a href="#portafolio" className="hover:text-[#24bd89] transition-colors">Portafolio</a></li>
                                 <li><a href="#planes" className="hover:text-[#24bd89] transition-colors">Planes y Precios</a></li>

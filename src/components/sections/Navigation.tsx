@@ -40,6 +40,7 @@ const Navigation: React.FC = () => {
                         <a href="#servicios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Servicios</a>
                         <a href="#planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Planes</a>
                         <a href="#tecnologias" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Tech</a>
+                        <a href="#nuestro-impacto" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Impacto</a>
                         <a href="#partners" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Aliados</a>
                         <a href="#portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Portafolio</a>
                         <a href="#contacto" className="bg-[#24bd89] text-white px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base">
@@ -124,7 +125,15 @@ const Navigation: React.FC = () => {
                             className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
                         >
                             Tecnologías
-                        </a>                        <a
+                        </a>
+                        <a
+                            href="#nuestro-impacto"
+                            onClick={closeMenu}
+                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                        >
+                            Nuestro Impacto
+                        </a>
+                        <a
                             href="#partners"
                             onClick={closeMenu}
                             className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"

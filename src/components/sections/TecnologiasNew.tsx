@@ -60,10 +60,6 @@ const Tecnologias: React.FC = () => {
                     <div className="absolute bottom-32 left-20 w-1 h-1 bg-[#24bd89] rounded-full animate-ping" style={{ animationDelay: '2s' }}></div>
                     <div className="absolute bottom-10 right-10 w-1 h-1 bg-[#24bd89] rounded-full animate-ping" style={{ animationDelay: '0.5s' }}></div>
                 </div>
-
-                {/* Ondas de fondo */}
-                <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-[#24bd89]/5 to-transparent transform -skew-y-1"></div>
-                <div className="absolute bottom-0 right-0 w-full h-32 bg-gradient-to-t from-[#24bd89]/5 to-transparent transform skew-y-1"></div>
             </div>
 
             <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -158,35 +154,6 @@ const Tecnologias: React.FC = () => {
 
                             </div>
                         ))}
-                    </div>
-
-                    {/* Sección de estadísticas modernas */}
-                    <div className={`relative mt-16 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '1.2s' : '0s' }}>
-                        <div className={`text-center mb-8 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '1.3s' : '0s' }}>
-                            <h3 className="text-2xl font-bold text-gray-800 mb-2">Nuestro Impacto</h3>
-                            <div className="w-20 h-1 bg-[#24bd89] mx-auto rounded-full"></div>
-                        </div>
-
-                        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-                            {[
-                                { number: '50+', label: 'Proyectos', sublabel: 'Completados' },
-                                { number: '12+', label: 'Tecnologías', sublabel: 'Dominadas' },
-                                { number: '99%', label: 'Satisfacción', sublabel: 'del Cliente' },
-                                { number: '24/7', label: 'Soporte', sublabel: 'Técnico' }
-                            ].map((stat, index) => (
-                                <div
-                                    key={stat.label}
-                                    className={`text-center p-4 sm:p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 group border border-gray-100 hover:border-[#24bd89]/30 hover:scale-105 hover:-translate-y-2 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}
-                                    style={{ animationDelay: isVisible ? `${1.4 + index * 0.1}s` : '0s' }}
-                                >                                    <div className={`text-2xl sm:text-3xl font-bold text-[#24bd89] mb-2 group-hover:scale-110 transition-transform duration-300 ${isVisible ? 'animate-glow' : ''}`} style={{ animationDelay: isVisible ? `${1.6 + index * 0.1}s` : '0s' }}>
-                                        {stat.number}
-                                    </div>
-                                    <div className="text-sm sm:text-base text-gray-800 font-semibold">{stat.label}</div>
-                                    <div className={`text-xs sm:text-sm text-gray-500 ${isVisible ? 'animate-shimmer' : ''}`} style={{ animationDelay: isVisible ? `${1.7 + index * 0.1}s` : '0s' }}>{stat.sublabel}</div>
-
-                                </div>
-                            ))}
-                        </div>
                     </div>
                 </div>
             </div>
