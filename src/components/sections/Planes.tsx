@@ -34,201 +34,301 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
     }, []);
 
     return (
-        <section id="planes" ref={sectionRef} className="py-20 bg-[#2f3240]">
+        <section id="planes" ref={sectionRef} className="py-20 bg-white">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
                     <h2 className={`text-5xl md:text-6xl font-bold mb-4 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.2s' : '0s' }}>
-                        <span className="text-white">Planes de</span>
+                        <span className="text-[#2f3240]">Planes de</span>
                         <span className="block text-[#24bd89]">Páginas Web</span>
                     </h2>
-                    <p className={`text-xl text-gray-300 max-w-3xl mx-auto transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
+                    <p className={`text-xl text-gray-600 max-w-3xl mx-auto transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
                         Elige el plan perfecto para tu negocio. Todos incluyen diseño profesional y hosting
                     </p>
-                </div>                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+                </div>
+
+                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
                     {/* Plan Básico */}
-                    <div className={`bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-[#24bd89] transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-2 hover:shadow-xl ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
-                        <div className="text-center flex-1">
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2">Plan Básico</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 ${isVisible ? 'animate-glow' : ''}`}>
+                    <div className={`relative group bg-gradient-to-br from-white to-gray-50/50 backdrop-blur-lg border border-gray-200/60 rounded-2xl p-8 hover:border-[#24bd89]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#24bd89]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
+                        {/* Glow effect background */}
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#24bd89]/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        
+                        {/* Content */}
+                        <div className="relative z-10 text-center flex-1">
+                            {/* Badge */}
+                            <div className="inline-flex items-center px-3 py-1 rounded-full bg-gray-100 text-gray-600 text-sm font-medium mb-4">
+                                <span className="w-2 h-2 bg-gray-400 rounded-full mr-2"></span>
+                                Básico
+                            </div>
+                            
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Básico</h3>
+                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 ${isVisible ? 'animate-glow' : ''}`}>
                                 $299
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
+                            
+                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Diseño web profesional
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Diseño web profesional</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Hasta 5 páginas
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-75">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Hasta 5 páginas</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Responsive (móvil/tablet)
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-100">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Responsive (móvil/tablet)</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Formulario de contacto
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-150">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Formulario de contacto</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Optimización SEO básica
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-200">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Optimización SEO básica</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Hosting gratuito 1 año
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-250">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Hosting gratuito 1 año</span>
                                 </li>
                             </ul>
                         </div>
+                        
+                        {/* Button with enhanced styling */}
                         <button
                             onClick={() => handlePlanSelection('Plan Básico')}
-                            className="w-full bg-[#24bd89] text-white py-3 rounded-lg font-semibold hover:bg-[#1fa876] transition-all duration-300 mt-auto hover:scale-105"
+                            className="relative z-10 w-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#24bd89] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#24bd89]/25"
                         >
-                            Elegir Plan Básico
+                            <span className="relative z-10">Elegir Plan Básico</span>
+                            <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
 
                     {/* Plan Medio */}
-                    <div className={`bg-white border-2 border-gray-200 rounded-xl p-8 hover:border-[#24bd89] transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-2 hover:shadow-xl ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.7s' : '0s' }}>
-                        <div className="text-center flex-1">
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2">Plan Medio</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 ${isVisible ? 'animate-glow' : ''}`}>
+                    <div className={`relative group bg-gradient-to-br from-white to-blue-50/30 backdrop-blur-lg border border-blue-200/60 rounded-2xl p-8 hover:border-[#24bd89]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#24bd89]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.7s' : '0s' }}>
+                        {/* Glow effect background */}
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#24bd89]/5 to-blue-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        
+                        {/* Content */}
+                        <div className="relative z-10 text-center flex-1">
+                            {/* Badge */}
+                            <div className="inline-flex items-center px-3 py-1 rounded-full bg-blue-100 text-blue-600 text-sm font-medium mb-4">
+                                <span className="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
+                                Popular
+                            </div>
+                            
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Medio</h3>
+                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 ${isVisible ? 'animate-glow' : ''}`}>
                                 $449
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
+                            
+                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Todo lo del Plan Básico
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Todo lo del Plan Básico</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Hasta 8 páginas
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-75">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Hasta 8 páginas</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Blog básico integrado
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-100">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Blog básico integrado</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Galería de imágenes
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-150">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Galería de imágenes</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Integración Google Analytics
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-200">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Integración Google Analytics</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Chat en vivo básico
-                                </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Optimización SEO avanzada
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-250">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Chat en vivo básico</span>
                                 </li>
                             </ul>
                         </div>
+                        
+                        {/* Button with enhanced styling */}
                         <button
                             onClick={() => handlePlanSelection('Plan Medio')}
-                            className="w-full bg-[#24bd89] text-white py-3 rounded-lg font-semibold hover:bg-[#1fa876] transition-all duration-300 mt-auto hover:scale-105"
+                            className="relative z-10 w-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#24bd89] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#24bd89]/25"
                         >
-                            Elegir Plan Medio
+                            <span className="relative z-10">Elegir Plan Medio</span>
+                            <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
 
-                    {/* Plan Avanzado - Más Popular */}
-                    <div className={`bg-[#24bd89] text-white rounded-xl p-8 relative flex flex-col hover:scale-105 hover:-translate-y-2 hover:shadow-xl transition-all duration-500 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.8s' : '0s' }}>
-                        <div className="absolute -top-3 right-4 bg-yellow-400 text-gray-900 px-3 py-1 rounded-full text-sm font-semibold transition-all duration-300">
+                    {/* Plan Avanzado */}
+                    <div className={`relative group bg-gradient-to-br from-white to-purple-50/30 backdrop-blur-lg border-2 border-[#24bd89]/30 rounded-2xl p-8 hover:border-[#24bd89]/60 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-xl hover:shadow-2xl hover:shadow-[#24bd89]/20 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.8s' : '0s' }}>
+                        {/* Popular badge */}
+                        <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#24bd89] to-[#1fa876] text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg">
                             Más Popular
                         </div>
-                        <div className="text-center flex-1">
-                            <h3 className="text-2xl font-bold mb-2">Plan Avanzado</h3>
-                            <div className="text-4xl font-bold mb-6 transition-all duration-300">
-                                $599
-                                <span className="text-lg opacity-80 font-normal">/único pago</span>
+                        
+                        {/* Glow effect background */}
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#24bd89]/10 to-purple-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        
+                        {/* Content */}
+                        <div className="relative z-10 text-center flex-1">
+                            {/* Badge */}
+                            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#24bd89]/10 text-[#24bd89] text-sm font-medium mb-4 mt-4">
+                                <span className="w-2 h-2 bg-[#24bd89] rounded-full mr-2"></span>
+                                Recomendado
                             </div>
+                            
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Avanzado</h3>
+                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 ${isVisible ? 'animate-glow' : ''}`}>
+                                $699
+                                <span className="text-lg text-gray-500 font-normal">/único pago</span>
+                            </div>
+                            
+                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
-                                <li className="flex items-center">
-                                    <span className="text-green-300 mr-2">✓</span>
-                                    Todo lo del Plan Medio
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Todo lo del Plan Medio</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-300 mr-2">✓</span>
-                                    Hasta 12 páginas
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-75">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Hasta 15 páginas</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-300 mr-2">✓</span>
-                                    Blog avanzado con categorías
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-100">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">E-commerce básico (50 productos)</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-300 mr-2">✓</span>
-                                    E-commerce básico (hasta 30 productos)
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-150">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Panel de administración</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-300 mr-2">✓</span>
-                                    Integración redes sociales
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-200">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Integración redes sociales</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-300 mr-2">✓</span>
-                                    Sistema de reservas/citas
-                                </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-300 mr-2">✓</span>
-                                    Soporte prioritario
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-250">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Hosting gratuito 2 años</span>
                                 </li>
                             </ul>
                         </div>
+                        
+                        {/* Button with enhanced styling */}
                         <button
                             onClick={() => handlePlanSelection('Plan Avanzado')}
-                            className={`w-full bg-white text-[#24bd89] py-3 rounded-lg font-semibold hover:bg-gray-100 transition-all duration-300 mt-auto hover:scale-105 ${isVisible ? 'animate-glow' : ''}`}
+                            className="relative z-10 w-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#24bd89] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#24bd89]/25"
                         >
-                            Elegir Plan Avanzado
+                            <span className="relative z-10">Elegir Plan Avanzado</span>
+                            <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
 
                     {/* Plan Premium */}
-                    <div className={`bg-white border-2 border-gray-300 rounded-xl p-8 hover:border-[#24bd89] transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-2 hover:shadow-xl ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.9s' : '0s' }}>
-                        <div className="text-center flex-1">
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2">Plan Premium</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 ${isVisible ? 'animate-glow' : ''}`}>
-                                $799
+                    <div className={`relative group bg-gradient-to-br from-white to-yellow-50/30 backdrop-blur-lg border border-yellow-200/60 rounded-2xl p-8 hover:border-[#24bd89]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#24bd89]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.9s' : '0s' }}>
+                        {/* Glow effect background */}
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#24bd89]/5 to-yellow-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        
+                        {/* Content */}
+                        <div className="relative z-10 text-center flex-1">
+                            {/* Badge */}
+                            <div className="inline-flex items-center px-3 py-1 rounded-full bg-yellow-100 text-yellow-700 text-sm font-medium mb-4">
+                                <span className="w-2 h-2 bg-yellow-500 rounded-full mr-2"></span>
+                                Premium
+                            </div>
+                            
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Premium</h3>
+                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 ${isVisible ? 'animate-glow' : ''}`}>
+                                $999
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
+                            
+                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Todo lo del Plan Avanzado
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Todo lo del Plan Avanzado</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Páginas ilimitadas
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-75">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Páginas ilimitadas</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    E-commerce completo (productos ilimitados)
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-100">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">E-commerce completo (ilimitado)</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Panel de administración avanzado
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-150">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Panel administración avanzado</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Múltiples idiomas
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-200">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Múltiples idiomas</span>
                                 </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    API personalizada
-                                </li>
-                                <li className="flex items-center">
-                                    <span className="text-green-500 mr-2">✓</span>
-                                    Soporte 24/7 dedicado
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-250">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">Soporte 24/7 dedicado</span>
                                 </li>
                             </ul>
                         </div>
+                        
+                        {/* Button with enhanced styling */}
                         <button
                             onClick={() => handlePlanSelection('Plan Premium')}
-                            className="w-full bg-[#24bd89] text-white py-3 rounded-lg font-semibold hover:bg-[#1fa876] transition-all duration-300 mt-auto hover:scale-105"
+                            className="relative z-10 w-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#24bd89] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#24bd89]/25"
                         >
-                            Elegir Plan Premium
+                            <span className="relative z-10">Elegir Plan Premium</span>
+                            <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
                 </div>

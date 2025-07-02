@@ -340,3 +340,26 @@ body {
   animation: float-delayed 6s ease-in-out infinite;
   animation-delay: 2s;
 }
+
+/* Animaciones para los planes */
+@keyframes glow {
+  0%, 100% {
+    text-shadow: 0 0 10px rgba(36, 189, 137, 0.3);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(36, 189, 137, 0.6), 0 0 30px rgba(36, 189, 137, 0.4);
+  }
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite;
+}
+
+/* Mejoras para transiciones de planes */
+.plan-card {
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.plan-card:hover {
+  transform: translateY(-16px) scale(1.02);
+}

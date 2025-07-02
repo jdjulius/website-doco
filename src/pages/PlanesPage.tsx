@@ -1,0 +1,373 @@
+import React, { useEffect, useState, useRef } from 'react';
+import { trackPageView } from '../utils/analytics';
+import Planes from '../components/sections/Planes';
+
+const PlanesPage: React.FC = () => {
+    const [isComparativeVisible, setIsComparativeVisible] = useState(false);
+    const comparativeRef = useRef<HTMLElement>(null);
+
+    useEffect(() => {
+        trackPageView('/planes', 'DogmaCode - Planes y Precios');
+        window.scrollTo(0, 0);
+    }, []);
+
+    useEffect(() => {
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setIsComparativeVisible(true);
+                }
+            },
+            { threshold: 0.1 }
+        );
+
+        if (comparativeRef.current) {
+            observer.observe(comparativeRef.current);
+        }
+
+        return () => observer.disconnect();
+    }, []);
+
+    const handlePlanSelection = (planName: string) => {
+        // Navegar a la sección de contacto en la página principal
+        window.location.href = '/#contacto';
+    };
+
+    const handleContactAction = () => {
+        window.location.href = '/#contacto';
+    };
+
+    const planComparison = [
+        {
+            feature: "Número de Páginas",
+            basico: "Hasta 5",
+            medio: "Hasta 10",
+            avanzado: "Hasta 20",
+            premium: "Ilimitadas"
+        },
+        {
+            feature: "Diseño Responsive",
+            basico: "✓",
+            medio: "✓",
+            avanzado: "✓",
+            premium: "✓"
+        },
+        {
+            feature: "Formulario de Contacto",
+            basico: "✓",
+            medio: "✓",
+            avanzado: "✓",
+            premium: "✓"
+        },
+        {
+            feature: "SEO Básico",
+            basico: "✓",
+            medio: "✓",
+            avanzado: "✓",
+            premium: "✓"
+        },
+        {
+            feature: "Hosting Gratuito",
+            basico: "1 año",
+            medio: "1 año",
+            avanzado: "2 años",
+            premium: "3 años"
+        },
+        {
+            feature: "E-commerce",
+            basico: "✗",
+            medio: "Básico (20 productos)",
+            avanzado: "Avanzado (100 productos)",
+            premium: "Ilimitado"
+        },
+        {
+            feature: "Panel de Administración",
+            basico: "✗",
+            medio: "Básico",
+            avanzado: "Avanzado",
+            premium: "Completo"
+        },
+        {
+            feature: "Blog/Noticias",
+            basico: "✗",
+            medio: "✓",
+            avanzado: "✓",
+            premium: "✓"
+        },
+        {
+            feature: "Chat en Vivo",
+            basico: "✗",
+            medio: "✗",
+            avanzado: "✓",
+            premium: "✓"
+        },
+        {
+            feature: "Múltiples Idiomas",
+            basico: "✗",
+            medio: "✗",
+            avanzado: "✗",
+            premium: "✓"
+        },
+        {
+            feature: "API Personalizada",
+            basico: "✗",
+            medio: "✗",
+            avanzado: "✗",
+            premium: "✓"
+        },
+        {
+            feature: "Soporte",
+            basico: "Email",
+            medio: "Email + Chat",
+            avanzado: "Email + Chat + Teléfono",
+            premium: "24/7 Dedicado"
+        }
+    ];
+
+    return (
+        <div className="min-h-screen bg-[#f2f2f2]">
+            {/* Hero Banner */}
+            <section className="relative py-32 bg-[#0b170b] overflow-hidden">
+                {/* Efectos de fondo */}
+                <div className="absolute inset-0">
+                    {/* Símbolos de dinero y precio */}
+                    <div className="absolute inset-0 opacity-20">
+                        {[...Array(30)].map((_, i) => (
+                            <div
+                                key={i}
+                                className="absolute text-[#25a86b] text-xs font-mono animate-pulse"
+                                style={{
+                                    left: `${Math.random() * 100}%`,
+                                    top: `${Math.random() * 100}%`,
+                                    animationDelay: `${Math.random() * 3}s`,
+                                    animationDuration: `${2 + Math.random() * 2}s`
+                                }}
+                            >
+                                {['$', '€', '₹', '¥', '£', '%', '+', '='][Math.floor(Math.random() * 8)]}
+                            </div>
+                        ))}
+                    </div>
+                    
+                    {/* Círculos decorativos */}
+                    <div className="absolute top-20 left-10 w-96 h-96 bg-[#25a86b]/5 rounded-full blur-3xl animate-pulse"></div>
+                    <div className="absolute bottom-20 right-10 w-80 h-80 bg-[#25a86b]/3 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
+                    
+                    {/* Grid pattern */}
+                    <div className="absolute inset-0 opacity-5">
+                        <div className="w-full h-full" style={{
+                            backgroundImage: 'linear-gradient(#25a86b 1px, transparent 1px), linear-gradient(90deg, #25a86b 1px, transparent 1px)',
+                            backgroundSize: '50px 50px'
+                        }}></div>
+                    </div>
+                </div>
+
+                <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="text-center">
+                        {/* Badge superior */}
+                        <div className="inline-flex items-center space-x-2 bg-[#25a86b]/10 rounded-full px-6 py-3 mb-8 border border-[#25a86b]/20">
+                            <div className="w-2 h-2 bg-[#25a86b] rounded-full animate-ping"></div>
+                            <span className="text-[#25a86b] font-semibold text-sm tracking-wider uppercase">
+                                Planes Profesionales
+                            </span>
+                        </div>
+
+                        {/* Título principal */}
+                        <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold mb-8">
+                            <span className="text-white">Planes y</span>
+                            <br />
+                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25a86b] to-[#1a8a54]">
+                                Precios
+                            </span>
+                        </h1>
+
+                        {/* Descripción */}
+                        <p className="text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed mb-12">
+                            Encuentra el plan perfecto para hacer crecer tu negocio online con 
+                            <span className="text-[#25a86b] font-semibold"> soluciones profesionales</span> que 
+                            se adaptan a tus necesidades y presupuesto.
+                        </p>
+
+                        {/* Stats rápidas */}
+                        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+                            {[
+                                { number: '4', label: 'Planes Disponibles' },
+                                { number: '0', label: 'Costos Ocultos' },
+                                { number: '24/7', label: 'Soporte Técnico' },
+                                { number: '99.9%', label: 'Uptime Garantizado' }
+                            ].map((stat, index) => (
+                                <div key={stat.label} className="group">
+                                    <div className="bg-[#1a1a1a]/30 backdrop-blur-lg rounded-2xl p-6 border border-[#25a86b]/20 hover:border-[#25a86b]/40 transition-all duration-300 hover:scale-105">
+                                        <div className="text-3xl md:text-4xl font-bold text-[#25a86b] mb-2 group-hover:scale-110 transition-transform duration-300">
+                                            {stat.number}
+                                        </div>
+                                        <div className="text-sm md:text-base text-gray-300 font-medium">
+                                            {stat.label}
+                                        </div>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+
+                        {/* CTA */}
+                        <div className="mt-16">
+                            <div className="inline-flex items-center space-x-4 bg-gradient-to-r from-[#25a86b]/20 to-[#25a86b]/20 rounded-full px-8 py-4 border border-[#25a86b]/30">
+                                <span className="text-[#25a86b] font-medium text-lg">💰 Invierte en el futuro digital de tu negocio</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Plans Section */}
+            <Planes handlePlanSelection={handlePlanSelection} />
+
+            {/* Comparison Table Section */}
+            <section ref={comparativeRef} className="py-20 bg-white">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className={`text-center mb-16 transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+                        <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                            <span className="text-[#2f3240]">Comparativa</span>
+                            <span className="block text-[#24bd89]">Detallada</span>
+                        </h2>
+                        <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                            Compara todas las características de nuestros planes para tomar la mejor decisión
+                        </p>
+                        <div className="w-24 h-1 bg-[#24bd89] mx-auto mt-6 rounded-full"></div>
+                    </div>
+
+                    <div className={`overflow-x-auto transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: isComparativeVisible ? '0.2s' : '0s' }}>
+                        <table className="w-full bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+                            <thead className="bg-gradient-to-r from-[#2f3240] to-[#24bd89] text-white">
+                                <tr>
+                                    <th className="px-6 py-4 text-left font-semibold">Características</th>
+                                    <th className="px-6 py-4 text-center font-semibold">Básico</th>
+                                    <th className="px-6 py-4 text-center font-semibold">Medio</th>
+                                    <th className="px-6 py-4 text-center font-semibold">Avanzado</th>
+                                    <th className="px-6 py-4 text-center font-semibold bg-[#24bd89]/20">Premium</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {planComparison.map((row, index) => (
+                                    <tr 
+                                        key={row.feature} 
+                                        className={`border-b border-gray-100 hover:bg-gray-50 transition-colors ${index % 2 === 0 ? 'bg-gray-50/50' : 'bg-white'}`}
+                                    >
+                                        <td className="px-6 py-4 font-medium text-[#2f3240]">{row.feature}</td>
+                                        <td className="px-6 py-4 text-center">
+                                            {row.basico === '✓' ? (
+                                                <span className="text-green-500 text-xl">✓</span>
+                                            ) : row.basico === '✗' ? (
+                                                <span className="text-red-500 text-xl">✗</span>
+                                            ) : (
+                                                <span className="text-gray-700">{row.basico}</span>
+                                            )}
+                                        </td>
+                                        <td className="px-6 py-4 text-center">
+                                            {row.medio === '✓' ? (
+                                                <span className="text-green-500 text-xl">✓</span>
+                                            ) : row.medio === '✗' ? (
+                                                <span className="text-red-500 text-xl">✗</span>
+                                            ) : (
+                                                <span className="text-gray-700">{row.medio}</span>
+                                            )}
+                                        </td>
+                                        <td className="px-6 py-4 text-center">
+                                            {row.avanzado === '✓' ? (
+                                                <span className="text-green-500 text-xl">✓</span>
+                                            ) : row.avanzado === '✗' ? (
+                                                <span className="text-red-500 text-xl">✗</span>
+                                            ) : (
+                                                <span className="text-gray-700">{row.avanzado}</span>
+                                            )}
+                                        </td>
+                                        <td className="px-6 py-4 text-center bg-[#24bd89]/5">
+                                            {row.premium === '✓' ? (
+                                                <span className="text-green-500 text-xl">✓</span>
+                                            ) : row.premium === '✗' ? (
+                                                <span className="text-red-500 text-xl">✗</span>
+                                            ) : (
+                                                <span className="text-[#24bd89] font-medium">{row.premium}</span>
+                                            )}
+                                        </td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            {/* Call to Action Section */}
+            <section className="bg-gradient-to-r from-[#2f3240] to-[#24bd89] py-20">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+                        ¿Necesitas algo diferente?
+                    </h2>
+                    <p className="text-xl text-green-100 mb-8 max-w-3xl mx-auto">
+                        Contáctanos para crear un plan personalizado que se adapte perfectamente a las necesidades de tu negocio.
+                    </p>
+                    <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                        <button
+                            onClick={handleContactAction}
+                            className="bg-white text-[#2f3240] px-8 py-4 rounded-lg font-semibold hover:bg-green-50 transform hover:scale-105 transition-all duration-300 shadow-lg"
+                        >
+                            Solicitar Cotización
+                        </button>
+                        <button
+                            onClick={() => window.open('https://wa.me/593123456789', '_blank')}
+                            className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#2f3240] transform hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2"
+                        >
+                            <span>💬</span>
+                            WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            {/* FAQ Section */}
+            <section className="py-20 bg-gray-50">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="text-center mb-16">
+                        <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                            <span className="text-[#2f3240]">Preguntas</span>
+                            <span className="block text-[#24bd89]">Frecuentes</span>
+                        </h2>
+                    </div>
+
+                    <div className="space-y-6">
+                        <div className="bg-white rounded-lg shadow-md p-6">
+                            <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Qué incluye el hosting gratuito?</h3>
+                            <p className="text-gray-600">El hosting incluye certificado SSL, copias de seguridad automáticas, soporte técnico 24/7 y garantía de uptime del 99.9%.</p>
+                        </div>
+
+                        <div className="bg-white rounded-lg shadow-md p-6">
+                            <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Puedo cambiar de plan después?</h3>
+                            <p className="text-gray-600">Sí, puedes actualizar tu plan en cualquier momento. Solo pagas la diferencia y obtienes todas las características adicionales.</p>
+                        </div>
+
+                        <div className="bg-white rounded-lg shadow-md p-6">
+                            <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Cuánto tiempo toma desarrollar mi sitio web?</h3>
+                            <p className="text-gray-600">El tiempo de desarrollo varía según el plan: Básico (5-7 días), Medio (10-14 días), Avanzado (15-21 días), Premium (21-30 días).</p>
+                        </div>
+
+                        <div className="bg-white rounded-lg shadow-md p-6">
+                            <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Ofrecen garantía?</h3>
+                            <p className="text-gray-600">Sí, ofrecemos garantía de satisfacción de 30 días. Si no estás completamente satisfecho, te devolvemos tu dinero.</p>
+                        </div>
+                    </div>
+
+                    <div className="text-center mt-12">
+                        <button
+                            onClick={handleContactAction}
+                            className="bg-[#24bd89] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#1fa876] transform hover:scale-105 transition-all duration-300 shadow-lg"
+                        >
+                            ¿Tienes más preguntas? Contáctanos
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    );
+};
+
+export default PlanesPage;

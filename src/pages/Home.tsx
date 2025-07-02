@@ -40,13 +40,8 @@ const Home: React.FC<HomeProps> = ({
         <main>
             <HeroSection />
             <Beneficios />
-            <NuestroProceso />
-            <Partners />
-            <Tecnologias />
-            <NuestroImpacto />
             <Servicios />
             <Planes handlePlanSelection={handlePlanSelection} />
-            <Portafolio />
             <Contacto
                 formData={formData}
                 isSubmitting={isSubmitting}

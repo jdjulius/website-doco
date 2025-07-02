@@ -42,9 +42,10 @@ const Navigation: React.FC = () => {
                                 <Link to="/nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Nosotros</Link>
                                 <Link to="/tecnologia" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Tecnología</Link>
                                 <Link to="/portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Portafolio</Link>
-                                <a href="#contacto" className="bg-[#24bd89] text-white px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base">
+                                <Link to="/planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Planes</Link>
+                                <Link to="/contacto" className="bg-[#24bd89] text-white px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base">
                                     Contacto
-                                </a>
+                                </Link>
                             </>
                         ) : (
                             <>
@@ -52,7 +53,8 @@ const Navigation: React.FC = () => {
                                 <Link to="/nosotros" className={`transition-colors text-sm lg:text-base ${location.pathname === '/nosotros' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Nosotros</Link>
                                 <Link to="/tecnologia" className={`transition-colors text-sm lg:text-base ${location.pathname === '/tecnologia' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Tecnología</Link>
                                 <Link to="/portafolio" className={`transition-colors text-sm lg:text-base ${location.pathname === '/portafolio' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Portafolio</Link>
-                                <Link to="/#contacto" className="bg-[#24bd89] text-white px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base">
+                                <Link to="/planes" className={`transition-colors text-sm lg:text-base ${location.pathname === '/planes' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Planes</Link>
+                                <Link to="/contacto" className={`px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base ${location.pathname === '/contacto' ? 'bg-[#1fa875] text-white' : 'bg-[#24bd89] text-white'}`}>
                                     Contacto
                                 </Link>
                             </>
@@ -139,20 +141,20 @@ const Navigation: React.FC = () => {
                                 >
                                     Proceso
                                 </a>
-                                <a
-                                    href="#planes"
+                                <Link
+                                    to="/planes"
                                     onClick={closeMenu}
                                     className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
                                 >
                                     Planes
-                                </a>
-                                <a
-                                    href="#contacto"
+                                </Link>
+                                <Link
+                                    to="/contacto"
                                     onClick={closeMenu}
                                     className="block mx-3 mt-4 mb-2 px-4 py-3 bg-[#24bd89] text-white text-center rounded-full hover:bg-[#1fa876] hover:shadow-lg transition-all font-medium"
                                 >
                                     Contacto
-                                </a>
+                                </Link>
                             </>
                         ) : (
                             <>
@@ -199,16 +201,16 @@ const Navigation: React.FC = () => {
                                     Proceso
                                 </Link>
                                 <Link
-                                    to="/#planes"
+                                    to="/planes"
                                     onClick={closeMenu}
-                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                    className={`block px-3 py-2 hover:bg-gray-50 rounded-md transition-colors ${location.pathname === '/planes' ? 'text-[#24bd89] font-medium bg-gray-50' : 'text-[#2f3240] hover:text-[#24bd89]'}`}
                                 >
                                     Planes
                                 </Link>
                                 <Link
-                                    to="/#contacto"
+                                    to="/contacto"
                                     onClick={closeMenu}
-                                    className="block mx-3 mt-4 mb-2 px-4 py-3 bg-[#24bd89] text-white text-center rounded-full hover:bg-[#1fa876] hover:shadow-lg transition-all font-medium"
+                                    className={`block mx-3 mt-4 mb-2 px-4 py-3 text-white text-center rounded-full hover:shadow-lg transition-all font-medium ${location.pathname === '/contacto' ? 'bg-[#1fa875]' : 'bg-[#24bd89] hover:bg-[#1fa876]'}`}
                                 >
                                     Contacto
                                 </Link>
