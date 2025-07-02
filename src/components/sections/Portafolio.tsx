@@ -66,8 +66,8 @@ const Portafolio: React.FC = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                     <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                        <span className="text-gray-900">Nuestro</span>
-                        <span className="block text-[#24bd89]">Portafolio</span>
+                        <span className="text-gray-900">Proyectos</span>
+                        <span className="block text-[#24bd89]">Creados</span>
                     </h2>
                     <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                         Algunos de nuestros trabajos más recientes que demuestran nuestra calidad y creatividad
