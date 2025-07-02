@@ -53,13 +53,7 @@ const TecnologiaPage: React.FC = () => {
 
                 <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center">
-                        {/* Badge superior */}
-                        <div className="inline-flex items-center space-x-2 bg-[#25a86b]/10 rounded-full px-6 py-3 mb-8 border border-[#25a86b]/20">
-                            <div className="w-2 h-2 bg-[#25a86b] rounded-full animate-ping"></div>
-                            <span className="text-[#25a86b] font-semibold text-sm tracking-wider uppercase">
-                                Innovación Tecnológica
-                            </span>
-                        </div>
+                        
 
                         {/* Título principal */}
                         <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold mb-8">

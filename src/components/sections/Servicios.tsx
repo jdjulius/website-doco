@@ -87,8 +87,8 @@ const Servicios: React.FC = () => {
                             style={{ animationDelay: isVisible ? `${0.6 + index * 0.1}s` : '0s' }}
                             onClick={() => handleServiceClick(service.title)}
                         >
-                            <div className={`mb-3 sm:mb-4 text-center transition-all duration-300 ${isVisible ? 'animate-pulse-icon' : ''}`}>
-                                <i className={`${service.icon} text-2xl sm:text-3xl lg:text-4xl text-[#24bd89] transition-all duration-300 hover:scale-110 ${isVisible ? 'animate-glow' : ''}`} style={{ animationDelay: isVisible ? `${0.8 + index * 0.1}s` : '0s' }}></i>
+                            <div className={`mb-3 sm:mb-4 text-center transition-all duration-300 }`}>
+                                <i className={`${service.icon} text-2xl sm:text-3xl lg:text-4xl text-[#24bd89] transition-all duration-300 hover:scale-110 }`} style={{ animationDelay: isVisible ? `${0.8 + index * 0.1}s` : '0s' }}></i>
                             </div>
                             <h3 className="text-sm sm:text-lg lg:text-xl font-semibold mb-2 sm:mb-3 text-[#2f3240] text-center transition-all duration-300 hover:text-[#24bd89]">{service.title}</h3>
                             <p className={`text-xs sm:text-sm lg:text-base text-[#2f3240] text-center transition-all duration-300 ${isVisible ? 'animate-shimmer' : ''}`} style={{ animationDelay: isVisible ? `${1.0 + index * 0.1}s` : '0s' }}>{service.description}</p>

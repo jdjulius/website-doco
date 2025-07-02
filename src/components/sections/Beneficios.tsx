@@ -88,8 +88,8 @@ const Beneficios: React.FC = () => {
                             style={{ animationDelay: isVisible ? `${0.6 + index * 0.1}s` : '0s' }}
                             onClick={() => handleBenefitClick(feature.title)}
                         >
-                            <div className={`benefit-icon flex items-center justify-center mx-auto mb-3 sm:mb-4 transform transition-transform duration-300 hover:scale-110 ${isVisible ? 'animate-pulse-icon' : ''}`}>
-                                <i className={`${feature.icon} text-2xl sm:text-3xl lg:text-4xl text-[#24bd89] transition-all duration-300 hover:text-[#1fa876] ${isVisible ? 'animate-glow' : ''}`} style={{ animationDelay: isVisible ? `${0.8 + index * 0.1}s` : '0s' }}></i>
+                            <div className={`benefit-icon flex items-center justify-center mx-auto mb-3 sm:mb-4 transform transition-transform duration-300 hover:scale-110 }`}>
+                                <i className={`${feature.icon} text-2xl sm:text-3xl lg:text-4xl text-[#24bd89] transition-all duration-300 hover:text-[#1fa876]}`} style={{ animationDelay: isVisible ? `${0.8 + index * 0.1}s` : '0s' }}></i>
                             </div>
                             <h3 className="text-sm sm:text-base lg:text-lg font-semibold text-white mb-2 sm:mb-3 transition-all duration-300 hover:text-[#24bd89]">{feature.title}</h3>
                             <p className={`text-xs sm:text-sm lg:text-base text-gray-300 transition-all duration-300 hover:text-gray-200 ${isVisible ? 'animate-shimmer' : ''}`} style={{ animationDelay: isVisible ? `${1.0 + index * 0.1}s` : '0s' }}>{feature.description}</p>

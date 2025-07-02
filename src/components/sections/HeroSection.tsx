@@ -43,10 +43,10 @@ const HeroSection: React.FC = () => {
                     Transformamos tus ideas en soluciones confiables.
                 </p>
                 <div className={`flex flex-col sm:flex-row gap-4 justify-center transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
-                    <a href="#planes" className="bg-[#24bd89] text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl hover-scale transition-all text-center">
+                    <a href="/planes" className="bg-[#24bd89] text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl hover-scale transition-all text-center">
                         Ver Planes
                     </a>
-                    <a href="#portafolio" className={`border-2 border-[#24bd89] text-[#24bd89] px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#24bd89] hover:text-white hover-scale transition-all text-center ${isVisible ? 'animate-glow' : ''}`}>
+                    <a href="/portafolio" className="border-2 border-[#24bd89] text-[#24bd89] px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#24bd89] hover:text-white hover-scale transition-all text-center">
                         Ver Portafolio
                     </a>
                 </div>

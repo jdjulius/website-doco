@@ -61,7 +61,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             </div>
                             
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Básico</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 ${isVisible ? 'animate-glow' : ''}`}>
+                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 $299
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
@@ -131,7 +131,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             </div>
                             
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Medio</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 ${isVisible ? 'animate-glow' : ''}`}>
+                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 $449
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
@@ -206,7 +206,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             </div>
                             
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Avanzado</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 ${isVisible ? 'animate-glow' : ''}`}>
+                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 $699
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
@@ -276,7 +276,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             </div>
                             
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Premium</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 ${isVisible ? 'animate-glow' : ''}`}>
+                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 $999
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
