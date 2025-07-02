@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import SobreNosotrosBanner from '../components/sections/SobreNosotrosBanner';
 import MisionVision from '../components/sections/MisionVision';
 import NuestroProceso from '../components/sections/NuestroProceso';
+import Testimonios from '../components/sections/Testimonios';
 
 // Import analytics
 import { initGA, trackPageView } from '../utils/analytics';
@@ -18,6 +19,7 @@ const NosotrosPage: React.FC = () => {
             <SobreNosotrosBanner />
             <MisionVision />
             <NuestroProceso />
+            <Testimonios />
         </div>
     );
 };

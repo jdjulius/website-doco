@@ -31,7 +31,7 @@ const SobreNosotrosBanner: React.FC = () => {
     }, []);
 
     return (
-        <section id="sobre-nosotros-banner" ref={sectionRef} className="relative pt-32 pb-20 bg-gradient-to-br from-[#e9f7f0] via-[#ffffff] to-[#f2f2f2] overflow-hidden">
+        <section id="sobre-nosotros-banner" ref={sectionRef} className="relative pt-32 pb-20 bg-[#ffffff] overflow-hidden">
             {/* Efectos de fondo modernos */}
             <div className="absolute inset-0">
                 {/* Puntos animados */}
