@@ -1,8 +1,10 @@
 import type React from 'react';
 import { useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 
 const Navigation: React.FC = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
+    const location = useLocation();
 
     const toggleMenu = () => {
         setIsMenuOpen(!isMenuOpen);
@@ -18,7 +20,7 @@ const Navigation: React.FC = () => {
                 <div className="flex justify-between h-28">
                     {/* Logo */}
                     <div className="flex items-center">
-                        <a href="#inicio" className="flex items-center space-x-3">
+                        <Link to="/" className="flex items-center space-x-3">
                             <img
                                 src="/logo-dcode.png"
                                 alt="Dogma Code Logo"
@@ -31,21 +33,36 @@ const Navigation: React.FC = () => {
                                 </h1>
                                 <span className="text-base text-gray-500 leading-none hidden sm:block">Web Solutions</span>
                             </div>
-                        </a>
+                        </Link>
                     </div>                    {/* Desktop Menu */}
                     <div className="hidden md:flex items-center space-x-4 lg:space-x-6">
-                        <a href="#inicio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Inicio</a>
-                        <a href="#beneficios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Beneficios</a>
-                        <a href="#nuestro-proceso" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Proceso</a>
-                        <a href="#servicios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Servicios</a>
-                        <a href="#planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Planes</a>
-                        <a href="#tecnologias" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Tech</a>
-                        <a href="#nuestro-impacto" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Impacto</a>
-                        <a href="#partners" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Aliados</a>
-                        <a href="#portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Portafolio</a>
-                        <a href="#contacto" className="bg-[#24bd89] text-white px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base">
-                            Contactar
-                        </a>
+                        {location.pathname === '/' ? (
+                            <>
+                                <a href="#inicio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Inicio</a>
+                                <Link to="/nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Nosotros</Link>
+                                <a href="#tecnologias" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Tecnología</a>
+                                <a href="#portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Portafolio</a>
+                                <a href="#servicios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Servicios</a>
+                                <a href="#nuestro-proceso" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Proceso</a>
+                                <a href="#planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Planes</a>
+                                <a href="#contacto" className="bg-[#24bd89] text-white px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base">
+                                    Contacto
+                                </a>
+                            </>
+                        ) : (
+                            <>
+                                <Link to="/" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Inicio</Link>
+                                <Link to="/nosotros" className={`transition-colors text-sm lg:text-base ${location.pathname === '/nosotros' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Nosotros</Link>
+                                <Link to="/#tecnologias" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Tecnología</Link>
+                                <Link to="/#portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Portafolio</Link>
+                                <Link to="/#servicios" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Servicios</Link>
+                                <Link to="/#nuestro-proceso" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Proceso</Link>
+                                <Link to="/#planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Planes</Link>
+                                <Link to="/#contacto" className="bg-[#24bd89] text-white px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base">
+                                    Contacto
+                                </Link>
+                            </>
+                        )}
                     </div>
 
                     {/* Mobile Menu Button */}
@@ -84,76 +101,125 @@ const Navigation: React.FC = () => {
                     ? 'max-h-screen opacity-100'
                     : 'max-h-0 opacity-0'
                     } overflow-hidden`}>                    <div className="px-2 pt-2 pb-4 space-y-1 bg-white border-t border-gray-200">
-                        <a
-                            href="#inicio"
-                            onClick={closeMenu}
-                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
-                        >
-                            Inicio
-                        </a>
-                        <a
-                            href="#beneficios"
-                            onClick={closeMenu}
-                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
-                        >
-                            Beneficios
-                        </a>
-                        <a
-                            href="#nuestro-proceso"
-                            onClick={closeMenu}
-                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
-                        >
-                            Proceso
-                        </a>
-                        <a
-                            href="#servicios"
-                            onClick={closeMenu}
-                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
-                        >
-                            Servicios
-                        </a>
-                        <a
-                            href="#planes"
-                            onClick={closeMenu}
-                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
-                        >
-                            Planes
-                        </a>
-                        <a
-                            href="#tecnologias"
-                            onClick={closeMenu}
-                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
-                        >
-                            Tecnologías
-                        </a>
-                        <a
-                            href="#nuestro-impacto"
-                            onClick={closeMenu}
-                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
-                        >
-                            Nuestro Impacto
-                        </a>
-                        <a
-                            href="#partners"
-                            onClick={closeMenu}
-                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
-                        >
-                            Aliados
-                        </a>
-                        <a
-                            href="#portafolio"
-                            onClick={closeMenu}
-                            className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
-                        >
-                            Portafolio
-                        </a>
-                        <a
-                            href="#contacto"
-                            onClick={closeMenu}
-                            className="block mx-3 mt-4 mb-2 px-4 py-3 bg-[#24bd89] text-white text-center rounded-full hover:bg-[#1fa876] hover:shadow-lg transition-all font-medium"
-                        >
-                            Contactar
-                        </a>
+                        {location.pathname === '/' ? (
+                            <>
+                                <a
+                                    href="#inicio"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Inicio
+                                </a>
+                                <Link
+                                    to="/nosotros"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Nosotros
+                                </Link>
+                                <a
+                                    href="#tecnologias"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Tecnología
+                                </a>
+                                <a
+                                    href="#portafolio"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Portafolio
+                                </a>
+                                <a
+                                    href="#servicios"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Servicios
+                                </a>
+                                <a
+                                    href="#nuestro-proceso"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Proceso
+                                </a>
+                                <a
+                                    href="#planes"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Planes
+                                </a>
+                                <a
+                                    href="#contacto"
+                                    onClick={closeMenu}
+                                    className="block mx-3 mt-4 mb-2 px-4 py-3 bg-[#24bd89] text-white text-center rounded-full hover:bg-[#1fa876] hover:shadow-lg transition-all font-medium"
+                                >
+                                    Contacto
+                                </a>
+                            </>
+                        ) : (
+                            <>
+                                <Link
+                                    to="/"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Inicio
+                                </Link>
+                                <Link
+                                    to="/nosotros"
+                                    onClick={closeMenu}
+                                    className={`block px-3 py-2 hover:bg-gray-50 rounded-md transition-colors ${location.pathname === '/nosotros' ? 'text-[#24bd89] font-medium bg-gray-50' : 'text-[#2f3240] hover:text-[#24bd89]'}`}
+                                >
+                                    Nosotros
+                                </Link>
+                                <Link
+                                    to="/#tecnologias"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Tecnología
+                                </Link>
+                                <Link
+                                    to="/#portafolio"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Portafolio
+                                </Link>
+                                <Link
+                                    to="/#servicios"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Servicios
+                                </Link>
+                                <Link
+                                    to="/#nuestro-proceso"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Proceso
+                                </Link>
+                                <Link
+                                    to="/#planes"
+                                    onClick={closeMenu}
+                                    className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
+                                >
+                                    Planes
+                                </Link>
+                                <Link
+                                    to="/#contacto"
+                                    onClick={closeMenu}
+                                    className="block mx-3 mt-4 mb-2 px-4 py-3 bg-[#24bd89] text-white text-center rounded-full hover:bg-[#1fa876] hover:shadow-lg transition-all font-medium"
+                                >
+                                    Contacto
+                                </Link>
+                            </>
+                        )}
                     </div>
                 </div>
             </div>

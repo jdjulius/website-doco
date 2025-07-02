@@ -1,0 +1,25 @@
+import React, { useEffect } from 'react';
+import SobreNosotrosBanner from '../components/sections/SobreNosotrosBanner';
+import MisionVision from '../components/sections/MisionVision';
+import NuestroProceso from '../components/sections/NuestroProceso';
+
+// Import analytics
+import { initGA, trackPageView } from '../utils/analytics';
+
+const NosotrosPage: React.FC = () => {
+    // Initialize Google Analytics
+    useEffect(() => {
+        initGA();
+        trackPageView('/nosotros', 'DogmaCode - Sobre Nosotros');
+    }, []);
+
+    return (
+        <div className="min-h-screen bg-[#f2f2f2]">
+            <SobreNosotrosBanner />
+            <MisionVision />
+            <NuestroProceso />
+        </div>
+    );
+};
+
+export default NosotrosPage;

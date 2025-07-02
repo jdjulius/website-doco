@@ -1,20 +1,14 @@
 import React, { useState, useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
 // Import components
 import Navigation from './components/sections/Navigation';
-import HeroSection from './components/sections/HeroSection';
-import SobreNosotros from './components/sections/SobreNosotros';
-import Beneficios from './components/sections/Beneficios';
-import NuestroProceso from './components/sections/NuestroProceso';
-import Partners from './components/sections/Partners';
-import Tecnologias from './components/sections/TecnologiasNew';
-import NuestroImpacto from './components/sections/NuestroImpacto';
-import Servicios from './components/sections/Servicios';
-import Planes from './components/sections/Planes';
-import Portafolio from './components/sections/Portafolio';
-import Contacto from './components/sections/Contacto';
 import Footer from './components/sections/Footer';
 import WhatsAppButton from './components/sections/WhatsAppButton';
+
+// Import pages
+import Home from './pages/Home';
+import NosotrosPage from './pages/NosotrosPage';
 
 // Import email service
 import { sendContactEmail } from './services/emailService';
@@ -101,30 +95,29 @@ function App() {
       setTimeout(() => setSubmitMessage(''), 8000);
     }
   }; return (
-    <div className="min-h-screen bg-gray-50">
-      <Navigation />
-      <HeroSection />
-      {/* <SobreNosotros /> */}
-      <Beneficios />
-      <NuestroProceso />
-      <Servicios />
-
-      <Planes handlePlanSelection={handlePlanSelection} />
-
-      <Tecnologias />
-      <NuestroImpacto />
-      <Partners />
-      <Portafolio />
-      <Contacto
-        formData={formData}
-        isSubmitting={isSubmitting}
-        submitMessage={submitMessage}
-        handleInputChange={handleInputChange}
-        handleSubmit={handleSubmit}
-      />
-      <Footer />
-      <WhatsAppButton />
-    </div>
+    <Router>
+      <div className="min-h-screen bg-gray-50">
+        <Navigation />
+        <Routes>
+          <Route
+            path="/"
+            element={
+              <Home
+                formData={formData}
+                isSubmitting={isSubmitting}
+                submitMessage={submitMessage}
+                handlePlanSelection={handlePlanSelection}
+                handleFormSubmit={handleSubmit}
+                handleInputChange={handleInputChange}
+              />
+            }
+          />
+          <Route path="/nosotros" element={<NosotrosPage />} />
+        </Routes>
+        <Footer />
+        <WhatsAppButton />
+      </div>
+    </Router>
   );
 }
 
