@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Contacto from '../components/sections/Contacto';
 import { sendContactEmail } from '../services/emailService';
 import { trackFormSubmission } from '../utils/analytics';
@@ -14,6 +14,11 @@ const ContactoPage: React.FC = () => {
 
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [submitMessage, setSubmitMessage] = useState('');
+
+    // Scroll to top when component mounts
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, []);
 
     const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
         const { name, value } = e.target;
@@ -70,26 +75,20 @@ const ContactoPage: React.FC = () => {
                     <div className="absolute top-20 right-20 w-64 h-64 bg-[#24bd89] rounded-full blur-3xl transform rotate-45"></div>
                     <div className="absolute bottom-10 left-10 w-48 h-48 bg-[#2f3240] rounded-full blur-2xl"></div>
                 </div>
-                
+
                 {/* Elegant geometric pattern */}
                 <div className="absolute inset-0 opacity-5">
-                    <div className="absolute top-0 left-0 w-full h-full" 
-                         style={{
-                             backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2324bd89' fill-opacity='0.05'%3E%3Cpolygon points='50 0 60 40 100 50 60 60 50 100 40 60 0 50 40 40'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-                             backgroundSize: '100px 100px'
-                         }}>
+                    <div className="absolute top-0 left-0 w-full h-full"
+                        style={{
+                            backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2324bd89' fill-opacity='0.05'%3E%3Cpolygon points='50 0 60 40 100 50 60 60 50 100 40 60 0 50 40 40'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+                            backgroundSize: '100px 100px'
+                        }}>
                     </div>
                 </div>
 
                 <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center">
-                        {/* Elegant badge */}
-                        <div className="inline-flex items-center px-6 py-3 bg-white border border-gray-200 rounded-full text-[#2f3240] text-sm font-medium mb-8 shadow-sm hover:shadow-md transition-shadow">
-                            <div className="w-2 h-2 bg-[#24bd89] rounded-full mr-3 animate-pulse"></div>
-                            Estamos disponibles para tu proyecto
-                        </div>
-
-                        {/* Elegant main title */}
+                         {/* Elegant main title */}
                         <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight text-[#2f3240]">
                             Construyamos algo
                             <span className="block text-[#24bd89] mt-2">extraordinario juntos</span>
@@ -97,7 +96,7 @@ const ContactoPage: React.FC = () => {
 
                         {/* Refined subtitle */}
                         <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-12 leading-relaxed">
-                            Transformamos ideas en experiencias digitales únicas. 
+                            Transformamos ideas en experiencias digitales únicas.
                             Cuéntanos tu visión y la haremos realidad con la más alta calidad.
                         </p>
 
@@ -155,7 +154,7 @@ const ContactoPage: React.FC = () => {
                 {/* Background decoration */}
                 <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-[#24bd89]/5 to-transparent rounded-full blur-3xl"></div>
                 <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-tr from-[#2f3240]/5 to-transparent rounded-full blur-3xl"></div>
-                
+
                 <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-16">
                         <h2 className="text-3xl md:text-4xl font-bold text-[#2f3240] mb-4">
@@ -173,7 +172,7 @@ const ContactoPage: React.FC = () => {
                             </div>
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-4">Respuesta Rápida</h3>
                             <p className="text-gray-600 leading-relaxed">
-                                Respondemos a todos los mensajes en menos de 24 horas, 
+                                Respondemos a todos los mensajes en menos de 24 horas,
                                 porque entendemos que tu tiempo es valioso
                             </p>
                         </div>
@@ -203,7 +202,7 @@ const ContactoPage: React.FC = () => {
                 </div>
             </section>
 
-           
+
         </main>
     );
 };

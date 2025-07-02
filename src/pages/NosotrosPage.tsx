@@ -8,8 +8,9 @@ import Testimonios from '../components/sections/Testimonios';
 import { initGA, trackPageView } from '../utils/analytics';
 
 const NosotrosPage: React.FC = () => {
-    // Initialize Google Analytics
+    // Initialize Google Analytics and scroll to top
     useEffect(() => {
+        window.scrollTo(0, 0);
         initGA();
         trackPageView('/nosotros', 'DogmaCode - Sobre Nosotros');
     }, []);

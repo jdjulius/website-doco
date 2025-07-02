@@ -14,6 +14,10 @@ const Navigation: React.FC = () => {
         setIsMenuOpen(false);
     };
 
+    const handleScrollToTop = () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
     return (
         <nav className="bg-white shadow-lg fixed w-full z-50">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -39,22 +43,22 @@ const Navigation: React.FC = () => {
                         {location.pathname === '/' ? (
                             <>
                                 <a href="#inicio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Inicio</a>
-                                <Link to="/nosotros" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Nosotros</Link>
-                                <Link to="/tecnologia" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Tecnología</Link>
-                                <Link to="/portafolio" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Portafolio</Link>
-                                <Link to="/planes" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Planes</Link>
-                                <Link to="/contacto" className="bg-[#24bd89] text-white px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base">
+                                <Link to="/nosotros" onClick={handleScrollToTop} className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Nosotros</Link>
+                                <Link to="/tecnologia" onClick={handleScrollToTop} className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Tecnología</Link>
+                                <Link to="/portafolio" onClick={handleScrollToTop} className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Portafolio</Link>
+                                <Link to="/planes" onClick={handleScrollToTop} className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Planes</Link>
+                                <Link to="/contacto" onClick={handleScrollToTop} className="bg-[#24bd89] text-white px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base">
                                     Contacto
                                 </Link>
                             </>
                         ) : (
                             <>
-                                <Link to="/" className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Inicio</Link>
-                                <Link to="/nosotros" className={`transition-colors text-sm lg:text-base ${location.pathname === '/nosotros' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Nosotros</Link>
-                                <Link to="/tecnologia" className={`transition-colors text-sm lg:text-base ${location.pathname === '/tecnologia' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Tecnología</Link>
-                                <Link to="/portafolio" className={`transition-colors text-sm lg:text-base ${location.pathname === '/portafolio' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Portafolio</Link>
-                                <Link to="/planes" className={`transition-colors text-sm lg:text-base ${location.pathname === '/planes' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Planes</Link>
-                                <Link to="/contacto" className={`px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base ${location.pathname === '/contacto' ? 'bg-[#1fa875] text-white' : 'bg-[#24bd89] text-white'}`}>
+                                <Link to="/" onClick={handleScrollToTop} className="text-[#2f3240] hover:text-[#24bd89] transition-colors text-sm lg:text-base">Inicio</Link>
+                                <Link to="/nosotros" onClick={handleScrollToTop} className={`transition-colors text-sm lg:text-base ${location.pathname === '/nosotros' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Nosotros</Link>
+                                <Link to="/tecnologia" onClick={handleScrollToTop} className={`transition-colors text-sm lg:text-base ${location.pathname === '/tecnologia' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Tecnología</Link>
+                                <Link to="/portafolio" onClick={handleScrollToTop} className={`transition-colors text-sm lg:text-base ${location.pathname === '/portafolio' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Portafolio</Link>
+                                <Link to="/planes" onClick={handleScrollToTop} className={`transition-colors text-sm lg:text-base ${location.pathname === '/planes' ? 'text-[#24bd89] font-medium' : 'text-[#2f3240] hover:text-[#24bd89]'}`}>Planes</Link>
+                                <Link to="/contacto" onClick={handleScrollToTop} className={`px-4 lg:px-6 py-2 rounded-full hover:shadow-lg transition-all text-sm lg:text-base ${location.pathname === '/contacto' ? 'bg-[#1fa875] text-white' : 'bg-[#24bd89] text-white'}`}>
                                     Contacto
                                 </Link>
                             </>
@@ -108,21 +112,21 @@ const Navigation: React.FC = () => {
                                 </a>
                                 <Link
                                     to="/nosotros"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
                                 >
                                     Nosotros
                                 </Link>
                                 <Link
                                     to="/tecnologia"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
                                 >
                                     Tecnología
                                 </Link>
                                 <Link
                                     to="/portafolio"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
                                 >
                                     Portafolio
@@ -143,14 +147,14 @@ const Navigation: React.FC = () => {
                                 </a>
                                 <Link
                                     to="/planes"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
                                 >
                                     Planes
                                 </Link>
                                 <Link
                                     to="/contacto"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className="block mx-3 mt-4 mb-2 px-4 py-3 bg-[#24bd89] text-white text-center rounded-full hover:bg-[#1fa876] hover:shadow-lg transition-all font-medium"
                                 >
                                     Contacto
@@ -160,28 +164,28 @@ const Navigation: React.FC = () => {
                             <>
                                 <Link
                                     to="/"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className="block px-3 py-2 text-[#2f3240] hover:text-[#24bd89] hover:bg-gray-50 rounded-md transition-colors"
                                 >
                                     Inicio
                                 </Link>
                                 <Link
                                     to="/nosotros"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className={`block px-3 py-2 hover:bg-gray-50 rounded-md transition-colors ${location.pathname === '/nosotros' ? 'text-[#24bd89] font-medium bg-gray-50' : 'text-[#2f3240] hover:text-[#24bd89]'}`}
                                 >
                                     Nosotros
                                 </Link>
                                 <Link
                                     to="/tecnologia"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className={`block px-3 py-2 hover:bg-gray-50 rounded-md transition-colors ${location.pathname === '/tecnologia' ? 'text-[#24bd89] font-medium bg-gray-50' : 'text-[#2f3240] hover:text-[#24bd89]'}`}
                                 >
                                     Tecnología
                                 </Link>
                                 <Link
                                     to="/portafolio"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className={`block px-3 py-2 hover:bg-gray-50 rounded-md transition-colors ${location.pathname === '/portafolio' ? 'text-[#24bd89] font-medium bg-gray-50' : 'text-[#2f3240] hover:text-[#24bd89]'}`}
                                 >
                                     Portafolio
@@ -202,14 +206,14 @@ const Navigation: React.FC = () => {
                                 </Link>
                                 <Link
                                     to="/planes"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className={`block px-3 py-2 hover:bg-gray-50 rounded-md transition-colors ${location.pathname === '/planes' ? 'text-[#24bd89] font-medium bg-gray-50' : 'text-[#2f3240] hover:text-[#24bd89]'}`}
                                 >
                                     Planes
                                 </Link>
                                 <Link
                                     to="/contacto"
-                                    onClick={closeMenu}
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className={`block mx-3 mt-4 mb-2 px-4 py-3 text-white text-center rounded-full hover:shadow-lg transition-all font-medium ${location.pathname === '/contacto' ? 'bg-[#1fa875]' : 'bg-[#24bd89] hover:bg-[#1fa876]'}`}
                                 >
                                     Contacto

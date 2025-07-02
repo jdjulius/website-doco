@@ -7,8 +7,9 @@ import NuestroImpacto from '../components/sections/NuestroImpacto';
 import { initGA, trackPageView } from '../utils/analytics';
 
 const TecnologiaPage: React.FC = () => {
-    // Initialize Google Analytics
+    // Initialize Google Analytics and scroll to top
     useEffect(() => {
+        window.scrollTo(0, 0);
         initGA();
         trackPageView('/tecnologia', 'DogmaCode - Tecnología');
     }, []);
