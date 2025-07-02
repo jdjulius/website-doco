@@ -39,7 +39,6 @@ const Home: React.FC<HomeProps> = ({
     return (
         <main>
             <HeroSection />
-            <SobreNosotros />
             <Beneficios />
             <NuestroProceso />
             <Partners />
