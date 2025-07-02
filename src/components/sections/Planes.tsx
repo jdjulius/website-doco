@@ -34,16 +34,75 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
     }, []);
 
     return (
-        <section id="planes" ref={sectionRef} className="py-20 bg-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
-                    <h2 className={`text-5xl md:text-6xl font-bold mb-4 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.2s' : '0s' }}>
-                        <span className="text-[#2f3240]">Planes de</span>
-                        <span className="block text-[#24bd89]">Páginas Web</span>
+        <section id="planes" ref={sectionRef} className="py-20 bg-gradient-to-br from-gray-50 to-white relative overflow-hidden">
+            {/* Background decorative elements */}
+            <div className="absolute inset-0 opacity-5">
+                <div className="absolute top-20 left-20 w-72 h-72 bg-[#24bd89] rounded-full blur-3xl"></div>
+                <div className="absolute bottom-20 right-20 w-96 h-96 bg-[#2f3240] rounded-full blur-3xl"></div>
+            </div>
+            
+            {/* Subtle pattern overlay */}
+            <div className="absolute inset-0 opacity-10">
+                <div className="absolute top-0 left-0 w-full h-full" 
+                     style={{
+                         backgroundImage: `url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2324bd89' fill-opacity='0.05'%3E%3Cpath d='M40 40c0-11.046-8.954-20-20-20s-20 8.954-20 20 8.954 20 20 20 20-8.954 20-20zm0 0c0 11.046 8.954 20 20 20s20-8.954 20-20-8.954-20-20-20-20 8.954-20 20z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+                         backgroundSize: '80px 80px'
+                     }}>
+                </div>
+            </div>
+
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                {/* Modern Header */}
+                <div className={`text-center mb-20 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
+                    {/* Badge/Tag */}
+                    <div className="inline-flex items-center px-6 py-3 bg-white border border-gray-200 rounded-full text-[#2f3240] text-sm font-medium mb-8 shadow-sm hover:shadow-md transition-shadow">
+                        <div className="w-2 h-2 bg-[#24bd89] rounded-full mr-3 animate-pulse"></div>
+                        Planes diseñados para tu éxito
+                    </div>
+
+                    {/* Main Title */}
+                    <h2 className={`text-4xl md:text-6xl lg:text-7xl font-bold mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.2s' : '0s' }}>
+                        <span className="text-[#2f3240] block mb-2">Encuentra el</span>
+                        <span className="bg-gradient-to-r from-[#24bd89] to-[#1fa875] bg-clip-text text-transparent block">
+                            Plan Perfecto
+                        </span>
                     </h2>
-                    <p className={`text-xl text-gray-600 max-w-3xl mx-auto transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
-                        Elige el plan perfecto para tu negocio. Todos incluyen diseño profesional y hosting
+
+                    {/* Subtitle */}
+                    <p className={`text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-8 leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
+                        Desde páginas web básicas hasta soluciones empresariales completas.
+                        <span className="block text-[#24bd89] font-semibold mt-2">
+                            Todos incluyen hosting gratuito y diseño profesional
+                        </span>
                     </p>
+
+                    {/* Feature highlights */}
+                    <div className={`flex flex-wrap justify-center gap-6 mb-12 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
+                        <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#24bd89]/30 transition-colors">
+                            <i className="fi fi-ss-shield-check text-[#24bd89] mr-2"></i>
+                            <span className="text-gray-700 font-medium">Garantía incluida</span>
+                        </div>
+                        <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#24bd89]/30 transition-colors">
+                            <i className="fi fi-ss-rocket text-[#24bd89] mr-2"></i>
+                            <span className="text-gray-700 font-medium">Entrega rápida</span>
+                        </div>
+                        <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#24bd89]/30 transition-colors">
+                            <i className="fi fi-ss-headset text-[#24bd89] mr-2"></i>
+                            <span className="text-gray-700 font-medium">Soporte 24/7</span>
+                        </div>
+                    </div>
+
+                    {/* Call to action note */}
+                    <div className={`bg-gradient-to-r from-[#24bd89]/10 to-[#1fa875]/10 border border-[#24bd89]/20 rounded-2xl p-6 max-w-2xl mx-auto transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.8s' : '0s' }}>
+                        <div className="flex items-center justify-center mb-3">
+                            <i className="fi fi-ss-megaphone text-[#24bd89] text-2xl mr-3"></i>
+                            <span className="text-lg font-bold text-[#2f3240]">¡Oferta Especial!</span>
+                        </div>
+                        <p className="text-gray-600">
+                            Todos los planes incluyen <span className="font-semibold text-[#24bd89]">consulta gratuita</span> y 
+                            <span className="font-semibold text-[#24bd89]"> 30 días de garantía</span>
+                        </p>
+                    </div>
                 </div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
