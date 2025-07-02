@@ -249,13 +249,7 @@ const MisionVision: React.FC = () => {
                     </div>
                 </div>
             </div>
-
-            <style jsx>{`
-                @keyframes float {
-                    0%, 100% { transform: translateY(0px) rotate(45deg); }
-                    50% { transform: translateY(-20px) rotate(45deg); }
-                }
-            `}</style>
+           
         </section>
     );
 };
