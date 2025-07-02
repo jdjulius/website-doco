@@ -91,13 +91,7 @@ const TecnologiaPage: React.FC = () => {
                                 </div>
                             ))}
                         </div>
-
-                        {/* CTA */}
-                        <div className="mt-16">
-                            <div className="inline-flex items-center space-x-4 bg-gradient-to-r from-[#25a86b]/20 to-[#25a86b]/20 rounded-full px-8 py-4 border border-[#25a86b]/30">
-                                <span className="text-[#25a86b] font-medium text-lg">⚡ Potencia tu proyecto con tecnología de vanguardia</span>
-                            </div>
-                        </div>
+                      
                     </div>
                 </div>
 

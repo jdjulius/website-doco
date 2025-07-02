@@ -54,11 +54,6 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                 {/* Modern Header */}
                 <div className={`text-center mb-20 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
-                    {/* Badge/Tag */}
-                    <div className="inline-flex items-center px-6 py-3 bg-white border border-gray-200 rounded-full text-[#2f3240] text-sm font-medium mb-8 shadow-sm hover:shadow-md transition-shadow">
-                        <div className="w-2 h-2 bg-[#24bd89] rounded-full mr-3 animate-pulse"></div>
-                        Planes diseñados para tu éxito
-                    </div>
 
                     {/* Main Title */}
                     <h2 className={`text-4xl md:text-6xl lg:text-7xl font-bold mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.2s' : '0s' }}>
@@ -90,18 +85,6 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             <i className="fi fi-ss-headset text-[#24bd89] mr-2"></i>
                             <span className="text-gray-700 font-medium">Soporte 24/7</span>
                         </div>
-                    </div>
-
-                    {/* Call to action note */}
-                    <div className={`bg-gradient-to-r from-[#24bd89]/10 to-[#1fa875]/10 border border-[#24bd89]/20 rounded-2xl p-6 max-w-2xl mx-auto transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.8s' : '0s' }}>
-                        <div className="flex items-center justify-center mb-3">
-                            <i className="fi fi-ss-megaphone text-[#24bd89] text-2xl mr-3"></i>
-                            <span className="text-lg font-bold text-[#2f3240]">¡Oferta Especial!</span>
-                        </div>
-                        <p className="text-gray-600">
-                            Todos los planes incluyen <span className="font-semibold text-[#24bd89]">consulta gratuita</span> y 
-                            <span className="font-semibold text-[#24bd89]"> 30 días de garantía</span>
-                        </p>
                     </div>
                 </div>
 

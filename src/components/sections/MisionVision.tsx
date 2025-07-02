@@ -236,18 +236,7 @@ const MisionVision: React.FC = () => {
                         ))}
                     </div>
                 </div>
-
-                {/* CTA final */}
-                <div className={`text-center mt-20 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '800ms' }}>
-                    <div className="inline-block relative">
-                        <div className="absolute inset-0 bg-[#25a86b]/20 rounded-full blur-xl"></div>
-                        <div className="relative bg-gradient-to-r from-[#25a86b]/10 to-[#25a86b]/10 rounded-full px-10 py-4 border border-[#25a86b]/30">
-                            <span className="text-[#25a86b] font-medium text-lg">
-                                ✨ Transformando el futuro digital, un proyecto a la vez
-                            </span>
-                        </div>
-                    </div>
-                </div>
+               
             </div>
            
         </section>

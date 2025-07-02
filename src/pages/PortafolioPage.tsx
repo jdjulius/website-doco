@@ -85,13 +85,13 @@ const PortafolioPage: React.FC = () => {
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <a
-                            href="/#contacto"
+                            href="/contacto"
                             className="bg-white text-[#2f3240] px-8 py-4 rounded-lg font-semibold hover:bg-green-50 transform hover:scale-105 transition-all duration-300 shadow-lg"
                         >
                             Iniciar Proyecto
                         </a>
                         <a
-                            href="/#planes"
+                            href="/planes"
                             className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#2f3240] transform hover:scale-105 transition-all duration-300"
                         >
                             Ver Planes

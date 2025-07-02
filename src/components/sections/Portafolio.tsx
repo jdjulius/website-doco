@@ -1,10 +1,14 @@
 import { useState, useEffect, useRef } from 'react';
 import React from 'react';
 import { trackSectionView, trackPortfolioView } from '../../utils/analytics';
+import { useNavigate } from 'react-router-dom';
+
 
 const Portafolio: React.FC = () => {
     const [isVisible, setIsVisible] = useState(false);
     const sectionRef = useRef<HTMLElement>(null);
+        const navigate = useNavigate();
+
 
     useEffect(() => {
         const observer = new IntersectionObserver(
@@ -26,6 +30,10 @@ const Portafolio: React.FC = () => {
 
     const handleProjectClick = (projectTitle: string) => {
         trackPortfolioView(projectTitle);
+    };
+
+     const handleClick = (page: string) => {
+        navigate(page);
     };
 
     const projects = [

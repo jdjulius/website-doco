@@ -1,10 +1,12 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { trackSectionView } from '../../utils/analytics';
 
 const Testimonios: React.FC = () => {
     const [isVisible, setIsVisible] = useState(false);
     const [currentTestimonial, setCurrentTestimonial] = useState(0);
     const sectionRef = useRef<HTMLElement>(null);
+    const navigate = useNavigate();
 
     useEffect(() => {
         const observer = new IntersectionObserver(
@@ -93,6 +95,10 @@ const Testimonios: React.FC = () => {
 
     const goToTestimonial = (index: number) => {
         setCurrentTestimonial(index);
+    };
+
+    const handleContactClick = () => {
+        navigate('/contacto');
     };
 
     return (
@@ -265,7 +271,10 @@ const Testimonios: React.FC = () => {
                         <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
                             Únete a nuestros clientes satisfechos y transforma tu presencia digital con soluciones innovadoras y resultados excepcionales.
                         </p>
-                        <button className="bg-[#25a86b] hover:bg-[#1a8a54] text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105">
+                        <button 
+                            onClick={handleContactClick}
+                            className="bg-[#25a86b] hover:bg-[#1a8a54] text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105"
+                        >
                             Iniciar mi Proyecto
                         </button>
                     </div>
