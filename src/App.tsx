@@ -10,6 +10,7 @@ import WhatsAppButton from './components/sections/WhatsAppButton';
 import Home from './pages/Home';
 import NosotrosPage from './pages/NosotrosPage';
 import TecnologiaPage from './pages/TecnologiaPage';
+import PortafolioPage from './pages/PortafolioPage';
 
 // Import email service
 import { sendContactEmail } from './services/emailService';
@@ -115,6 +116,7 @@ function App() {
           />
           <Route path="/nosotros" element={<NosotrosPage />} />
           <Route path="/tecnologia" element={<TecnologiaPage />} />
+          <Route path="/portafolio" element={<PortafolioPage />} />
         </Routes>
         <Footer />
         <WhatsAppButton />
