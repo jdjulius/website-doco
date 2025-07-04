@@ -2,6 +2,10 @@ import React, { useEffect } from 'react';
 import Tecnologias from '../components/sections/Tecnologias';
 import Partners from '../components/sections/Partners';
 import NuestroImpacto from '../components/sections/NuestroImpacto';
+import TechnologyAtScale from '../components/sections/TechnologyAtScale';
+import MarketingCompliance from '../components/sections/MarketingCompliance';
+import PerformLineUnequaled from '../components/sections/PerformLineUnequaled';
+import OnePlatformSection from '../components/sections/OnePlatformSection';
 
 // Import analytics
 import { initGA, trackPageView } from '../utils/analytics';
@@ -100,6 +104,10 @@ const TecnologiaPage: React.FC = () => {
 
             {/* Secciones principales */}
             <Tecnologias />
+            <TechnologyAtScale />
+            <MarketingCompliance />
+            <PerformLineUnequaled />
+            <OnePlatformSection />
             <Partners />
             <NuestroImpacto />
         </div>
