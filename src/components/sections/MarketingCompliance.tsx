@@ -71,14 +71,14 @@ const MarketingCompliance: React.FC = () => {
     ];
 
     return (
-        <section id="marketing-compliance" ref={sectionRef} className="relative py-24 bg-gradient-to-br from-[#1e3a5f] via-[#2d4a73] to-[#1e3a5f] overflow-hidden">
+        <section id="marketing-compliance" ref={sectionRef} className="relative py-24 bg-gradient-to-br from-[#064e3b] via-[#065f46] to-[#064e3b] overflow-hidden">
             {/* Bordes laterales decorativos */}
-            <div className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-transparent via-[#4fc3f7]/50 to-transparent"></div>
-            <div className="absolute inset-y-0 right-0 w-1 bg-gradient-to-b from-transparent via-[#4fc3f7]/50 to-transparent"></div>
+            <div className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-transparent via-[#10b981]/50 to-transparent"></div>
+            <div className="absolute inset-y-0 right-0 w-1 bg-gradient-to-b from-transparent via-[#10b981]/50 to-transparent"></div>
             
             {/* Bordes laterales más anchos con gradiente */}
-            <div className="absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-[#4fc3f7]/5 to-transparent pointer-events-none"></div>
-            <div className="absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-[#4fc3f7]/5 to-transparent pointer-events-none"></div>
+            <div className="absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-[#10b981]/5 to-transparent pointer-events-none"></div>
+            <div className="absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-[#10b981]/5 to-transparent pointer-events-none"></div>
             
             {/* Efectos de fondo */}
             <div className="absolute inset-0">
@@ -121,13 +121,13 @@ const MarketingCompliance: React.FC = () => {
                 {/* Contenedor interno con bordes adicionales */}
                 <div className="relative">
                     {/* Bordes internos sutiles */}
-                    <div className="absolute inset-y-0 -left-4 w-px bg-gradient-to-b from-transparent via-[#4fc3f7]/20 to-transparent"></div>
-                    <div className="absolute inset-y-0 -right-4 w-px bg-gradient-to-b from-transparent via-[#4fc3f7]/20 to-transparent"></div>
+                    <div className="absolute inset-y-0 -left-4 w-px bg-gradient-to-b from-transparent via-[#10b981]/20 to-transparent"></div>
+                    <div className="absolute inset-y-0 -right-4 w-px bg-gradient-to-b from-transparent via-[#10b981]/20 to-transparent"></div>
                 {/* Header principal */}
                 <div className={`text-center mb-20 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                     <h2 className="text-4xl md:text-6xl font-bold text-white mb-8 leading-tight">
                         3 Tenets of Marketing Compliance{' '}
-                        <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#4fc3f7] to-[#29b6f6]">
+                        <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#10b981] to-[#059669]">
                             with DogmaCode
                         </span>
                     </h2>
@@ -165,7 +165,7 @@ const MarketingCompliance: React.FC = () => {
                                 ${activeStep === index ? 'scale-105 -translate-y-4 shadow-2xl shadow-white/10' : ''}
                             `}>
                                 {/* Número del step */}
-                                <div className="absolute -top-4 -left-4 w-12 h-12 bg-gradient-to-br from-[#4fc3f7] to-[#29b6f6] rounded-full flex items-center justify-center shadow-lg">
+                                <div className="absolute -top-4 -left-4 w-12 h-12 bg-gradient-to-br from-[#10b981] to-[#059669] rounded-full flex items-center justify-center shadow-lg">
                                     <span className="text-white font-bold text-lg">{tenet.id}</span>
                                 </div>
 
@@ -184,7 +184,7 @@ const MarketingCompliance: React.FC = () => {
                                 {/* Título */}
                                 <h3 className={`
                                     text-2xl font-bold text-center mb-6 transition-colors duration-300
-                                    ${activeStep === index ? 'text-[#4fc3f7]' : 'text-white'}
+                                    ${activeStep === index ? 'text-[#10b981]' : 'text-white'}
                                 `}>
                                     {tenet.title}
                                 </h3>
@@ -201,7 +201,7 @@ const MarketingCompliance: React.FC = () => {
                                             key={featureIndex}
                                             className="flex items-center space-x-3 text-sm text-gray-400 group-hover:text-gray-300 transition-colors duration-300"
                                         >
-                                            <div className="w-1.5 h-1.5 bg-[#4fc3f7] rounded-full"></div>
+                                            <div className="w-1.5 h-1.5 bg-[#10b981] rounded-full"></div>
                                             <span>{feature}</span>
                                         </div>
                                     ))}
@@ -210,7 +210,7 @@ const MarketingCompliance: React.FC = () => {
                                 {/* Progress indicator */}
                                 <div className="mt-6 pt-4 border-t border-white/10">
                                     <div className="w-full bg-white/10 rounded-full h-1">
-                                        <div className="bg-gradient-to-r from-[#4fc3f7] to-[#29b6f6] h-1 rounded-full transition-all duration-1000 group-hover:animate-pulse" style={{width: `${(index + 1) * 33.33}%`}}></div>
+                                        <div className="bg-gradient-to-r from-[#10b981] to-[#059669] h-1 rounded-full transition-all duration-1000 group-hover:animate-pulse" style={{width: `${(index + 1) * 33.33}%`}}></div>
                                     </div>
                                 </div>
                             </div>
@@ -228,13 +228,13 @@ const MarketingCompliance: React.FC = () => {
                             {["Discover", "Monitor", "Act"].map((step, index) => (
                                 <React.Fragment key={step}>
                                     <div className="flex items-center space-x-2">
-                                        <div className="w-8 h-8 bg-[#4fc3f7] rounded-full flex items-center justify-center text-white text-sm font-bold">
+                                        <div className="w-8 h-8 bg-[#10b981] rounded-full flex items-center justify-center text-white text-sm font-bold">
                                             {index + 1}
                                         </div>
                                         <span className="text-white font-medium">{step}</span>
                                     </div>
                                     {index < 2 && (
-                                        <div className="hidden md:block w-12 h-0.5 bg-gradient-to-r from-[#4fc3f7] to-[#29b6f6]"></div>
+                                        <div className="hidden md:block w-12 h-0.5 bg-gradient-to-r from-[#10b981] to-[#059669]"></div>
                                     )}
                                 </React.Fragment>
                             ))}
@@ -253,7 +253,7 @@ const MarketingCompliance: React.FC = () => {
                             key={stat.label}
                             className="text-center bg-gradient-to-br from-[#ffffff]/10 to-[#ffffff]/5 backdrop-blur-lg rounded-2xl p-6 border border-white/20 hover:border-white/40 transition-all duration-300 group"
                         >
-                            <div className="text-4xl font-bold text-[#4fc3f7] mb-2 group-hover:scale-110 transition-transform duration-300">
+                            <div className="text-4xl font-bold text-[#10b981] mb-2 group-hover:scale-110 transition-transform duration-300">
                                 {stat.metric}
                             </div>
                             <div className="text-lg font-semibold text-white mb-1">
@@ -268,7 +268,7 @@ const MarketingCompliance: React.FC = () => {
 
                 {/* Call to action final */}
                 <div className={`text-center transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{transitionDelay: '1600ms'}}>
-                    <div className="inline-block bg-gradient-to-r from-[#4fc3f7]/10 to-[#29b6f6]/10 rounded-2xl p-8 border border-[#4fc3f7]/20">
+                    <div className="inline-block bg-gradient-to-r from-[#10b981]/10 to-[#059669]/10 rounded-2xl p-8 border border-[#10b981]/20">
                         <h3 className="text-3xl font-bold text-white mb-4">
                             Ready to Transform Your Compliance Strategy?
                         </h3>
@@ -276,10 +276,10 @@ const MarketingCompliance: React.FC = () => {
                             Implement our proven 3-tenet approach to marketing compliance and protect your brand while scaling your business with confidence.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                            <button className="bg-[#4fc3f7] hover:bg-[#29b6f6] text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105 hover:shadow-[#4fc3f7]/25">
+                            <button className="bg-[#10b981] hover:bg-[#059669] text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105 hover:shadow-[#10b981]/25">
                                 Start Compliance Assessment
                             </button>
-                            <button className="border-2 border-[#4fc3f7] text-[#4fc3f7] hover:bg-[#4fc3f7] hover:text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105">
+                            <button className="border-2 border-[#10b981] text-[#10b981] hover:bg-[#10b981] hover:text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105">
                                 Request Demo
                             </button>
                         </div>

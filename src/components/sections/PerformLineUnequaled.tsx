@@ -89,14 +89,14 @@ const PerformLineUnequaled: React.FC = () => {
     };
 
     return (
-        <section id="performline-unequaled" ref={sectionRef} className="relative py-24 bg-gradient-to-br from-[#f8fafc] via-[#e2e8f0] to-[#f1f5f9] overflow-hidden">
+        <section id="performline-unequaled" ref={sectionRef} className="relative py-24 bg-gradient-to-br from-[#f0fdf4] via-[#dcfce7] to-[#f0fdf4] overflow-hidden">
             {/* Bordes laterales decorativos */}
-            <div className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-transparent via-[#1e40af]/50 to-transparent"></div>
-            <div className="absolute inset-y-0 right-0 w-1 bg-gradient-to-b from-transparent via-[#1e40af]/50 to-transparent"></div>
+            <div className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-transparent via-[#059669]/50 to-transparent"></div>
+            <div className="absolute inset-y-0 right-0 w-1 bg-gradient-to-b from-transparent via-[#059669]/50 to-transparent"></div>
             
             {/* Bordes laterales más anchos con gradiente */}
-            <div className="absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-[#1e40af]/5 to-transparent pointer-events-none"></div>
-            <div className="absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-[#1e40af]/5 to-transparent pointer-events-none"></div>
+            <div className="absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-[#059669]/5 to-transparent pointer-events-none"></div>
+            <div className="absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-[#059669]/5 to-transparent pointer-events-none"></div>
             
             {/* Efectos de fondo */}
             <div className="absolute inset-0">
@@ -105,7 +105,7 @@ const PerformLineUnequaled: React.FC = () => {
                     {[...Array(20)].map((_, i) => (
                         <div
                             key={i}
-                            className="absolute w-1 h-1 bg-[#1e40af] rounded-full animate-pulse"
+                            className="absolute w-1 h-1 bg-[#059669] rounded-full animate-pulse"
                             style={{
                                 left: `${Math.random() * 100}%`,
                                 top: `${Math.random() * 100}%`,
@@ -117,22 +117,22 @@ const PerformLineUnequaled: React.FC = () => {
                 </div>
                 
                 {/* Gradientes sutiles */}
-                <div className="absolute top-0 left-0 w-96 h-96 bg-[#1e40af]/5 rounded-full blur-3xl animate-pulse"></div>
-                <div className="absolute bottom-0 right-0 w-80 h-80 bg-[#3b82f6]/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: "2s"}}></div>
+                <div className="absolute top-0 left-0 w-96 h-96 bg-[#059669]/5 rounded-full blur-3xl animate-pulse"></div>
+                <div className="absolute bottom-0 right-0 w-80 h-80 bg-[#10b981]/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: "2s"}}></div>
             </div>
 
             <div className="relative max-w-6xl mx-auto px-6 sm:px-8 lg:px-12 xl:px-16">
                 {/* Contenedor interno con bordes adicionales */}
                 <div className="relative">
                     {/* Bordes internos sutiles */}
-                    <div className="absolute inset-y-0 -left-4 w-px bg-gradient-to-b from-transparent via-[#1e40af]/20 to-transparent"></div>
-                    <div className="absolute inset-y-0 -right-4 w-px bg-gradient-to-b from-transparent via-[#1e40af]/20 to-transparent"></div>
+                    <div className="absolute inset-y-0 -left-4 w-px bg-gradient-to-b from-transparent via-[#059669]/20 to-transparent"></div>
+                    <div className="absolute inset-y-0 -right-4 w-px bg-gradient-to-b from-transparent via-[#059669]/20 to-transparent"></div>
                 {/* Header principal */}
                 <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                     <h2 className="text-4xl md:text-6xl font-bold mb-8 leading-tight">
-                        <span className="text-[#1e40af]">What Makes DogmaCode</span>
+                        <span className="text-[#059669]">What Makes DogmaCode</span>
                         <br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1e40af] to-[#3b82f6]">
+                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#059669] to-[#10b981]">
                             Unequaled?
                         </span>
                     </h2>
@@ -145,7 +145,7 @@ const PerformLineUnequaled: React.FC = () => {
                             {/* Header del dashboard */}
                             <div className="flex items-center justify-between mb-8">
                                 <div className="flex items-center space-x-3">
-                                    <div className="text-2xl font-bold text-[#1e40af]">dogmacode</div>
+                                    <div className="text-2xl font-bold text-[#059669]">dogmacode</div>
                                     <div className="w-0 h-0 border-l-[12px] border-l-[#10b981] border-t-[8px] border-t-transparent border-b-[8px] border-b-transparent"></div>
                                 </div>
                                 <div className="text-sm text-gray-500">
@@ -156,7 +156,7 @@ const PerformLineUnequaled: React.FC = () => {
                             {/* Navegación del dashboard */}
                             <div className="flex space-x-1 mb-8 text-sm">
                                 <div className="flex items-center space-x-2 bg-gray-100 rounded-lg px-3 py-2">
-                                    <span className="w-2 h-2 bg-[#3b82f6] rounded-full"></span>
+                                    <span className="w-2 h-2 bg-[#10b981] rounded-full"></span>
                                     <span className="text-gray-600">Workflow</span>
                                     <span className="text-gray-400">Pro Privacy</span>
                                 </div>
@@ -178,7 +178,7 @@ const PerformLineUnequaled: React.FC = () => {
                                             {/* Blue segment (largest) */}
                                             <circle 
                                                 cx="100" cy="100" r="80" fill="none" 
-                                                stroke="#3b82f6" strokeWidth="16"
+                                                stroke="#10b981" strokeWidth="16"
                                                 strokeDasharray="125 377"
                                                 strokeDashoffset="0"
                                                 className="transition-all duration-1000"
@@ -187,16 +187,16 @@ const PerformLineUnequaled: React.FC = () => {
                                             {/* Green segment */}
                                             <circle 
                                                 cx="100" cy="100" r="80" fill="none" 
-                                                stroke="#10b981" strokeWidth="16"
+                                                stroke="#059669" strokeWidth="16"
                                                 strokeDasharray="94 377"
                                                 strokeDashoffset="-125"
                                                 className="transition-all duration-1000"
                                             />
                                             
-                                            {/* Light blue segment */}
+                                            {/* Light green segment */}
                                             <circle 
                                                 cx="100" cy="100" r="80" fill="none" 
-                                                stroke="#06b6d4" strokeWidth="16"
+                                                stroke="#34d399" strokeWidth="16"
                                                 strokeDasharray="63 377"
                                                 strokeDashoffset="-219"
                                                 className="transition-all duration-1000"
@@ -205,7 +205,7 @@ const PerformLineUnequaled: React.FC = () => {
                                         
                                         {/* Center text */}
                                         <div className="absolute inset-0 flex flex-col items-center justify-center">
-                                            <div className="text-4xl font-bold text-[#1e40af]">{dashboardData.totalAlerts}</div>
+                                            <div className="text-4xl font-bold text-[#059669]">{dashboardData.totalAlerts}</div>
                                             <div className="text-sm text-gray-500">Total Alerts</div>
                                             <div className="text-xs text-gray-400 mt-1">Traffic Sources</div>
                                         </div>
@@ -252,7 +252,7 @@ const PerformLineUnequaled: React.FC = () => {
                                 className={`
                                     bg-white rounded-2xl shadow-lg border border-gray-200 overflow-hidden
                                     transition-all duration-500 cursor-pointer
-                                    ${expandedFeature === index ? 'shadow-xl border-[#1e40af]/30' : 'hover:shadow-xl hover:border-gray-300'}
+                                    ${expandedFeature === index ? 'shadow-xl border-[#059669]/30' : 'hover:shadow-xl hover:border-gray-300'}
                                 `}
                             >
                                 {/* Header del feature */}
@@ -261,18 +261,18 @@ const PerformLineUnequaled: React.FC = () => {
                                     onClick={() => toggleFeature(index)}
                                 >
                                     <div className="flex items-center space-x-4">
-                                        <div className={`
+                                        <div                                        className={`
                                             w-12 h-12 rounded-xl flex items-center justify-center transition-all duration-300
                                             ${expandedFeature === index 
-                                                ? 'bg-[#1e40af] text-white scale-110' 
-                                                : 'bg-gray-100 text-gray-600 group-hover:bg-[#1e40af] group-hover:text-white'
+                                                ? 'bg-[#059669] text-white scale-110' 
+                                                : 'bg-gray-100 text-gray-600 group-hover:bg-[#059669] group-hover:text-white'
                                             }
                                         `}>
                                             <span className="text-xl">{feature.icon}</span>
                                         </div>
                                         <h3 className={`
                                             text-lg font-bold transition-colors duration-300
-                                            ${expandedFeature === index ? 'text-[#1e40af]' : 'text-gray-800'}
+                                            ${expandedFeature === index ? 'text-[#059669]' : 'text-gray-800'}
                                         `}>
                                             {feature.title}
                                         </h3>
@@ -298,8 +298,8 @@ const PerformLineUnequaled: React.FC = () => {
                                                 {feature.description}
                                             </p>
                                             {feature.id === 4 && expandedFeature === 4 && (
-                                                <div className="mt-4 p-4 bg-[#1e40af]/5 rounded-xl border border-[#1e40af]/10">
-                                                    <div className="flex items-center space-x-2 text-[#1e40af] font-medium text-sm">
+                                                <div className="mt-4 p-4 bg-[#059669]/5 rounded-xl border border-[#059669]/10">
+                                                    <div className="flex items-center space-x-2 text-[#059669] font-medium text-sm">
                                                         <span>🌟</span>
                                                         <span>Pro Services</span>
                                                     </div>
@@ -323,9 +323,9 @@ const PerformLineUnequaled: React.FC = () => {
                     ].map((stat, index) => (
                         <div 
                             key={stat.label}
-                            className="text-center bg-white rounded-2xl p-6 shadow-lg border border-gray-200 hover:shadow-xl hover:border-[#1e40af]/30 transition-all duration-300 group"
+                            className="text-center bg-white rounded-2xl p-6 shadow-lg border border-gray-200 hover:shadow-xl hover:border-[#059669]/30 transition-all duration-300 group"
                         >
-                            <div className="text-3xl font-bold text-[#1e40af] mb-2 group-hover:scale-110 transition-transform duration-300">
+                            <div className="text-3xl font-bold text-[#059669] mb-2 group-hover:scale-110 transition-transform duration-300">
                                 {stat.metric}
                             </div>
                             <div className="text-lg font-semibold text-gray-800 mb-1">
@@ -340,18 +340,18 @@ const PerformLineUnequaled: React.FC = () => {
 
                 {/* Call to action final */}
                 <div className={`text-center mt-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{transitionDelay: '1500ms'}}>
-                    <div className="inline-block bg-gradient-to-r from-[#1e40af]/10 to-[#3b82f6]/10 rounded-2xl p-8 border border-[#1e40af]/20">
-                        <h3 className="text-3xl font-bold text-[#1e40af] mb-4">
+                    <div className="inline-block bg-gradient-to-r from-[#059669]/10 to-[#10b981]/10 rounded-2xl p-8 border border-[#059669]/20">
+                        <h3 className="text-3xl font-bold text-[#059669] mb-4">
                             Experience the Unequaled Difference
                         </h3>
                         <p className="text-gray-600 mb-8 max-w-3xl mx-auto leading-relaxed">
                             Discover why leading enterprises choose DogmaCode for their compliance and monitoring needs. Get comprehensive coverage with intelligent automation.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                            <button className="bg-[#1e40af] hover:bg-[#1e3a8a] text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105">
+                            <button className="bg-[#059669] hover:bg-[#047857] text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105">
                                 Request Live Demo
                             </button>
-                            <button className="border-2 border-[#1e40af] text-[#1e40af] hover:bg-[#1e40af] hover:text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105">
+                            <button className="border-2 border-[#059669] text-[#059669] hover:bg-[#059669] hover:text-white font-semibold px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg hover:scale-105">
                                 View Features
                             </button>
                         </div>
