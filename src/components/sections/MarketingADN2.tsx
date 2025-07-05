@@ -42,23 +42,14 @@ const MarketingADN2: React.FC = () => {
                             
                             {/* Contenedor de la imagen */}
                             <div className="relative bg-gray-100 rounded-lg overflow-hidden shadow-2xl">
-                                {/* Placeholder para la imagen */}
-                                <div className="aspect-square bg-gradient-to-br from-gray-200 to-gray-300 flex items-center justify-center">
-                                    <div className="text-center text-gray-600">
-                                        <svg className="w-24 h-24 mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24">
-                                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
-                                        </svg>
-                                        <p className="text-sm font-medium">Persona</p>
-                                        <p className="text-xs">Título</p>
-                                    </div>
-                                </div>
+                               
                                 
                                 {/* Si tienes la imagen real, reemplaza el div de arriba con: */}
-                                {/* <img 
-                                    src="/path/to/image.jpg" 
+                                <img 
+                                    src="/public/dev.png" 
                                     alt="Descripción de la imagen"
                                     className="w-full h-full object-cover"
-                                /> */}
+                                /> */
                             </div>
                         </div>
                     </div>
@@ -66,22 +57,22 @@ const MarketingADN2: React.FC = () => {
                     {/* Contenido de texto del lado derecho */}
                     <div className={`transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.3s' : '0s' }}>
                         <h2 className="font-bold text-gray-900 mb-8" style={{ fontSize: '60px', lineHeight: '1.1' }}>
-                            Innovación Digital
+                            Compromiso con Resultados
                         </h2>
                         
                         <div className="space-y-6 text-gray-700 text-lg leading-relaxed">
                             <p>
-                                Nuestra experiencia en desarrollo web se combina con las mejores 
-                                prácticas de marketing digital para crear soluciones que no solo 
-                                se ven increíbles, sino que también generan resultados reales 
-                                para nuestros clientes.
+                                No creamos sitios web por crear. Cada proyecto que desarrollamos 
+                                está diseñado estratégicamente para <strong>convertir visitantes en clientes</strong>. 
+                                Implementamos las mejores prácticas de UX/UI, optimización SEO 
+                                y técnicas de conversión para maximizar el impacto de su inversión.
                             </p>
                             
                             <p>
-                                Con más de 5 años de experiencia en el mercado, hemos ayudado 
-                                a cientos de empresas a transformar su presencia digital, 
-                                aumentando su visibilidad online y mejorando sus conversiones 
-                                de manera significativa.
+                                Nuestro proceso incluye análisis de competencia, investigación de 
+                                mercado y estrategias de contenido que posicionan a nuestros clientes 
+                                como líderes en sus respectivos sectores. Porque un sitio web exitoso 
+                                es aquel que genera crecimiento real y sostenible para su negocio.
                             </p>
                         </div>
                     </div>

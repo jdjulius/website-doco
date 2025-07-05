@@ -37,23 +37,22 @@ const MarketingADN: React.FC = () => {
                     {/* Contenido de texto */}
                     <div className={`transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
                         <h2 className="font-bold text-gray-900 mb-8" style={{ fontSize: '60px', lineHeight: '1.1' }}>
-                            Marketing en nuestro ADN
+                            Nuestra Filosofía Digital
                         </h2>
                         
                         <div className="space-y-6 text-gray-700 text-lg leading-relaxed">
                             <p>
-                                <strong>BIGSEO</strong> fue fundado en el 2012 por Romuald Fons, Best 100 
-                                Influencer por Forbes (2021), Top Business Influencer por Eshow 
-                                (2022) y reconocido como uno de los marketers más influyentes a 
-                                nivel internacional.
+                                Creemos que <strong>cada empresa merece una presencia digital de calidad</strong>. 
+                                En DogmaCode combinamos diseño atractivo, funcionalidad superior y estrategias 
+                                de marketing digital para crear sitios web que no solo se ven bien, sino que 
+                                generan resultados reales para nuestros clientes.
                             </p>
                             
                             <p>
-                                Hace más de 10 años que Romuald Fons ayuda a empresas y 
-                                emprendedores a mejorar sus negocios con marketing digital, 
-                                impulsando la mayor comunidad de SEO de habla hispana del 
-                                mundo y contando formando a más de 1 millón de personas en sus 
-                                redes sociales.
+                                Nuestro enfoque va más allá del simple desarrollo web. Nos convertimos en 
+                                socios estratégicos de nuestros clientes, entendiendo sus objetivos de 
+                                negocio y creando soluciones digitales que impulsan su crecimiento y 
+                                maximizan su retorno de inversión.
                             </p>
                         </div>
                     </div>
@@ -67,22 +66,14 @@ const MarketingADN: React.FC = () => {
                             {/* Contenedor de la imagen */}
                             <div className="relative bg-gray-100 rounded-lg overflow-hidden shadow-2xl">
                                 {/* Placeholder para la imagen - aquí iría la imagen real de Romuald Fons */}
-                                <div className="aspect-square bg-gradient-to-br from-gray-200 to-gray-300 flex items-center justify-center">
-                                    <div className="text-center text-gray-600">
-                                        <svg className="w-24 h-24 mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24">
-                                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
-                                        </svg>
-                                        <p className="text-sm font-medium">Romuald Fons</p>
-                                        <p className="text-xs">Fundador de BIGSEO</p>
-                                    </div>
-                                </div>
+                                
                                 
                                 {/* Si tienes la imagen real, reemplaza el div de arriba con: */}
-                                {/* <img 
-                                    src="/path/to/romuald-fons-image.jpg" 
-                                    alt="Romuald Fons - Fundador de BIGSEO"
+                                <img 
+                                    src="/public/web.png" 
+                                    alt="Equipo DogmaCode trabajando"
                                     className="w-full h-full object-cover"
-                                /> */}
+                                /> 
                             </div>
                         </div>
                     </div>
