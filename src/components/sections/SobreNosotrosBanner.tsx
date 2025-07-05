@@ -74,26 +74,7 @@ const SobreNosotrosBanner: React.FC = () => {
                         </p>
                     </div>
 
-                    {/* Stats rápidas */}
-                    <div className={`grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '600ms' }}>
-                        {[
-                            { number: '50+', label: 'Proyectos Exitosos' },
-                            { number: '5+', label: 'Años de Experiencia' },
-                            { number: '99%', label: 'Clientes Satisfechos' },
-                            { number: '24/7', label: 'Soporte Técnico' }
-                        ].map((stat, index) => (
-                            <div key={stat.label} className="text-center group">
-                                <div className="bg-[#ffffff]/80 backdrop-blur-lg rounded-2xl p-6 border border-[#e9f7f0]/60 hover:border-[#25a86b]/30 transition-all duration-300 hover:scale-105 hover:shadow-lg">
-                                    <div className="text-3xl md:text-4xl font-bold text-[#25a86b] mb-2 group-hover:scale-110 transition-transform duration-300">
-                                        {stat.number}
-                                    </div>
-                                    <div className="text-sm md:text-base text-[#0b170b] font-medium">
-                                        {stat.label}
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
+
 
 
                 </div>

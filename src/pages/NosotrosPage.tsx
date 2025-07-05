@@ -1,6 +1,8 @@
 import React, { useEffect } from 'react';
 import SobreNosotrosBanner from '../components/sections/SobreNosotrosBanner';
 import MisionVision from '../components/sections/MisionVision';
+import MarketingADN from '../components/sections/MarketingADN';
+import MarketingADN2 from '../components/sections/MarketingADN2';
 import NuestroProceso from '../components/sections/NuestroProceso';
 import Testimonios from '../components/sections/Testimonios';
 
@@ -19,6 +21,8 @@ const NosotrosPage: React.FC = () => {
         <div className="min-h-screen bg-[#f2f2f2]">
             <SobreNosotrosBanner />
             <MisionVision />
+            <MarketingADN />
+            <MarketingADN2 />
             <NuestroProceso />
             <Testimonios />
         </div>

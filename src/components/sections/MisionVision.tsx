@@ -171,41 +171,12 @@ const MisionVision: React.FC = () => {
                 <div className={`transition-all duration-700 ${isTransitioning ? 'opacity-0 scale-95' : 'opacity-100 scale-100'}`}>
                     {/* Hero section */}
                     <div className="text-center mb-16">
-                        <div className="text-8xl mb-6 animate-bounce">
-                            {currentData.image}
-                        </div>
-                        <h3 className="text-5xl md:text-6xl font-bold text-white mb-4 tracking-tight">
-                            {currentData.title}
-                        </h3>
-                        <h4 className="text-2xl md:text-3xl text-[#25a86b] font-light mb-8">
-                            {currentData.subtitle}
-                        </h4>
                         <p className="text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
                             {currentData.description}
                         </p>
                     </div>
 
-                    {/* Métricas destacadas */}
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-                        {currentData.metrics.map((metric, index) => (
-                            <div
-                                key={index}
-                                className="group relative overflow-hidden"
-                                style={{ animationDelay: `${index * 100}ms` }}
-                            >
-                                <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b]/20 to-transparent rounded-2xl transform group-hover:scale-110 transition-transform duration-300"></div>
-                                <div className="relative bg-[#1a1a1a]/30 backdrop-blur-sm rounded-2xl p-8 border border-[#25a86b]/20 hover:border-[#25a86b]/40 transition-all duration-300">
-                                    <div className="text-4xl md:text-5xl font-bold text-[#25a86b] mb-2">
-                                        {metric.value}
-                                    </div>
-                                    <div className="text-gray-300 font-medium">
-                                        {metric.label}
-                                    </div>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-
+                   
                     {/* Características en grid */}
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         {currentData.features.map((feature, index) => (
