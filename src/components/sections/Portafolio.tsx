@@ -75,12 +75,12 @@ const Portafolio: React.FC = () => {
                 <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                     <h2 className="text-4xl md:text-5xl font-bold mb-4">
                         <span className="text-gray-900">Proyectos</span>
-                        <span className="block text-[#24bd89]">Creados</span>
+                        <span className="block text-[#25a86b]">Creados</span>
                     </h2>
                     <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                         Algunos de nuestros trabajos más recientes que demuestran nuestra calidad y creatividad
                     </p>
-                    <div className="w-24 h-1 bg-[#24bd89] mx-auto mt-6 rounded-full"></div>
+                    <div className="w-24 h-1 bg-[#25a86b] mx-auto mt-6 rounded-full"></div>
                 </div>
 
                 <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
@@ -98,13 +98,13 @@ const Portafolio: React.FC = () => {
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                                 {/* Overlay con efecto de glow */}
-                                <div className="absolute inset-0 bg-[#24bd89]/0 group-hover:bg-[#24bd89]/10 transition-all duration-300"></div>
+                                <div className="absolute inset-0 bg-[#25a86b]/0 group-hover:bg-[#25a86b]/10 transition-all duration-300"></div>
                             </div>
                             <div className="p-3 sm:p-4 lg:p-6">
-                                <span className="text-xs sm:text-sm text-[#24bd89] font-semibold">{project.category}</span>
-                                <h3 className="text-sm sm:text-lg lg:text-xl font-semibold text-[#2f3240] mt-1 group-hover:text-[#24bd89] transition-colors duration-300">{project.title}</h3>
+                                <span className="text-xs sm:text-sm text-[#25a86b] font-semibold">{project.category}</span>
+                                <h3 className="text-sm sm:text-lg lg:text-xl font-semibold text-[#2f3240] mt-1 group-hover:text-[#25a86b] transition-colors duration-300">{project.title}</h3>
                                 <button
-                                    className="mt-2 sm:mt-3 text-xs sm:text-sm lg:text-base text-[#24bd89] hover:text-[#1fa876] font-medium transition-all duration-300 transform hover:translate-x-1"
+                                    className="mt-2 sm:mt-3 text-xs sm:text-sm lg:text-base text-[#25a86b] hover:text-[#1a8a54] font-medium transition-all duration-300 transform hover:translate-x-1"
                                     onClick={() => handleProjectClick(project.title)}
                                 >
                                     Ver Proyecto →

@@ -72,7 +72,7 @@ const ContactoPage: React.FC = () => {
             <section className="relative bg-gradient-to-br from-gray-50 to-white py-20 overflow-hidden">
                 {/* Subtle background elements */}
                 <div className="absolute inset-0 opacity-10">
-                    <div className="absolute top-20 right-20 w-64 h-64 bg-[#24bd89] rounded-full blur-3xl transform rotate-45"></div>
+                    <div className="absolute top-20 right-20 w-64 h-64 bg-[#25a86b] rounded-full blur-3xl transform rotate-45"></div>
                     <div className="absolute bottom-10 left-10 w-48 h-48 bg-[#2f3240] rounded-full blur-2xl"></div>
                 </div>
 
@@ -91,7 +91,7 @@ const ContactoPage: React.FC = () => {
                          {/* Elegant main title */}
                         <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight text-[#2f3240]">
                             Construyamos algo
-                            <span className="block text-[#24bd89] mt-2">extraordinario juntos</span>
+                            <span className="block text-[#25a86b] mt-2">extraordinario juntos</span>
                         </h1>
 
                         {/* Refined subtitle */}
@@ -104,35 +104,21 @@ const ContactoPage: React.FC = () => {
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
                             <a
                                 href="#contacto"
-                                className="inline-flex items-center px-8 py-4 bg-[#24bd89] text-white font-semibold rounded-lg hover:bg-[#1fa875] hover:shadow-lg transform hover:-translate-y-0.5 transition-all duration-300"
+                                className="bg-[#25a86b] text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl hover:scale-105 transition-all duration-300 text-center"
                             >
                                 <i className="fi fi-ss-envelope mr-3"></i>
                                 Comenzar conversación
                             </a>
                             <a
                                 href="https://wa.me/50212345678"
-                                className="inline-flex items-center px-8 py-4 bg-white text-[#2f3240] font-semibold rounded-lg border border-gray-200 hover:border-[#24bd89] hover:shadow-lg transform hover:-translate-y-0.5 transition-all duration-300"
+                                className="border-2 border-[#25a86b] text-[#25a86b] px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#25a86b] hover:text-white hover:scale-105 transition-all duration-300 text-center"
                             >
-                                <i className="fi fi-brands-whatsapp mr-3 text-[#24bd89]"></i>
+                                <i className="fi fi-brands-whatsapp mr-3"></i>
                                 WhatsApp directo
                             </a>
                         </div>
 
-                        {/* Elegant stats */}
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-                            <div className="text-center p-6 bg-white/80 backdrop-blur-sm rounded-lg border border-gray-100 hover:shadow-md transition-shadow">
-                                <div className="text-3xl font-bold text-[#24bd89] mb-2">&lt; 24h</div>
-                                <div className="text-gray-600 font-medium">Tiempo de respuesta</div>
-                            </div>
-                            <div className="text-center p-6 bg-white/80 backdrop-blur-sm rounded-lg border border-gray-100 hover:shadow-md transition-shadow">
-                                <div className="text-3xl font-bold text-[#24bd89] mb-2">98%</div>
-                                <div className="text-gray-600 font-medium">Satisfacción del cliente</div>
-                            </div>
-                            <div className="text-center p-6 bg-white/80 backdrop-blur-sm rounded-lg border border-gray-100 hover:shadow-md transition-shadow">
-                                <div className="text-3xl font-bold text-[#24bd89] mb-2">150+</div>
-                                <div className="text-gray-600 font-medium">Proyectos entregados</div>
-                            </div>
-                        </div>
+                       
                     </div>
                 </div>
 
@@ -152,7 +138,7 @@ const ContactoPage: React.FC = () => {
             {/* Additional Info Section with modern design */}
             <section className="py-20 bg-white relative overflow-hidden">
                 {/* Background decoration */}
-                <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-[#24bd89]/5 to-transparent rounded-full blur-3xl"></div>
+                <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-[#25a86b]/5 to-transparent rounded-full blur-3xl"></div>
                 <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-tr from-[#2f3240]/5 to-transparent rounded-full blur-3xl"></div>
 
                 <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -166,8 +152,8 @@ const ContactoPage: React.FC = () => {
                     </div>
 
                     <div className="grid md:grid-cols-3 gap-8">
-                        <div className="group text-center p-8 bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#24bd89]/20 transform hover:-translate-y-2">
-                            <div className="w-20 h-20 bg-gradient-to-br from-[#24bd89] to-[#1fa875] rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                        <div className="group text-center p-8 bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#25a86b]/20 transform hover:-translate-y-2">
+                            <div className="w-20 h-20 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
                                 <i className="fi fi-ss-clock text-white text-3xl"></i>
                             </div>
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-4">Respuesta Rápida</h3>
@@ -177,8 +163,8 @@ const ContactoPage: React.FC = () => {
                             </p>
                         </div>
 
-                        <div className="group text-center p-8 bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#24bd89]/20 transform hover:-translate-y-2">
-                            <div className="w-20 h-20 bg-gradient-to-br from-[#24bd89] to-[#1fa875] rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                        <div className="group text-center p-8 bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#25a86b]/20 transform hover:-translate-y-2">
+                            <div className="w-20 h-20 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
                                 <i className="fi fi-ss-users text-white text-3xl"></i>
                             </div>
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-4">Consulta Gratuita</h3>
@@ -188,8 +174,8 @@ const ContactoPage: React.FC = () => {
                             </p>
                         </div>
 
-                        <div className="group text-center p-8 bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#24bd89]/20 transform hover:-translate-y-2">
-                            <div className="w-20 h-20 bg-gradient-to-br from-[#24bd89] to-[#1fa875] rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                        <div className="group text-center p-8 bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#25a86b]/20 transform hover:-translate-y-2">
+                            <div className="w-20 h-20 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
                                 <i className="fi fi-ss-rocket text-white text-3xl"></i>
                             </div>
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-4">Inicio Inmediato</h3>

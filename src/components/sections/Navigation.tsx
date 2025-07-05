@@ -58,13 +58,6 @@ const Navigation: React.FC = () => {
                                     Nosotros
                                 </Link>
                                 <Link 
-                                    to="/tecnologia" 
-                                    onClick={handleScrollToTop} 
-                                    className="px-4 py-2 text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50 rounded-lg transition-all duration-200 font-medium"
-                                >
-                                    Tecnología
-                                </Link>
-                                <Link 
                                     to="/portafolio" 
                                     onClick={handleScrollToTop} 
                                     className="px-4 py-2 text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50 rounded-lg transition-all duration-200 font-medium"
@@ -101,13 +94,6 @@ const Navigation: React.FC = () => {
                                     className={`px-4 py-2 rounded-lg transition-all duration-200 font-medium ${location.pathname === '/nosotros' ? 'text-[#25a86b] bg-[#25a86b]/10' : 'text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50'}`}
                                 >
                                     Nosotros
-                                </Link>
-                                <Link 
-                                    to="/tecnologia" 
-                                    onClick={handleScrollToTop} 
-                                    className={`px-4 py-2 rounded-lg transition-all duration-200 font-medium ${location.pathname === '/tecnologia' ? 'text-[#25a86b] bg-[#25a86b]/10' : 'text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50'}`}
-                                >
-                                    Tecnología
                                 </Link>
                                 <Link 
                                     to="/portafolio" 
@@ -190,13 +176,6 @@ const Navigation: React.FC = () => {
                                     Nosotros
                                 </Link>
                                 <Link
-                                    to="/tecnologia"
-                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
-                                    className="block px-4 py-3 text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50 rounded-lg transition-all duration-200 font-medium"
-                                >
-                                    Tecnología
-                                </Link>
-                                <Link
                                     to="/portafolio"
                                     onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className="block px-4 py-3 text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50 rounded-lg transition-all duration-200 font-medium"
@@ -247,13 +226,6 @@ const Navigation: React.FC = () => {
                                     className={`block px-4 py-3 rounded-lg transition-all duration-200 font-medium ${location.pathname === '/nosotros' ? 'text-[#25a86b] bg-[#25a86b]/10' : 'text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50'}`}
                                 >
                                     Nosotros
-                                </Link>
-                                <Link
-                                    to="/tecnologia"
-                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
-                                    className={`block px-4 py-3 rounded-lg transition-all duration-200 font-medium ${location.pathname === '/tecnologia' ? 'text-[#25a86b] bg-[#25a86b]/10' : 'text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50'}`}
-                                >
-                                    Tecnología
                                 </Link>
                                 <Link
                                     to="/portafolio"

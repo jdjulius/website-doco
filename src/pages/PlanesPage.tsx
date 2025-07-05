@@ -216,23 +216,23 @@ const PlanesPage: React.FC = () => {
                     <div className={`text-center mb-16 transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                         <h2 className="text-4xl md:text-5xl font-bold mb-4">
                             <span className="text-[#2f3240]">Comparativa</span>
-                            <span className="block text-[#24bd89]">Detallada</span>
+                            <span className="block text-[#25a86b]">Detallada</span>
                         </h2>
                         <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                             Compara todas las características de nuestros planes para tomar la mejor decisión
                         </p>
-                        <div className="w-24 h-1 bg-[#24bd89] mx-auto mt-6 rounded-full"></div>
+                        <div className="w-24 h-1 bg-[#25a86b] mx-auto mt-6 rounded-full"></div>
                     </div>
 
                     <div className={`overflow-x-auto transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: isComparativeVisible ? '0.2s' : '0s' }}>
                         <table className="w-full bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
-                            <thead className="bg-gradient-to-r from-[#2f3240] to-[#24bd89] text-white">
+                            <thead className="bg-gradient-to-r from-[#2f3240] to-[#25a86b] text-white">
                                 <tr>
                                     <th className="px-6 py-4 text-left font-semibold">Características</th>
                                     <th className="px-6 py-4 text-center font-semibold">Básico</th>
                                     <th className="px-6 py-4 text-center font-semibold">Medio</th>
                                     <th className="px-6 py-4 text-center font-semibold">Avanzado</th>
-                                    <th className="px-6 py-4 text-center font-semibold bg-[#24bd89]/20">Premium</th>
+                                    <th className="px-6 py-4 text-center font-semibold bg-[#25a86b]/20">Premium</th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -244,7 +244,7 @@ const PlanesPage: React.FC = () => {
                                         <td className="px-6 py-4 font-medium text-[#2f3240]">{row.feature}</td>
                                         <td className="px-6 py-4 text-center">
                                             {row.basico === '✓' ? (
-                                                <span className="text-green-500 text-xl">✓</span>
+                                                <span className="text-[#25a86b] text-xl">✓</span>
                                             ) : row.basico === '✗' ? (
                                                 <span className="text-red-500 text-xl">✗</span>
                                             ) : (
@@ -253,7 +253,7 @@ const PlanesPage: React.FC = () => {
                                         </td>
                                         <td className="px-6 py-4 text-center">
                                             {row.medio === '✓' ? (
-                                                <span className="text-green-500 text-xl">✓</span>
+                                                <span className="text-[#25a86b] text-xl">✓</span>
                                             ) : row.medio === '✗' ? (
                                                 <span className="text-red-500 text-xl">✗</span>
                                             ) : (
@@ -262,20 +262,20 @@ const PlanesPage: React.FC = () => {
                                         </td>
                                         <td className="px-6 py-4 text-center">
                                             {row.avanzado === '✓' ? (
-                                                <span className="text-green-500 text-xl">✓</span>
+                                                <span className="text-[#25a86b] text-xl">✓</span>
                                             ) : row.avanzado === '✗' ? (
                                                 <span className="text-red-500 text-xl">✗</span>
                                             ) : (
                                                 <span className="text-gray-700">{row.avanzado}</span>
                                             )}
                                         </td>
-                                        <td className="px-6 py-4 text-center bg-[#24bd89]/5">
+                                        <td className="px-6 py-4 text-center bg-[#25a86b]/5">
                                             {row.premium === '✓' ? (
-                                                <span className="text-green-500 text-xl">✓</span>
+                                                <span className="text-[#25a86b] text-xl">✓</span>
                                             ) : row.premium === '✗' ? (
                                                 <span className="text-red-500 text-xl">✗</span>
                                             ) : (
-                                                <span className="text-[#24bd89] font-medium">{row.premium}</span>
+                                                <span className="text-[#25a86b] font-medium">{row.premium}</span>
                                             )}
                                         </td>
                                     </tr>
@@ -287,18 +287,18 @@ const PlanesPage: React.FC = () => {
             </section>
 
             {/* Call to Action Section */}
-            <section className="bg-gradient-to-r from-[#2f3240] to-[#24bd89] py-20">
+            <section className="bg-gradient-to-r from-[#2f3240] to-[#25a86b] py-20">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
                         ¿Necesitas algo diferente?
                     </h2>
-                    <p className="text-xl text-green-100 mb-8 max-w-3xl mx-auto">
+                    <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
                         Contáctanos para crear un plan personalizado que se adapte perfectamente a las necesidades de tu negocio.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <button
                             onClick={handleContactAction}
-                            className="bg-white text-[#2f3240] px-8 py-4 rounded-lg font-semibold hover:bg-green-50 transform hover:scale-105 transition-all duration-300 shadow-lg"
+                            className="bg-white text-[#2f3240] px-8 py-4 rounded-lg font-semibold hover:bg-white/90 transform hover:scale-105 transition-all duration-300 shadow-lg"
                         >
                             Solicitar Cotización
                         </button>
@@ -319,7 +319,7 @@ const PlanesPage: React.FC = () => {
                     <div className="text-center mb-16">
                         <h2 className="text-4xl md:text-5xl font-bold mb-4">
                             <span className="text-[#2f3240]">Preguntas</span>
-                            <span className="block text-[#24bd89]">Frecuentes</span>
+                            <span className="block text-[#25a86b]">Frecuentes</span>
                         </h2>
                     </div>
 
@@ -348,7 +348,7 @@ const PlanesPage: React.FC = () => {
                     <div className="text-center mt-12">
                         <button
                             onClick={handleContactAction}
-                            className="bg-[#24bd89] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#1fa876] transform hover:scale-105 transition-all duration-300 shadow-lg"
+                            className="bg-[#25a86b] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#1a8a54] transform hover:scale-105 transition-all duration-300 shadow-lg"
                         >
                             ¿Tienes más preguntas? Contáctanos
                         </button>

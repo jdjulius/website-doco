@@ -11,7 +11,7 @@ const PortafolioPage: React.FC = () => {
     return (
         <div className="min-h-screen bg-gray-50">
             {/* Hero Banner */}
-            <section className="relative bg-gradient-to-br from-[#2f3240] via-[#24bd89] to-[#1fa876] text-white py-20 lg:py-32 overflow-hidden">
+            <section className="relative bg-gradient-to-br from-[#2f3240] via-[#25a86b] to-[#1a8a54] text-white py-20 lg:py-32 overflow-hidden">
                 {/* Animated Background Elements */}
                 <div className="absolute inset-0 opacity-10">
                     <div className="absolute top-20 left-10 w-32 h-32 bg-white rounded-full animate-pulse"></div>
@@ -34,26 +34,26 @@ const PortafolioPage: React.FC = () => {
                     <div className="animate-fade-in-up">
                         <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                             Nuestro
-                            <span className="block bg-gradient-to-r from-white to-green-200 bg-clip-text text-transparent">
+                            <span className="block bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent">
                                 Portafolio
                             </span>
                         </h1>
-                        <p className="text-xl md:text-2xl lg:text-3xl mb-8 max-w-4xl mx-auto text-green-100 font-light">
+                        <p className="text-xl md:text-2xl lg:text-3xl mb-8 max-w-4xl mx-auto text-white/90 font-light">
                             Descubre los proyectos que han transformado negocios y llevado marcas al siguiente nivel
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                             <div className="flex items-center gap-2 text-lg">
-                                <div className="w-3 h-3 bg-green-300 rounded-full animate-pulse"></div>
+                                <div className="w-3 h-3 bg-white/60 rounded-full animate-pulse"></div>
                                 <span>50+ Proyectos Exitosos</span>
                             </div>
-                            <div className="hidden sm:block w-px h-6 bg-green-300"></div>
+                            <div className="hidden sm:block w-px h-6 bg-white/60"></div>
                             <div className="flex items-center gap-2 text-lg">
-                                <div className="w-3 h-3 bg-green-300 rounded-full animate-pulse"></div>
+                                <div className="w-3 h-3 bg-white/60 rounded-full animate-pulse"></div>
                                 <span>100% Satisfacción del Cliente</span>
                             </div>
-                            <div className="hidden sm:block w-px h-6 bg-green-300"></div>
+                            <div className="hidden sm:block w-px h-6 bg-white/60"></div>
                             <div className="flex items-center gap-2 text-lg">
-                                <div className="w-3 h-3 bg-green-300 rounded-full animate-pulse"></div>
+                                <div className="w-3 h-3 bg-white/60 rounded-full animate-pulse"></div>
                                 <span>Soluciones Innovadoras</span>
                             </div>
                         </div>
@@ -75,18 +75,18 @@ const PortafolioPage: React.FC = () => {
             <Portafolio />
 
             {/* Call to Action Section */}
-            <section className="bg-gradient-to-r from-[#2f3240] to-[#24bd89] py-16">
+            <section className="bg-gradient-to-r from-[#2f3240] to-[#25a86b] py-16">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
                         ¿Listo para tu próximo proyecto?
                     </h2>
-                    <p className="text-xl text-green-100 mb-8 max-w-3xl mx-auto">
+                    <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
                         Únete a nuestros clientes satisfechos y lleva tu negocio al siguiente nivel con una solución web profesional.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <a
                             href="/contacto"
-                            className="bg-white text-[#2f3240] px-8 py-4 rounded-lg font-semibold hover:bg-green-50 transform hover:scale-105 transition-all duration-300 shadow-lg"
+                            className="bg-white text-[#2f3240] px-8 py-4 rounded-lg font-semibold hover:bg-white/90 transform hover:scale-105 transition-all duration-300 shadow-lg"
                         >
                             Iniciar Proyecto
                         </a>
