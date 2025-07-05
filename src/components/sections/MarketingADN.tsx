@@ -61,8 +61,8 @@ const MarketingADN: React.FC = () => {
                     {/* Imagen de Romuald Fons */}
                     <div className={`transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.3s' : '0s' }}>
                         <div className="relative">
-                            {/* Fondo azul decorativo */}
-                            <div className="absolute inset-0 bg-blue-600 rounded-lg transform rotate-3 opacity-90"></div>
+                            {/* Fondo verde decorativo */}
+                            <div className="absolute inset-0 bg-[#25a86b] rounded-lg transform rotate-3 opacity-90"></div>
                             
                             {/* Contenedor de la imagen */}
                             <div className="relative bg-gray-100 rounded-lg overflow-hidden shadow-2xl">

@@ -54,7 +54,7 @@ const NuestroProceso: React.FC = () => {
             subtitle: "Construcción y Codificación",
             description: "Codificamos el sitio o aplicación según el diseño aprobado, siguiendo estándares modernos de desarrollo web, frameworks actualizados y buenas prácticas. Se realizan pruebas internas de calidad en cada módulo.",
             icon: "fi fi-ss-rocket",
-            color: "bg-[#24bd89] text-white"
+            color: "bg-[#25a86b] text-white"
         },
         {
             id: 4,
@@ -84,7 +84,7 @@ const NuestroProceso: React.FC = () => {
                 <div className={`text-center mb-12 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
                     <h2 className={`text-5xl md:text-6xl font-bold mb-4 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.2s' : '0s' }}>
                         <span className="text-gray-900">Nuestro Proceso de</span>
-                        <span className="block text-[#24bd89]">Trabajo</span>
+                        <span className="block text-[#25a86b]">Trabajo</span>
                     </h2>
                     <p className={`text-lg text-gray-600 max-w-3xl mx-auto transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
                         Un enfoque estructurado y probado que garantiza resultados excepcionales en cada proyecto
@@ -98,15 +98,15 @@ const NuestroProceso: React.FC = () => {
                                 key={step.id}
                                 onClick={() => setSelectedStep(index)}
                                 className={`process-step p-4 rounded-xl cursor-pointer transition-all duration-500 border-2 hover:shadow-lg transform hover:scale-105 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'} ${selectedStep === index
-                                    ? 'border-[#24bd89] bg-[#24bd89] text-white shadow-lg scale-105'
-                                    : 'border-gray-200 bg-white text-gray-700 hover:border-[#24bd89] hover:shadow-md'
+                                    ? 'border-[#25a86b] bg-[#25a86b] text-white shadow-lg scale-105'
+                                    : 'border-gray-200 bg-white text-gray-700 hover:border-[#25a86b] hover:shadow-md'
                                     }`}
                                 style={{ animationDelay: isVisible ? `${0.8 + index * 0.1}s` : '0s' }}
                             >
                                 <div className="flex items-center space-x-4">
                                     <div className={`w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 ${isVisible ? 'animate-pulse-icon' : ''} ${selectedStep === index
-                                        ? 'bg-white text-[#24bd89] shadow-md'
-                                        : 'bg-[#24bd89] text-white hover:scale-110'
+                                        ? 'bg-white text-[#25a86b] shadow-md'
+                                        : 'bg-[#25a86b] text-white hover:scale-110'
                                         }`}>
                                         <span className="text-sm font-bold">0{step.id}</span>
                                     </div>
@@ -130,9 +130,9 @@ const NuestroProceso: React.FC = () => {
                         <div className={`bg-[#2f3240] rounded-2xl p-8 text-white h-full flex flex-col justify-center transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '1.2s' : '0s' }}>
                             <div className="text-center mb-6">
                                 <div className={`mb-4 transition-all duration-500 ${isVisible ? 'animate-pulse-icon' : ''}`}>
-                                    <i className={`${processSteps[selectedStep].icon} text-5xl text-[#24bd89] transition-all duration-500`}></i>
+                                    <i className={`${processSteps[selectedStep].icon} text-5xl text-[#25a86b] transition-all duration-500`}></i>
                                 </div>
-                                <h3 className="text-2xl font-bold text-[#24bd89] mb-3 transition-all duration-500">
+                                <h3 className="text-2xl font-bold text-[#25a86b] mb-3 transition-all duration-500">
                                     {processSteps[selectedStep].title}
                                 </h3>
                                 <p className="text-lg text-gray-300 mb-6 transition-all duration-500">
@@ -153,7 +153,7 @@ const NuestroProceso: React.FC = () => {
                                         key={index}
                                         onClick={() => setSelectedStep(index)}
                                         className={`w-3 h-3 rounded-full transition-all duration-300 hover:scale-125 ${selectedStep === index
-                                            ? 'bg-[#24bd89] scale-125 shadow-lg'
+                                            ? 'bg-[#25a86b] scale-125 shadow-lg'
                                             : 'bg-gray-500 hover:bg-gray-400'
                                             }`}
                                         style={{ animationDelay: isVisible ? `${1.5 + index * 0.1}s` : '0s' }}
@@ -173,15 +173,15 @@ const NuestroProceso: React.FC = () => {
                                 <div
                                     onClick={() => toggleMobileStep(index)}
                                     className={`p-4 cursor-pointer transition-all duration-300 relative hover:shadow-md ${expandedMobileStep === index
-                                        ? 'bg-[#24bd89] text-white'
+                                        ? 'bg-[#25a86b] text-white'
                                         : 'bg-white text-gray-900 hover:bg-gray-50'
                                         }`}
                                 >
                                     <div className="flex items-center justify-between">
                                         <div className="flex items-center space-x-4">
                                             <div className={`w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 ${isVisible ? 'animate-pulse-icon' : ''} ${expandedMobileStep === index
-                                                ? 'bg-white text-[#24bd89] shadow-md'
-                                                : 'bg-[#24bd89] text-white hover:scale-110'
+                                                ? 'bg-white text-[#25a86b] shadow-md'
+                                                : 'bg-[#25a86b] text-white hover:scale-110'
                                                 }`}>
                                                 <span className="text-sm font-bold">0{step.id}</span>
                                             </div>
@@ -195,7 +195,7 @@ const NuestroProceso: React.FC = () => {
                                         <div className="flex items-center">
                                             <div className={`transition-all duration-300 ${isVisible ? 'animate-glow' : ''} ${expandedMobileStep === index
                                                 ? 'rotate-180 text-white'
-                                                : 'text-[#24bd89] hover:scale-110'
+                                                : 'text-[#25a86b] hover:scale-110'
                                                 }`}
                                                 style={{
                                                     animation: expandedMobileStep !== index ? 'slowPulse 3s ease-in-out infinite' : 'none',
@@ -214,8 +214,8 @@ const NuestroProceso: React.FC = () => {
                                     }`}>
                                     <div className="bg-[#2f3240] p-6 text-white">
                                         <div className="text-center mb-4">
-                                            <i className={`${step.icon} text-4xl text-[#24bd89] mb-3 transition-all duration-300 hover:scale-110 ${isVisible ? 'animate-glow' : ''}`}></i>
-                                            <h4 className="text-xl font-bold text-[#24bd89] mb-2 transition-colors duration-300">{step.title}</h4>
+                                            <i className={`${step.icon} text-4xl text-[#25a86b] mb-3 transition-all duration-300 hover:scale-110 ${isVisible ? 'animate-glow' : ''}`}></i>
+                                            <h4 className="text-xl font-bold text-[#25a86b] mb-2 transition-colors duration-300">{step.title}</h4>
                                         </div>
                                         <p className={`text-gray-300 leading-relaxed text-center transition-colors duration-300 ${isVisible ? 'animate-shimmer' : ''}`}>
                                             {step.description}

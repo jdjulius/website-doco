@@ -5,6 +5,8 @@ import MarketingADN from '../components/sections/MarketingADN';
 import MarketingADN2 from '../components/sections/MarketingADN2';
 import NuestroProceso from '../components/sections/NuestroProceso';
 import Testimonios from '../components/sections/Testimonios';
+import TestimoniosCompactos from '../components/sections/TestimoniosCompactos';
+import CTAContacto from '../components/sections/CTAContacto';
 
 // Import analytics
 import { initGA, trackPageView } from '../utils/analytics';
@@ -24,7 +26,8 @@ const NosotrosPage: React.FC = () => {
             <MarketingADN />
             <MarketingADN2 />
             <NuestroProceso />
-            <Testimonios />
+            <TestimoniosCompactos />
+            <CTAContacto />
         </div>
     );
 };

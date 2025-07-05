@@ -48,8 +48,8 @@ const Testimonios: React.FC = () => {
             name: "María González",
             position: "CEO",
             company: "TechStart Solutions",
-            image: "👩‍💼",
-            content: "El equipo de DogmaCode transformó completamente nuestra presencia digital. Su profesionalismo y atención al detalle superaron todas nuestras expectativas. ¡Recomendados al 100%!",
+            image: "/testimonial-maria.jpg", // Placeholder para imagen real
+            content: "El equipo de DogmaCode transformó completamente nuestra presencia digital. Su profesionalismo superó nuestras expectativas.",
             rating: 5,
             project: "E-commerce Platform"
         },
@@ -58,8 +58,8 @@ const Testimonios: React.FC = () => {
             name: "Carlos Rodríguez",
             position: "Director de Marketing",
             company: "Innovate Corp",
-            image: "👨‍💻",
-            content: "Trabajar con DogmaCode fue una experiencia excepcional. Entregaron un sitio web moderno, rápido y perfectamente optimizado. Los resultados hablan por sí solos: 300% más conversiones.",
+            image: "/testimonial-carlos.jpg", // Placeholder para imagen real
+            content: "Trabajar con DogmaCode fue excepcional. Entregaron un sitio web moderno y perfectamente optimizado.",
             rating: 5,
             project: "Corporate Website"
         },
@@ -68,8 +68,8 @@ const Testimonios: React.FC = () => {
             name: "Ana Martínez",
             position: "Fundadora",
             company: "Creative Studio",
-            image: "👩‍🎨",
-            content: "La creatividad y expertise técnico de DogmaCode nos ayudó a materializar nuestra visión exactamente como la imaginamos. Su proceso de desarrollo es impecable y muy colaborativo.",
+            image: "/testimonial-ana.jpg", // Placeholder para imagen real
+            content: "La creatividad y expertise técnico nos ayudó a materializar nuestra visión exactamente como la imaginamos.",
             rating: 5,
             project: "Portfolio Website"
         },
@@ -78,8 +78,8 @@ const Testimonios: React.FC = () => {
             name: "Roberto Silva",
             position: "Gerente General",
             company: "EcoSolutions",
-            image: "👨‍💼",
-            content: "Desde el primer contacto hasta la entrega final, DogmaCode demostró ser un socio estratégico invaluable. Su comprensión de nuestras necesidades fue extraordinaria.",
+            image: "/testimonial-roberto.jpg", // Placeholder para imagen real
+            content: "DogmaCode demostró ser un socio estratégico invaluable. Su comprensión de nuestras necesidades fue extraordinaria.",
             rating: 5,
             project: "Business Platform"
         }
@@ -144,44 +144,53 @@ const Testimonios: React.FC = () => {
 
                 {/* Testimonial principal */}
                 <div className={`relative mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '200ms' }}>
-                    <div className="max-w-5xl mx-auto">
-                        <div className="relative bg-gradient-to-br from-[#ffffff] to-[#f8fffe] rounded-3xl p-12 shadow-xl border border-[#e9f7f0] overflow-hidden">
+                    <div className="max-w-4xl mx-auto">
+                        <div className="relative bg-gradient-to-br from-[#ffffff] to-[#f8fffe] rounded-3xl p-8 shadow-xl border border-[#e9f7f0] overflow-hidden">
                             {/* Quote icon */}
-                            <div className="absolute top-8 left-8 text-6xl text-[#25a86b]/20">
+                            <div className="absolute top-6 left-6 text-4xl text-[#25a86b]/20">
                                 "
                             </div>
                             
                             {/* Content */}
                             <div className="relative z-10">
                                 <div className="text-center mb-8">
-                                    <div className="text-6xl mb-6">
-                                        {testimonials[currentTestimonial].image}
+                                    {/* Imagen del testimonio */}
+                                    <div className="mb-6">
+                                        <div className="w-20 h-20 mx-auto rounded-full overflow-hidden border-4 border-[#25a86b]/20 shadow-lg">
+                                            {/* Placeholder para imagen real */}
+                                            <div className="w-full h-full bg-gradient-to-br from-gray-300 to-gray-400 flex items-center justify-center">
+                                                <svg className="w-10 h-10 text-gray-600" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                                                </svg>
+                                            </div>
+                                            {/* Cuando tengas las imágenes reales, reemplaza el div de arriba con: */}
+                                            {/* <img 
+                                                src={testimonials[currentTestimonial].image} 
+                                                alt={testimonials[currentTestimonial].name}
+                                                className="w-full h-full object-cover"
+                                            /> */}
+                                        </div>
                                     </div>
-                                    <blockquote className="text-2xl md:text-3xl text-[#0b170b] font-light leading-relaxed mb-8 italic">
+                                    <blockquote className="text-lg md:text-xl text-[#0b170b] font-light leading-relaxed mb-6 italic">
                                         "{testimonials[currentTestimonial].content}"
                                     </blockquote>
                                     
-                                    {/* Rating */}
-                                    <div className="flex justify-center mb-6">
-                                        {[...Array(testimonials[currentTestimonial].rating)].map((_, i) => (
-                                            <span key={i} className="text-[#25a86b] text-2xl mx-1">★</span>
-                                        ))}
-                                    </div>
+                                   
                                 </div>
                                 
                                 {/* Author info */}
                                 <div className="text-center">
-                                    <h4 className="text-xl font-bold text-[#0b170b] mb-2">
+                                    <h4 className="text-lg font-bold text-[#0b170b] mb-1">
                                         {testimonials[currentTestimonial].name}
                                     </h4>
-                                    <p className="text-[#25a86b] font-semibold mb-1">
+                                    <p className="text-[#25a86b] font-semibold mb-1 text-sm">
                                         {testimonials[currentTestimonial].position}
                                     </p>
-                                    <p className="text-gray-600 mb-3">
+                                    <p className="text-gray-600 mb-3 text-sm">
                                         {testimonials[currentTestimonial].company}
                                     </p>
-                                    <div className="inline-block bg-[#25a86b]/10 rounded-full px-4 py-2">
-                                        <span className="text-sm text-[#25a86b] font-medium">
+                                    <div className="inline-block bg-[#25a86b]/10 rounded-full px-3 py-1">
+                                        <span className="text-xs text-[#25a86b] font-medium">
                                             Proyecto: {testimonials[currentTestimonial].project}
                                         </span>
                                     </div>
@@ -229,38 +238,6 @@ const Testimonios: React.FC = () => {
                     </button>
                 </div>
 
-                {/* Grid de testimonios pequeños */}
-                <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '600ms' }}>
-                    {testimonials.map((testimonial, index) => (
-                        <div
-                            key={testimonial.id}
-                            onClick={() => goToTestimonial(index)}
-                            className={`cursor-pointer bg-[#ffffff] rounded-2xl p-6 border transition-all duration-300 hover:shadow-lg hover:-translate-y-1 ${
-                                index === currentTestimonial
-                                    ? 'border-[#25a86b] shadow-lg scale-105'
-                                    : 'border-[#e9f7f0] hover:border-[#25a86b]/50'
-                            }`}
-                        >
-                            <div className="text-center">
-                                <div className="text-3xl mb-3">{testimonial.image}</div>
-                                <h5 className="font-bold text-[#0b170b] mb-1 text-sm">
-                                    {testimonial.name}
-                                </h5>
-                                <p className="text-xs text-[#25a86b] mb-2">
-                                    {testimonial.position}
-                                </p>
-                                <p className="text-xs text-gray-500 mb-3">
-                                    {testimonial.company}
-                                </p>
-                                <div className="flex justify-center">
-                                    {[...Array(testimonial.rating)].map((_, i) => (
-                                        <span key={i} className="text-[#25a86b] text-xs">★</span>
-                                    ))}
-                                </div>
-                            </div>
-                        </div>
-                    ))}
-                </div>
 
                 {/* Call to action */}
                 <div className={`text-center mt-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '800ms' }}>
