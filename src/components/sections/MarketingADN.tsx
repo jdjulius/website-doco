@@ -70,7 +70,7 @@ const MarketingADN: React.FC = () => {
                                 
                                 {/* Si tienes la imagen real, reemplaza el div de arriba con: */}
                                 <img 
-                                    src="/public/web.png" 
+                                    src="/web.png" 
                                     alt="Equipo DogmaCode trabajando"
                                     className="w-full h-full object-cover"
                                 /> 

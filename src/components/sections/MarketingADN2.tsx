@@ -46,7 +46,7 @@ const MarketingADN2: React.FC = () => {
                                 
                                 {/* Si tienes la imagen real, reemplaza el div de arriba con: */}
                                 <img 
-                                    src="/public/dev.png" 
+                                    src="/dev.png" 
                                     alt="Descripción de la imagen"
                                     className="w-full h-full object-cover"
                                 /> */
