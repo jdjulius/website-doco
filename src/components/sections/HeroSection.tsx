@@ -34,7 +34,7 @@ const HeroSection: React.FC = () => {
             <div className={`text-center transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
                 <h1 className={`text-5xl md:text-7xl font-bold text-[#2f3240] mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.2s' : '0s' }}>
                     Páginas Web
-                    <span className="block text-[#24bd89]">
+                    <span className="block text-[#25a86b]">
                         Profesionales
                     </span>
                 </h1>
@@ -43,10 +43,10 @@ const HeroSection: React.FC = () => {
                     Transformamos tus ideas en soluciones confiables.
                 </p>
                 <div className={`flex flex-col sm:flex-row gap-4 justify-center transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
-                    <a href="/planes" className="bg-[#24bd89] text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl hover-scale transition-all text-center">
+                    <a href="/planes" className="bg-[#25a86b] text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl hover-scale transition-all text-center">
                         Ver Planes
                     </a>
-                    <a href="/portafolio" className="border-2 border-[#24bd89] text-[#24bd89] px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#24bd89] hover:text-white hover-scale transition-all text-center">
+                    <a href="/portafolio" className="border-2 border-[#25a86b] text-[#25a86b] px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#25a86b] hover:text-white hover-scale transition-all text-center">
                         Ver Portafolio
                     </a>
                 </div>

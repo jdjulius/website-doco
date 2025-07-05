@@ -37,7 +37,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
         <section id="planes" ref={sectionRef} className="py-20 bg-gradient-to-br from-gray-50 to-white relative overflow-hidden">
             {/* Background decorative elements */}
             <div className="absolute inset-0 opacity-5">
-                <div className="absolute top-20 left-20 w-72 h-72 bg-[#24bd89] rounded-full blur-3xl"></div>
+                <div className="absolute top-20 left-20 w-72 h-72 bg-[#25a86b] rounded-full blur-3xl"></div>
                 <div className="absolute bottom-20 right-20 w-96 h-96 bg-[#2f3240] rounded-full blur-3xl"></div>
             </div>
             
@@ -58,7 +58,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     {/* Main Title */}
                     <h2 className={`font-bold mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ fontSize: '60px', lineHeight: '1.1', animationDelay: isVisible ? '0.2s' : '0s' }}>
                         <span className="text-[#2f3240] block mb-2">Encuentra el</span>
-                        <span className="bg-gradient-to-r from-[#24bd89] to-[#1fa875] bg-clip-text text-transparent block">
+                        <span className="bg-gradient-to-r from-[#25a86b] to-[#1a8a54] bg-clip-text text-transparent block">
                             Plan Perfecto
                         </span>
                     </h2>
@@ -66,23 +66,23 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     {/* Subtitle */}
                     <p className={`text-lg text-gray-600 max-w-4xl mx-auto mb-8 leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
                         Desde páginas web básicas hasta soluciones empresariales completas.
-                        <span className="block text-[#24bd89] font-semibold mt-2">
+                        <span className="block text-[#25a86b] font-semibold mt-2">
                             Todos incluyen hosting gratuito y diseño profesional
                         </span>
                     </p>
 
                     {/* Feature highlights */}
                     <div className={`flex flex-wrap justify-center gap-6 mb-12 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
-                        <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#24bd89]/30 transition-colors">
-                            <i className="fi fi-ss-shield-check text-[#24bd89] mr-2"></i>
+                        <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#25a86b]/30 transition-colors">
+                            <i className="fi fi-ss-shield-check text-[#25a86b] mr-2"></i>
                             <span className="text-gray-700 font-medium">Garantía incluida</span>
                         </div>
-                        <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#24bd89]/30 transition-colors">
-                            <i className="fi fi-ss-rocket text-[#24bd89] mr-2"></i>
+                        <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#25a86b]/30 transition-colors">
+                            <i className="fi fi-ss-rocket text-[#25a86b] mr-2"></i>
                             <span className="text-gray-700 font-medium">Entrega rápida</span>
                         </div>
-                        <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#24bd89]/30 transition-colors">
-                            <i className="fi fi-ss-headset text-[#24bd89] mr-2"></i>
+                        <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#25a86b]/30 transition-colors">
+                            <i className="fi fi-ss-headset text-[#25a86b] mr-2"></i>
                             <span className="text-gray-700 font-medium">Soporte 24/7</span>
                         </div>
                     </div>
@@ -90,9 +90,9 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
                     {/* Plan Básico */}
-                    <div className={`relative group bg-gradient-to-br from-white to-gray-50/50 backdrop-blur-lg border border-gray-200/60 rounded-2xl p-8 hover:border-[#24bd89]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#24bd89]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
+                    <div className={`relative group bg-gradient-to-br from-white to-gray-50/50 backdrop-blur-lg border border-gray-200/60 rounded-2xl p-8 hover:border-[#25a86b]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#25a86b]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
                         {/* Glow effect background */}
-                        <div className="absolute inset-0 bg-gradient-to-br from-[#24bd89]/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b]/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                         
                         {/* Content */}
                         <div className="relative z-10 text-center flex-1">
@@ -102,8 +102,8 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                 Básico
                             </div>
                             
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Básico</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Plan Básico</h3>
+                            <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 $299
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
@@ -152,7 +152,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                         {/* Button with enhanced styling */}
                         <button
                             onClick={() => handlePlanSelection('Plan Básico')}
-                            className="relative z-10 w-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#24bd89] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#24bd89]/25"
+                            className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
                             <span className="relative z-10">Elegir Plan Básico</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
@@ -160,9 +160,9 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     </div>
 
                     {/* Plan Medio */}
-                    <div className={`relative group bg-gradient-to-br from-white to-blue-50/30 backdrop-blur-lg border border-blue-200/60 rounded-2xl p-8 hover:border-[#24bd89]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#24bd89]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.7s' : '0s' }}>
+                    <div className={`relative group bg-gradient-to-br from-white to-blue-50/30 backdrop-blur-lg border border-blue-200/60 rounded-2xl p-8 hover:border-[#25a86b]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#25a86b]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.7s' : '0s' }}>
                         {/* Glow effect background */}
-                        <div className="absolute inset-0 bg-gradient-to-br from-[#24bd89]/5 to-blue-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b]/5 to-blue-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                         
                         {/* Content */}
                         <div className="relative z-10 text-center flex-1">
@@ -172,8 +172,8 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                 Popular
                             </div>
                             
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Medio</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Plan Medio</h3>
+                            <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 $449
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
@@ -222,7 +222,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                         {/* Button with enhanced styling */}
                         <button
                             onClick={() => handlePlanSelection('Plan Medio')}
-                            className="relative z-10 w-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#24bd89] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#24bd89]/25"
+                            className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
                             <span className="relative z-10">Elegir Plan Medio</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
@@ -230,25 +230,25 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     </div>
 
                     {/* Plan Avanzado */}
-                    <div className={`relative group bg-gradient-to-br from-white to-purple-50/30 backdrop-blur-lg border-2 border-[#24bd89]/30 rounded-2xl p-8 hover:border-[#24bd89]/60 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-xl hover:shadow-2xl hover:shadow-[#24bd89]/20 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.8s' : '0s' }}>
+                    <div className={`relative group bg-gradient-to-br from-white to-purple-50/30 backdrop-blur-lg border-2 border-[#25a86b]/30 rounded-2xl p-8 hover:border-[#25a86b]/60 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-xl hover:shadow-2xl hover:shadow-[#25a86b]/20 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.8s' : '0s' }}>
                         {/* Popular badge */}
-                        <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#24bd89] to-[#1fa876] text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg">
+                        <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg">
                             Más Popular
                         </div>
                         
                         {/* Glow effect background */}
-                        <div className="absolute inset-0 bg-gradient-to-br from-[#24bd89]/10 to-purple-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b]/10 to-purple-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                         
                         {/* Content */}
                         <div className="relative z-10 text-center flex-1">
                             {/* Badge */}
-                            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#24bd89]/10 text-[#24bd89] text-sm font-medium mb-4 mt-4">
-                                <span className="w-2 h-2 bg-[#24bd89] rounded-full mr-2"></span>
+                            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#25a86b]/10 text-[#25a86b] text-sm font-medium mb-4 mt-4">
+                                <span className="w-2 h-2 bg-[#25a86b] rounded-full mr-2"></span>
                                 Recomendado
                             </div>
                             
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Avanzado</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Plan Avanzado</h3>
+                            <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 $699
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
@@ -297,7 +297,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                         {/* Button with enhanced styling */}
                         <button
                             onClick={() => handlePlanSelection('Plan Avanzado')}
-                            className="relative z-10 w-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#24bd89] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#24bd89]/25"
+                            className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
                             <span className="relative z-10">Elegir Plan Avanzado</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
@@ -305,9 +305,9 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     </div>
 
                     {/* Plan Premium */}
-                    <div className={`relative group bg-gradient-to-br from-white to-yellow-50/30 backdrop-blur-lg border border-yellow-200/60 rounded-2xl p-8 hover:border-[#24bd89]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#24bd89]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.9s' : '0s' }}>
+                    <div className={`relative group bg-gradient-to-br from-white to-yellow-50/30 backdrop-blur-lg border border-yellow-200/60 rounded-2xl p-8 hover:border-[#25a86b]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#25a86b]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.9s' : '0s' }}>
                         {/* Glow effect background */}
-                        <div className="absolute inset-0 bg-gradient-to-br from-[#24bd89]/5 to-yellow-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b]/5 to-yellow-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                         
                         {/* Content */}
                         <div className="relative z-10 text-center flex-1">
@@ -317,8 +317,8 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                 Premium
                             </div>
                             
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#24bd89] transition-colors duration-300">Plan Premium</h3>
-                            <div className={`text-4xl font-bold text-[#24bd89] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Plan Premium</h3>
+                            <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 $999
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
                             </div>
@@ -367,7 +367,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                         {/* Button with enhanced styling */}
                         <button
                             onClick={() => handlePlanSelection('Plan Premium')}
-                            className="relative z-10 w-full bg-gradient-to-r from-[#24bd89] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#24bd89] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#24bd89]/25"
+                            className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
                             <span className="relative z-10">Elegir Plan Premium</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>

@@ -73,7 +73,7 @@ const Servicios: React.FC = () => {
                 <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
                     <h2 className={`font-bold mb-4 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ fontSize: '60px', lineHeight: '1.1', animationDelay: isVisible ? '0.2s' : '0s' }}>
                         <span className="text-gray-900">Nuestros</span>
-                        <span className="block text-[#24bd89]">Servicios</span>
+                        <span className="block text-[#25a86b]">Servicios</span>
                     </h2>
                     <p className={`text-lg text-gray-600 max-w-4xl mx-auto transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
                         Desde el diseño hasta el lanzamiento y más allá, ofrecemos soluciones web integrales que transforman tu presencia digital. Cada servicio está diseñado para maximizar y acelerar el crecimiento de tu negocio.
@@ -88,9 +88,9 @@ const Servicios: React.FC = () => {
                             onClick={() => handleServiceClick(service.title)}
                         >
                             <div className={`mb-3 sm:mb-4 text-center transition-all duration-300 }`}>
-                                <i className={`${service.icon} text-2xl sm:text-3xl lg:text-4xl text-[#24bd89] transition-all duration-300 hover:scale-110 }`} style={{ animationDelay: isVisible ? `${0.8 + index * 0.1}s` : '0s' }}></i>
+                                <i className={`${service.icon} text-2xl sm:text-3xl lg:text-4xl text-[#25a86b] transition-all duration-300 hover:scale-110 }`} style={{ animationDelay: isVisible ? `${0.8 + index * 0.1}s` : '0s' }}></i>
                             </div>
-                            <h3 className="text-sm sm:text-lg lg:text-xl font-semibold mb-2 sm:mb-3 text-[#2f3240] text-center transition-all duration-300 hover:text-[#24bd89]">{service.title}</h3>
+                            <h3 className="text-sm sm:text-lg lg:text-xl font-semibold mb-2 sm:mb-3 text-[#2f3240] text-center transition-all duration-300 hover:text-[#25a86b]">{service.title}</h3>
                             <p className={`text-xs sm:text-sm lg:text-base text-[#2f3240] text-center transition-all duration-300 ${isVisible ? 'animate-shimmer' : ''}`} style={{ animationDelay: isVisible ? `${1.0 + index * 0.1}s` : '0s' }}>{service.description}</p>
                         </div>
                     ))}

@@ -46,18 +46,18 @@ const Contacto: React.FC<ContactoProps> = ({
                 <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                     <h2 className="font-bold mb-4" style={{ fontSize: '60px', lineHeight: '1.1' }}>
                         <span className="text-[#2f3240]">Hablemos de tu</span>
-                        <span className="block text-[#24bd89]">Proyecto</span>
+                        <span className="block text-[#25a86b]">Proyecto</span>
                     </h2>
                     <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                         ¿Listo para llevar tu negocio al siguiente nivel? Contáctanos y recibe una cotización personalizada
                     </p>
-                    <div className="w-24 h-1 bg-[#24bd89] mx-auto mt-6 rounded-full"></div>
+                    <div className="w-24 h-1 bg-[#25a86b] mx-auto mt-6 rounded-full"></div>
                 </div>
 
                 <div className="grid lg:grid-cols-2 gap-12">
                     {/* Formulario de Contacto */}                    <div className={`bg-white p-8 rounded-xl shadow-lg border border-gray-200 transition-all duration-700 delay-200 hover:shadow-xl hover:-translate-y-1 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                         <h3 className="text-2xl font-bold text-[#2f3240] mb-6 flex items-center">
-                            <i className="fi fi-ss-envelope mr-3 text-[#24bd89] transform transition-transform duration-300 hover:scale-110"></i>
+                            <i className="fi fi-ss-envelope mr-3 text-[#25a86b] transform transition-transform duration-300 hover:scale-110"></i>
                             Envíanos un mensaje
                         </h3>
 
@@ -82,7 +82,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                     value={formData.nombre}
                                     onChange={handleInputChange}
                                     required
-                                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#24bd89] focus:border-transparent transition-all"
+                                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#25a86b] focus:border-transparent transition-all"
                                     placeholder="Tu nombre completo"
                                 />
                             </div>
@@ -98,7 +98,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                     value={formData.email}
                                     onChange={handleInputChange}
                                     required
-                                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#24bd89] focus:border-transparent transition-all"
+                                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#25a86b] focus:border-transparent transition-all"
                                     placeholder="tu@email.com"
                                 />
                             </div>                            <div>
@@ -111,7 +111,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                     name="telefono"
                                     value={formData.telefono}
                                     onChange={handleInputChange}
-                                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#24bd89] focus:border-transparent transition-all"
+                                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#25a86b] focus:border-transparent transition-all"
                                     placeholder="Ej: +502 1234 5678"
                                 />
                             </div>
@@ -125,7 +125,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                     value={formData.tipoPlan}
                                     onChange={handleInputChange}
                                     required
-                                    className={`w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#24bd89] focus:border-transparent transition-all appearance-none bg-white cursor-pointer ${!formData.tipoPlan ? 'text-gray-400' : 'text-gray-900'}`}
+                                    className={`w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#25a86b] focus:border-transparent transition-all appearance-none bg-white cursor-pointer ${!formData.tipoPlan ? 'text-gray-400' : 'text-gray-900'}`}
                                     style={{
                                         backgroundImage: `url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e")`,
                                         backgroundPosition: 'right 0.75rem center',
@@ -153,7 +153,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                     onChange={handleInputChange}
                                     required
                                     rows={5}
-                                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#24bd89] focus:border-transparent transition-all resize-none"
+                                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#25a86b] focus:border-transparent transition-all resize-none"
                                     placeholder="Cuéntanos sobre tu proyecto y cómo podemos ayudarte..."
                                 />
                             </div>
@@ -161,7 +161,7 @@ const Contacto: React.FC<ContactoProps> = ({
                             <button
                                 type="submit"
                                 disabled={isSubmitting}
-                                className="w-full bg-[#24bd89] text-white py-4 px-6 rounded-lg font-semibold hover:bg-[#1fa875] hover:shadow-xl transform hover:-translate-y-0.5 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+                                className="w-full bg-[#25a86b] text-white py-4 px-6 rounded-lg font-semibold hover:bg-[#1a8a54] hover:shadow-xl transform hover:-translate-y-0.5 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
                             >
                                 {isSubmitting ? 'Enviando...' : 'Enviar Mensaje'}
                             </button>
@@ -175,7 +175,7 @@ const Contacto: React.FC<ContactoProps> = ({
                     {/* Información de Contacto */}                    <div className={`space-y-8 transition-all duration-700 delay-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                         <div className="bg-[#2f3240] p-8 rounded-xl shadow-lg border border-gray-700 hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
                             <h3 className="text-2xl font-bold text-white mb-6 flex items-center">
-                                <i className="fi fi-ss-phone-call mr-3 text-[#24bd89] transform transition-transform duration-300 hover:scale-110"></i>
+                                <i className="fi fi-ss-phone-call mr-3 text-[#25a86b] transform transition-transform duration-300 hover:scale-110"></i>
                                 Información de Contacto
                             </h3>
                             <p className="text-gray-300 mb-8">
@@ -185,7 +185,7 @@ const Contacto: React.FC<ContactoProps> = ({
 
                             <div className="space-y-6">
                                 <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
-                                    <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#24bd89]/30 transition-shadow">
+                                    <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
                                         <i className="fi fi-ss-envelope text-white text-lg"></i>
                                     </div>
                                     <div>
@@ -195,7 +195,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                 </div>
 
                                 <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
-                                    <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#24bd89]/30 transition-shadow">
+                                    <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
                                         <i className="fi fi-ss-phone-call text-white text-lg"></i>
                                     </div>
                                     <div>
@@ -206,7 +206,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                 </div>
 
                                 <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
-                                    <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#24bd89]/30 transition-shadow">
+                                    <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
                                         <i className="fi fi-ss-marker text-white text-lg"></i>
                                     </div>
                                     <div>
@@ -217,7 +217,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                 </div>
 
                                 <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
-                                    <div className="w-12 h-12 bg-[#24bd89] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#24bd89]/30 transition-shadow">
+                                    <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
                                         <i className="fi fi-ss-clock text-white text-lg"></i>
                                     </div>
                                     <div>
@@ -229,7 +229,7 @@ const Contacto: React.FC<ContactoProps> = ({
                             <div className="my-8 border-t border-gray-600"></div>
 
                             {/* Call to Action integrado con fondo verde */}
-                            <div className="bg-[#24bd89] p-6 rounded-lg text-center hover:bg-[#1fa875] transform hover:scale-105 transition-all duration-300">
+                            <div className="bg-[#25a86b] p-6 rounded-lg text-center hover:bg-[#1a8a54] transform hover:scale-105 transition-all duration-300">
                                 <h4 className="text-xl font-bold text-white mb-4">
                                     ¿Necesitas ayuda inmediata?
                                 </h4>
@@ -238,7 +238,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                 </p>
                                 <a
                                     href="https://wa.me/50212345678"
-                                    className="inline-flex items-center bg-white text-[#24bd89] px-6 py-3 rounded-lg font-semibold hover:bg-green-50 transform hover:scale-105 transition-all duration-300"
+                                    className="inline-flex items-center bg-white text-[#25a86b] px-6 py-3 rounded-lg font-semibold hover:bg-green-50 transform hover:scale-105 transition-all duration-300"
                                 >
                                     <i className="fi fi-brands-whatsapp mr-2 text-lg"></i>
                                     Chatear por WhatsApp
