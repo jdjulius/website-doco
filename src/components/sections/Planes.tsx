@@ -56,7 +56,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                 <div className={`text-center mb-20 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
 
                     {/* Main Title */}
-                    <h2 className={`text-4xl md:text-6xl lg:text-7xl font-bold mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.2s' : '0s' }}>
+                    <h2 className={`font-bold mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ fontSize: '60px', lineHeight: '1.1', animationDelay: isVisible ? '0.2s' : '0s' }}>
                         <span className="text-[#2f3240] block mb-2">Encuentra el</span>
                         <span className="bg-gradient-to-r from-[#24bd89] to-[#1fa875] bg-clip-text text-transparent block">
                             Plan Perfecto
@@ -64,7 +64,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     </h2>
 
                     {/* Subtitle */}
-                    <p className={`text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto mb-8 leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
+                    <p className={`text-lg text-gray-600 max-w-4xl mx-auto mb-8 leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
                         Desde páginas web básicas hasta soluciones empresariales completas.
                         <span className="block text-[#24bd89] font-semibold mt-2">
                             Todos incluyen hosting gratuito y diseño profesional

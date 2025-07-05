@@ -44,11 +44,11 @@ const Contacto: React.FC<ContactoProps> = ({
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div>
                 <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-                    <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                    <h2 className="font-bold mb-4" style={{ fontSize: '60px', lineHeight: '1.1' }}>
                         <span className="text-[#2f3240]">Hablemos de tu</span>
                         <span className="block text-[#24bd89]">Proyecto</span>
                     </h2>
-                    <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                    <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                         ¿Listo para llevar tu negocio al siguiente nivel? Contáctanos y recibe una cotización personalizada
                     </p>
                     <div className="w-24 h-1 bg-[#24bd89] mx-auto mt-6 rounded-full"></div>

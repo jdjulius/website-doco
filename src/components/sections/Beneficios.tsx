@@ -38,32 +38,32 @@ const Beneficios: React.FC = () => {
     const features = [
         {
             title: "Experiencia Comprobada",
-            description: "Desarrollando sitios web que impulsan negocios y generan resultados reales.",
+            description: "Sitios web profesionales que transforman visitantes en clientes y generan resultados medibles para tu negocio.",
             icon: "fi fi-ss-trophy"
         },
         {
             title: "Soporte 24/7",
-            description: "Estamos disponibles cuando nos necesites, sin excepciones",
+            description: "Mantenimiento continuo, actualizaciones de seguridad y soporte técnico inmediato para tu sitio web",
             icon: "fi fi-ss-headset"
         },
         {
             title: "Garantía de Calidad",
-            description: "Respaldamos nuestro trabajo con garantías de satisfacción",
+            description: "Sitios web optimizados para SEO, velocidad de carga y conversiones garantizadas",
             icon: "fi fi-ss-shield"
         },
         {
             title: "Comunicación Clara",
-            description: "Te mantenemos informado en cada etapa del proceso",
+            description: "Reportes semanales de progreso y acceso directo a tu equipo de desarrollo",
             icon: "fi fi-ss-comment"
         },
         {
             title: "Equipo Especializado",
-            description: "Desarrolladores y diseñadores expertos en tu industria",
+            description: "Desarrolladores full-stack, diseñadores UX/UI y especialistas en marketing digital",
             icon: "fi fi-ss-users"
         },
         {
             title: "Metodología Ágil",
-            description: "Desarrollo iterativo con entregas frecuentes y feedback continuo",
+            description: "Entrega de tu sitio web funcional en 2-4 semanas con actualizaciones constantes",
             icon: "fi fi-ss-refresh"
         }
     ];
@@ -72,12 +72,12 @@ const Beneficios: React.FC = () => {
         <section id="beneficios" ref={sectionRef} className="py-20 bg-[#2f3240]">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
-                    <h2 className={`text-5xl md:text-6xl font-bold text-white mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.2s' : '0s' }}>
+                    <h2 className={`font-bold text-white mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ fontSize: '60px', lineHeight: '1.1', animationDelay: isVisible ? '0.2s' : '0s' }}>
                         ¿Porque trabajar con
                         <span className="block text-[#24bd89]">DogmaCode?</span>
                     </h2>
-                    <p className={`text-xl text-gray-300 max-w-3xl mx-auto transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
-                        Descubre las ventajas de trabajar con DogmaCode y cómo podemos impulsar tu negocio digital
+                    <p className={`text-lg text-gray-300 max-w-4xl mx-auto transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
+                        Somos más que una agencia de desarrollo web. Combinamos experiencia técnica, diseño innovador y estrategia digital para crear sitios web que impulsan el crecimiento real de tu negocio con resultados medibles.
                     </p>
                 </div>
                 <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 mb-16">
