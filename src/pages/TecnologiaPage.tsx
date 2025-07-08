@@ -6,6 +6,9 @@ import TechnologyAtScale from '../components/sections/TechnologyAtScale';
 import MarketingCompliance from '../components/sections/MarketingCompliance';
 import PerformLineUnequaled from '../components/sections/PerformLineUnequaled';
 import OnePlatformSection from '../components/sections/OnePlatformSection';
+import CaracteristicasPaginasWeb from '../components/sections/CaracteristicasPaginasWeb';
+import PaginasWebTodoIncluido from '../components/sections/PaginasWebTodoIncluido';
+import WhyWorkingWithUs from '../components/sections/WhyWorkingWithUs';
 
 // Import analytics
 import { initGA, trackPageView } from '../utils/analytics';
@@ -104,7 +107,9 @@ const TecnologiaPage: React.FC = () => {
 
             {/* Secciones principales */}
             <Tecnologias />
-            <TechnologyAtScale />
+            <CaracteristicasPaginasWeb />
+            <PaginasWebTodoIncluido />
+            <WhyWorkingWithUs />
             <MarketingCompliance />
             <PerformLineUnequaled />
             <OnePlatformSection />
