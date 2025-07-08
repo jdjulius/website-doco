@@ -141,7 +141,7 @@ const PortfolioShowcase: React.FC = () => {
                 <div className={`text-center mb-20 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                                        
                     <h2 className="text-5xl md:text-7xl font-bold text-white mb-8 leading-tight">
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] animate-pulse">
+                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b]">
                             Proyectos que
                         </span>
                         <br />
@@ -235,22 +235,6 @@ const PortfolioShowcase: React.FC = () => {
                             {/* Efecto de onda */}
                             <div className="absolute inset-0 bg-gradient-to-r from-[#25a86b] to-[#2dd4bf] rounded-2xl blur-xl opacity-0 group-hover:opacity-50 transition-opacity duration-300 -z-10"></div>
                         </button>
-                        
-                        {/* Partículas flotantes alrededor del botón */}
-                        <div className="absolute inset-0 pointer-events-none">
-                            {[...Array(6)].map((_, i) => (
-                                <div
-                                    key={i}
-                                    className="absolute w-2 h-2 bg-[#25a86b] rounded-full animate-ping"
-                                    style={{
-                                        left: `${20 + Math.random() * 60}%`,
-                                        top: `${20 + Math.random() * 60}%`,
-                                        animationDelay: `${Math.random() * 2}s`,
-                                        animationDuration: `${2 + Math.random()}s`
-                                    }}
-                                />
-                            ))}
-                        </div>
                     </div>
                     
                     
