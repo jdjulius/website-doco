@@ -32,8 +32,17 @@ const PlanesPage: React.FC = () => {
     }, []);
 
     const handlePlanSelection = (planName: string) => {
-        // Navegar a la sección de contacto en la página principal
-        window.location.href = '/#contacto';
+        // Navegar a la página de contacto con el plan preseleccionado
+        navigate('/contacto', { 
+            state: { selectedPlan: planName } 
+        });
+        // Hacer scroll a la sección de contacto después de navegar
+        setTimeout(() => {
+            const contactoSection = document.getElementById('contacto');
+            if (contactoSection) {
+                contactoSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }, 100);
     };
 
     const handleContactAction = () => {

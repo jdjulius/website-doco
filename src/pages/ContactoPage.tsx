@@ -1,24 +1,41 @@
 import React, { useState, useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import Contacto from '../components/sections/Contacto';
 import { sendContactEmail } from '../services/emailService';
 import { trackFormSubmission } from '../utils/analytics';
 
 const ContactoPage: React.FC = () => {
+    const location = useLocation();
+    const selectedPlan = location.state?.selectedPlan || '';
+    
     const [formData, setFormData] = useState({
         nombre: '',
         email: '',
         telefono: '',
-        tipoPlan: '',
+        tipoPlan: selectedPlan,
         mensaje: ''
     });
 
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [submitMessage, setSubmitMessage] = useState('');
 
-    // Scroll to top when component mounts
+    // Scroll to top when component mounts and update tipoPlan if selectedPlan changes
     useEffect(() => {
         window.scrollTo(0, 0);
-    }, []);
+        if (selectedPlan) {
+            setFormData(prev => ({
+                ...prev,
+                tipoPlan: selectedPlan
+            }));
+            // Si viene de un plan preseleccionado, hacer scroll a la sección de contacto
+            setTimeout(() => {
+                const contactoSection = document.getElementById('contacto');
+                if (contactoSection) {
+                    contactoSection.scrollIntoView({ behavior: 'smooth' });
+                }
+            }, 100);
+        }
+    }, [selectedPlan]);
 
     const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
         const { name, value } = e.target;
