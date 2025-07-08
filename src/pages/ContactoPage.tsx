@@ -111,6 +111,8 @@ const ContactoPage: React.FC = () => {
                             </a>
                             <a
                                 href="https://wa.me/50212345678"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="border-2 border-[#25a86b] text-[#25a86b] px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#25a86b] hover:text-white hover:scale-105 transition-all duration-300 text-center"
                             >
                                 <i className="fi fi-brands-whatsapp mr-3"></i>
