@@ -1,9 +1,12 @@
 import type React from 'react';
 import { useState, useEffect, useRef } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
 
 const HeroSection: React.FC = () => {
     const [isVisible, setIsVisible] = useState(false);
     const sectionRef = useRef<HTMLElement>(null);
+    const navigate = useNavigate();
+    const location = useLocation();
 
     useEffect(() => {
         const observer = new IntersectionObserver(
@@ -29,6 +32,25 @@ const HeroSection: React.FC = () => {
         };
     }, []);
 
+    const handleVerPlanes = () => {
+        // Si ya estamos en la página de planes, solo hacer scroll
+        if (location.pathname === '/planes') {
+            const planesSection = document.getElementById('planes');
+            if (planesSection) {
+                planesSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        } else {
+            // Si estamos en otra página, navegar a planes y luego hacer scroll
+            navigate('/planes');
+            setTimeout(() => {
+                const planesSection = document.getElementById('planes');
+                if (planesSection) {
+                    planesSection.scrollIntoView({ behavior: 'smooth' });
+                }
+            }, 100);
+        }
+    };
+
     return (<section id="inicio" ref={sectionRef} className="pt-16 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-40 lg:py-48 relative z-10">
             <div className={`text-center transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
@@ -43,9 +65,12 @@ const HeroSection: React.FC = () => {
                     Transformamos tus ideas en soluciones confiables.
                 </p>
                 <div className={`flex flex-col sm:flex-row gap-4 justify-center transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
-                    <a href="/planes" className="bg-[#25a86b] text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl hover-scale transition-all text-center">
+                    <button 
+                        onClick={handleVerPlanes}
+                        className="bg-[#25a86b] text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl hover-scale transition-all text-center cursor-pointer"
+                    >
                         Ver Planes
-                    </a>
+                    </button>
                     <a href="/portafolio" className="border-2 border-[#25a86b] text-[#25a86b] px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#25a86b] hover:text-white hover-scale transition-all text-center">
                         Ver Portafolio
                     </a>

@@ -1,10 +1,13 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { trackSectionView } from '../../utils/analytics';
 
 const WhyWorkingWithUs: React.FC = () => {
     const [isVisible, setIsVisible] = useState(false);
     const [activeFeature, setActiveFeature] = useState<number | null>(null);
     const sectionRef = useRef<HTMLElement>(null);
+    const navigate = useNavigate();
+    const location = useLocation();
 
     useEffect(() => {
         const observer = new IntersectionObserver(
@@ -30,6 +33,25 @@ const WhyWorkingWithUs: React.FC = () => {
             }
         };
     }, []);
+
+    const handleObtenerCotizacion = () => {
+        // Si ya estamos en la página de contacto, solo hacer scroll
+        if (location.pathname === '/contacto') {
+            const contactoSection = document.getElementById('contacto');
+            if (contactoSection) {
+                contactoSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        } else {
+            // Si estamos en otra página, navegar a contacto y luego hacer scroll
+            navigate('/contacto');
+            setTimeout(() => {
+                const contactoSection = document.getElementById('contacto');
+                if (contactoSection) {
+                    contactoSection.scrollIntoView({ behavior: 'smooth' });
+                }
+            }, 100);
+        }
+    };
 
     const leftFeatures = [
         {
@@ -227,12 +249,12 @@ const WhyWorkingWithUs: React.FC = () => {
                                 <p className="text-gray-300 mb-8 leading-relaxed">
                                     Descubre por qué más de 100 empresas confían en nosotros para sus proyectos digitales.
                                 </p>
-                                <a
-                                    href="/contacto"
-                                    className="bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] hover:from-[#1a8a54] hover:to-[#25a86b] text-white font-semibold px-8 py-3 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:shadow-[#25a86b]/25 group-hover:animate-pulse inline-block"
+                                <button
+                                    onClick={handleObtenerCotizacion}
+                                    className="bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] hover:from-[#1a8a54] hover:to-[#25a86b] text-white font-semibold px-8 py-3 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:shadow-[#25a86b]/25 group-hover:animate-pulse cursor-pointer"
                                 >
                                     Obtener Cotización
-                                </a>
+                                </button>
                             </div>
                         </div>
                     </div>
