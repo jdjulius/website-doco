@@ -12,6 +12,8 @@ import Servicios from '../components/sections/Servicios';
 import Planes from '../components/sections/Planes';
 import Portafolio from '../components/sections/Portafolio';
 import Contacto from '../components/sections/Contacto';
+import WhyWorkingWithUs from '../components/sections/WhyWorkingWithUs';
+import CaracteristicasPaginasWeb from '../components/sections/CaracteristicasPaginasWeb';
 
 interface HomeProps {
     formData: {
@@ -39,7 +41,10 @@ const Home: React.FC<HomeProps> = ({
     return (
         <main>
             <HeroSection />
-            <Beneficios />
+            {/* <Beneficios /> */}
+            <WhyWorkingWithUs />
+            <CaracteristicasPaginasWeb />
+
             <Servicios />
             <Planes handlePlanSelection={handlePlanSelection} />
             <Contacto

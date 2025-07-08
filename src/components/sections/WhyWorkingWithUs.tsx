@@ -35,25 +35,25 @@ const WhyWorkingWithUs: React.FC = () => {
         {
             id: 1,
             icon: "🎨",
-            title: "UI/UX-Centric Web Design",
+            title: "Diseño Web Centrado en UI/UX",
             description: "Diseños centrados en la experiencia del usuario con interfaces modernas y funcionales."
         },
         {
             id: 2,
             icon: "🛒",
-            title: "E-Commerce Solutions",
+            title: "Soluciones E-Commerce",
             description: "Soluciones completas de comercio electrónico optimizadas para conversiones."
         },
         {
             id: 3,
             icon: "📱",
-            title: "Responsive Design (mobile)",
+            title: "Diseño Responsive (móvil)",
             description: "Diseños adaptativos que funcionan perfectamente en cualquier dispositivo."
         },
         {
             id: 4,
             icon: "🔍",
-            title: "Search Engine Optimization SEO",
+            title: "Optimización SEO",
             description: "Optimización para motores de búsqueda para maximizar tu visibilidad online."
         }
     ];
@@ -62,31 +62,25 @@ const WhyWorkingWithUs: React.FC = () => {
         {
             id: 5,
             icon: "⚡",
-            title: "Expertise in modern Techs",
+            title: "Expertise en Tecnologías Modernas",
             description: "Dominio de las tecnologías más avanzadas y frameworks modernos."
         },
         {
             id: 6,
             icon: "🔧",
-            title: "Customized solutions",
+            title: "Soluciones Personalizadas",
             description: "Soluciones personalizadas adaptadas a las necesidades específicas de tu negocio."
         },
         {
             id: 7,
             icon: "💬",
-            title: "Transparent Communication",
+            title: "Comunicación Transparente",
             description: "Comunicación clara y transparente durante todo el proceso de desarrollo."
         },
         {
             id: 8,
-            icon: "🛍️",
-            title: "Shopping Cart websites",
-            description: "Sitios web con carrito de compras optimizados para e-commerce."
-        },
-        {
-            id: 9,
             icon: "⏰",
-            title: "Commitment to deadlines",
+            title: "Compromiso con los Plazos",
             description: "Compromiso absoluto con los plazos de entrega establecidos."
         }
     ];
@@ -159,10 +153,10 @@ const WhyWorkingWithUs: React.FC = () => {
                     
                     <h2 className="text-5xl md:text-7xl font-bold text-white mb-8 leading-tight">
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] animate-pulse">
-                            Why
+                            ¿Por qué
                         </span>
                         <br />
-                        <span className="text-white">working with us?</span>
+                        <span className="text-white">trabajar con nosotros?</span>
                     </h2>
                 </div>
 
@@ -238,7 +232,7 @@ const WhyWorkingWithUs: React.FC = () => {
                                     Descubre por qué más de 100 empresas confían en nosotros para sus proyectos digitales.
                                 </p>
                                 <button className="bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] hover:from-[#1a8a54] hover:to-[#25a86b] text-white font-semibold px-8 py-3 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:shadow-[#25a86b]/25 group-hover:animate-pulse">
-                                    Get a quote
+                                    Obtener Cotización
                                 </button>
                             </div>
                         </div>
@@ -294,29 +288,7 @@ const WhyWorkingWithUs: React.FC = () => {
                     </div>
                 </div>
 
-                {/* Sección de tecnologías */}
-                <div className={`transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{transitionDelay: '1200ms'}}>
-                    <div className="border-t border-gray-700/50 pt-16">
-                        <h3 className="text-2xl font-bold text-center text-white mb-12">
-                            Tecnologías que dominamos
-                        </h3>
-                        <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12">
-                            {technologies.map((tech, index) => (
-                                <div
-                                    key={tech.name}
-                                    className="group flex flex-col items-center space-y-3 transition-all duration-300 hover:scale-110"
-                                >
-                                    <div className="w-16 h-16 bg-gradient-to-br from-gray-800/60 to-gray-900/40 backdrop-blur-xl rounded-2xl flex items-center justify-center border border-gray-700/50 group-hover:border-[#25a86b]/50 transition-all duration-300 group-hover:shadow-lg group-hover:shadow-[#25a86b]/20">
-                                        <span className="text-3xl filter drop-shadow-lg">{tech.logo}</span>
-                                    </div>
-                                    <span className="text-sm font-medium text-gray-400 group-hover:text-[#25a86b] transition-colors duration-300">
-                                        {tech.name}
-                                    </span>
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-                </div>
+                
             </div>
         </section>
     );
