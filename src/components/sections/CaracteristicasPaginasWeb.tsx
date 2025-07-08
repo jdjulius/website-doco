@@ -112,11 +112,11 @@ const CaracteristicasPaginasWeb: React.FC = () => {
                 </div>
 
                 {/* Grid de características */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 justify-items-center">
+                <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 lg:gap-6 justify-items-center">
                     {features.map((feature, index) => (
                         <div
                             key={feature.id}
-                            className={`group relative bg-white p-4 sm:p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-500 max-w-sm w-full hover:scale-105 hover:-translate-y-2 cursor-pointer border border-gray-100 hover:border-[#25a86b]/50 overflow-hidden hover:bg-gray-50 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}
+                            className={`group relative bg-white p-3 sm:p-4 lg:p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-500 max-w-xs sm:max-w-sm w-full hover:scale-105 hover:-translate-y-2 cursor-pointer border border-gray-100 hover:border-[#25a86b]/50 overflow-hidden hover:bg-gray-50 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}
                             style={{ animationDelay: isVisible ? `${0.6 + index * 0.1}s` : '0s' }}
                             onMouseEnter={() => setActiveFeature(index)}
                             onMouseLeave={() => setActiveFeature(null)}
@@ -124,8 +124,8 @@ const CaracteristicasPaginasWeb: React.FC = () => {
                             {/* Contenido principal */}
                             <div className="relative z-10">
                                 {/* Icono principal */}
-                                <div className="text-center mb-3 sm:mb-4">
-                                    <i className={`${feature.icon} text-2xl sm:text-3xl lg:text-4xl transition-all duration-300 transform ${
+                                <div className="text-center mb-2 sm:mb-3 lg:mb-4">
+                                    <i className={`${feature.icon} text-xl sm:text-2xl lg:text-3xl xl:text-4xl transition-all duration-300 transform ${
                                         activeFeature === index 
                                             ? 'text-[#1a8a54] scale-125 rotate-12 drop-shadow-lg' 
                                             : 'text-[#25a86b] group-hover:scale-110 group-hover:rotate-6 group-hover:drop-shadow-md group-hover:text-[#1a8a54]'
@@ -133,7 +133,7 @@ const CaracteristicasPaginasWeb: React.FC = () => {
                                 </div>
 
                                 {/* Título */}
-                                <h3 className={`text-sm sm:text-lg lg:text-xl font-semibold mb-2 sm:mb-3 text-center transition-all duration-300 ${
+                                <h3 className={`text-xs sm:text-sm lg:text-lg xl:text-xl font-semibold mb-1 sm:mb-2 lg:mb-3 text-center transition-all duration-300 ${
                                     activeFeature === index 
                                         ? 'text-[#25a86b]' 
                                         : 'text-[#2f3240] group-hover:text-[#25a86b]'
@@ -142,7 +142,7 @@ const CaracteristicasPaginasWeb: React.FC = () => {
                                 </h3>
 
                                 {/* Descripción */}
-                                <p className={`text-xs sm:text-sm lg:text-base text-center transition-all duration-300 ${
+                                <p className={`text-xs sm:text-xs lg:text-sm xl:text-base text-center transition-all duration-300 leading-relaxed ${
                                     activeFeature === index 
                                         ? 'text-gray-600' 
                                         : 'text-[#2f3240] group-hover:text-gray-600'
