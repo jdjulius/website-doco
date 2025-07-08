@@ -44,8 +44,7 @@ const Home: React.FC<HomeProps> = ({
             {/* <Beneficios /> */}
             <WhyWorkingWithUs />
             <CaracteristicasPaginasWeb />
-
-            <Servicios />
+            {/* <Servicios /> */}
             <Planes handlePlanSelection={handlePlanSelection} />
             <Contacto
                 formData={formData}

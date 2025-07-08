@@ -34,25 +34,25 @@ const WhyWorkingWithUs: React.FC = () => {
     const leftFeatures = [
         {
             id: 1,
-            icon: "🎨",
+            icon: "fi fi-ss-palette",
             title: "Diseño Web Centrado en UI/UX",
             description: "Diseños centrados en la experiencia del usuario con interfaces modernas y funcionales."
         },
         {
             id: 2,
-            icon: "🛒",
+            icon: "fi fi-ss-shopping-cart",
             title: "Soluciones E-Commerce",
             description: "Soluciones completas de comercio electrónico optimizadas para conversiones."
         },
         {
             id: 3,
-            icon: "📱",
+            icon: "fi fi-ss-smartphone",
             title: "Diseño Responsive (móvil)",
             description: "Diseños adaptativos que funcionan perfectamente en cualquier dispositivo."
         },
         {
             id: 4,
-            icon: "🔍",
+            icon: "fi fi-ss-search",
             title: "Optimización SEO",
             description: "Optimización para motores de búsqueda para maximizar tu visibilidad online."
         }
@@ -61,25 +61,25 @@ const WhyWorkingWithUs: React.FC = () => {
     const rightFeatures = [
         {
             id: 5,
-            icon: "⚡",
+            icon: "fi fi-ss-laptop",
             title: "Expertise en Tecnologías Modernas",
             description: "Dominio de las tecnologías más avanzadas y frameworks modernos."
         },
         {
             id: 6,
-            icon: "🔧",
+            icon: "fi fi-ss-settings",
             title: "Soluciones Personalizadas",
             description: "Soluciones personalizadas adaptadas a las necesidades específicas de tu negocio."
         },
         {
             id: 7,
-            icon: "💬",
+            icon: "fi fi-ss-comment",
             title: "Comunicación Transparente",
             description: "Comunicación clara y transparente durante todo el proceso de desarrollo."
         },
         {
             id: 8,
-            icon: "⏰",
+            icon: "fi fi-ss-clock",
             title: "Compromiso con los Plazos",
             description: "Compromiso absoluto con los plazos de entrega establecidos."
         }
@@ -178,7 +178,7 @@ const WhyWorkingWithUs: React.FC = () => {
                                 onMouseLeave={() => setActiveFeature(null)}
                             >
                                 <div className={`
-                                    flex items-start space-x-4 p-6 rounded-2xl transition-all duration-300 cursor-pointer
+                                    flex items-center space-x-6 p-6 rounded-2xl transition-all duration-300 cursor-pointer
                                     ${activeFeature === feature.id 
                                         ? 'bg-gradient-to-r from-[#25a86b]/20 to-transparent border-l-4 border-[#25a86b] shadow-lg' 
                                         : 'hover:bg-gray-800/30'
@@ -186,13 +186,13 @@ const WhyWorkingWithUs: React.FC = () => {
                                 `}>
                                     <div className="flex-shrink-0">
                                         <div className={`
-                                            w-12 h-12 rounded-xl flex items-center justify-center transition-all duration-300
+                                            w-16 h-16 rounded-xl flex items-center justify-center transition-all duration-300
                                             ${activeFeature === feature.id 
                                                 ? 'bg-[#25a86b] scale-110' 
                                                 : 'bg-gray-800/50 group-hover:bg-[#25a86b]/20'
                                             }
                                         `}>
-                                            <span className="text-2xl">{feature.icon}</span>
+                                            <i className={`${feature.icon} text-2xl transition-colors duration-300 ${activeFeature === feature.id ? 'text-white' : 'text-[#25a86b] group-hover:text-white'}`}></i>
                                         </div>
                                     </div>
                                     <div className="flex-1">
@@ -254,7 +254,7 @@ const WhyWorkingWithUs: React.FC = () => {
                                 onMouseLeave={() => setActiveFeature(null)}
                             >
                                 <div className={`
-                                    flex items-start space-x-4 p-6 rounded-2xl transition-all duration-300 cursor-pointer
+                                    flex items-center space-x-6 p-6 rounded-2xl transition-all duration-300 cursor-pointer
                                     ${activeFeature === feature.id 
                                         ? 'bg-gradient-to-l from-[#25a86b]/20 to-transparent border-r-4 border-[#25a86b] shadow-lg' 
                                         : 'hover:bg-gray-800/30'
@@ -262,13 +262,13 @@ const WhyWorkingWithUs: React.FC = () => {
                                 `}>
                                     <div className="flex-shrink-0">
                                         <div className={`
-                                            w-12 h-12 rounded-xl flex items-center justify-center transition-all duration-300
+                                            w-16 h-16 rounded-xl flex items-center justify-center transition-all duration-300
                                             ${activeFeature === feature.id 
                                                 ? 'bg-[#25a86b] scale-110' 
                                                 : 'bg-gray-800/50 group-hover:bg-[#25a86b]/20'
                                             }
                                         `}>
-                                            <span className="text-2xl">{feature.icon}</span>
+                                            <i className={`${feature.icon} text-2xl transition-colors duration-300 ${activeFeature === feature.id ? 'text-white' : 'text-[#25a86b] group-hover:text-white'}`}></i>
                                         </div>
                                     </div>
                                     <div className="flex-1">

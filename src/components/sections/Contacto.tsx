@@ -172,12 +172,62 @@ const Contacto: React.FC<ContactoProps> = ({
                         </form>
                     </div>
 
-                    {/* Información de Contacto */}                    <div className={`space-y-8 transition-all duration-700 delay-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-                        <div className="bg-[#2f3240] p-8 rounded-xl shadow-lg border border-gray-700 hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
-                            <h3 className="text-2xl font-bold text-white mb-6 flex items-center">
-                                <i className="fi fi-ss-phone-call mr-3 text-[#25a86b] transform transition-transform duration-300 hover:scale-110"></i>
-                                Información de Contacto
-                            </h3>
+                    {/* Información de Contacto */}
+                    <div className={`relative space-y-8 transition-all duration-700 delay-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+                        {/* Efectos de fondo modernos - similar a WhyWorkingWithUs */}
+                        <div className="absolute inset-0 rounded-xl overflow-hidden">
+                            {/* Grid pattern moderno */}
+                            <div className="absolute inset-0 opacity-10">
+                                <div className="w-full h-full" style={{
+                                    backgroundImage: 'radial-gradient(circle at 1px 1px, #25a86b 1px, transparent 0)',
+                                    backgroundSize: '50px 50px'
+                                }}></div>
+                            </div>
+                            
+                            {/* Gradientes dinámicos */}
+                            <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#25a86b]/10 rounded-full blur-3xl animate-pulse"></div>
+                            <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-[#25a86b]/15 rounded-full blur-3xl animate-pulse" style={{animationDelay: "2s"}}></div>
+                            <div className="absolute top-1/2 left-0 w-64 h-64 bg-purple-500/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: "4s"}}></div>
+                            
+                            {/* Líneas geométricas */}
+                            <div className="absolute inset-0 opacity-20">
+                                <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="line-gradient-contact" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style={{stopColor: "#25a86b", stopOpacity: 0}} />
+                                            <stop offset="50%" style={{stopColor: "#25a86b", stopOpacity: 1}} />
+                                            <stop offset="100%" style={{stopColor: "#25a86b", stopOpacity: 0}} />
+                                        </linearGradient>
+                                    </defs>
+                                    <line x1="0%" y1="20%" x2="100%" y2="20%" stroke="url(#line-gradient-contact)" strokeWidth="1" className="animate-pulse" />
+                                    <line x1="0%" y1="80%" x2="100%" y2="80%" stroke="url(#line-gradient-contact)" strokeWidth="1" className="animate-pulse" style={{animationDelay: "1s"}} />
+                                </svg>
+                            </div>
+                            
+                            {/* Partículas flotantes modernas */}
+                            <div className="absolute inset-0 opacity-30">
+                                {[...Array(12)].map((_, i) => (
+                                    <div
+                                        key={i}
+                                        className="absolute w-2 h-2 bg-[#25a86b] rounded-full animate-pulse"
+                                        style={{
+                                            left: `${Math.random() * 100}%`,
+                                            top: `${Math.random() * 100}%`,
+                                            animationDelay: `${Math.random() * 3}s`,
+                                            animationDuration: `${3 + Math.random() * 2}s`
+                                        }}
+                                    />
+                                ))}
+                            </div>
+                        </div>
+
+                        <div className="relative bg-gradient-to-br from-gray-900 via-gray-800 to-black p-8 rounded-xl shadow-lg border border-gray-700 hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+                            {/* Contenido principal */}
+                            <div className="relative z-10">
+                                <h3 className="text-2xl font-bold text-white mb-6 flex items-center">
+                                    <i className="fi fi-ss-phone-call mr-3 text-[#25a86b] transform transition-transform duration-300 hover:scale-110"></i>
+                                    Información de Contacto
+                                </h3>
                             <p className="text-gray-300 mb-8">
                                 Estamos aquí para ayudarte a crear la página web perfecta para tu negocio.
                                 Contáctanos por cualquiera de estos medios:
@@ -243,6 +293,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                     <i className="fi fi-brands-whatsapp mr-2 text-lg"></i>
                                     Chatear por WhatsApp
                                 </a>
+                            </div>
                             </div>
                         </div>
                     </div>                </div>
