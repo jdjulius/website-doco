@@ -1,12 +1,54 @@
 import React, { useEffect } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { trackPageView } from '../utils/analytics';
 import Portafolio from '../components/sections/Portafolio';
 
 const PortafolioPage: React.FC = () => {
+    const navigate = useNavigate();
+    const location = useLocation();
+    
     useEffect(() => {
         trackPageView('/portafolio', 'DogmaCode - Portafolio de Proyectos');
         window.scrollTo(0, 0);
     }, []);
+
+    const handleIniciarProyecto = () => {
+        // Si ya estamos en la página de contacto, solo hacer scroll
+        if (location.pathname === '/contacto') {
+            const contactoSection = document.getElementById('contacto');
+            if (contactoSection) {
+                contactoSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        } else {
+            // Si estamos en otra página, navegar a contacto y luego hacer scroll
+            navigate('/contacto');
+            setTimeout(() => {
+                const contactoSection = document.getElementById('contacto');
+                if (contactoSection) {
+                    contactoSection.scrollIntoView({ behavior: 'smooth' });
+                }
+            }, 100);
+        }
+    };
+
+    const handleVerPlanes = () => {
+        // Si ya estamos en la página de planes, solo hacer scroll
+        if (location.pathname === '/planes') {
+            const planesSection = document.getElementById('planes');
+            if (planesSection) {
+                planesSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        } else {
+            // Si estamos en otra página, navegar a planes y luego hacer scroll
+            navigate('/planes');
+            setTimeout(() => {
+                const planesSection = document.getElementById('planes');
+                if (planesSection) {
+                    planesSection.scrollIntoView({ behavior: 'smooth' });
+                }
+            }, 100);
+        }
+    };
 
     return (
         <div className="min-h-screen bg-gray-50">
@@ -84,18 +126,18 @@ const PortafolioPage: React.FC = () => {
                         Únete a nuestros clientes satisfechos y lleva tu negocio al siguiente nivel con una solución web profesional.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a
-                            href="/contacto"
-                            className="bg-white text-[#2f3240] px-8 py-4 rounded-lg font-semibold hover:bg-white/90 transform hover:scale-105 transition-all duration-300 shadow-lg"
+                        <button
+                            onClick={handleIniciarProyecto}
+                            className="bg-white text-[#2f3240] px-8 py-4 rounded-full font-semibold hover:bg-white/90 transform hover:scale-105 transition-all duration-300 shadow-lg text-center cursor-pointer"
                         >
                             Iniciar Proyecto
-                        </a>
-                        <a
-                            href="/planes"
-                            className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#2f3240] transform hover:scale-105 transition-all duration-300"
+                        </button>
+                        <button
+                            onClick={handleVerPlanes}
+                            className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-[#2f3240] transform hover:scale-105 transition-all duration-300 text-center cursor-pointer"
                         >
                             Ver Planes
-                        </a>
+                        </button>
                     </div>
                 </div>
             </section>
