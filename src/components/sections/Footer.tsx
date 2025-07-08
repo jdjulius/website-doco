@@ -4,9 +4,55 @@ const Footer: React.FC = () => {
     const currentYear = new Date().getFullYear();
 
     return (
-        <footer className="bg-[#2f3240] text-white">
+        <footer className="relative bg-gradient-to-br from-gray-900 via-gray-800 to-black overflow-hidden">
+            {/* Efectos de fondo modernos similares a WhyWorkingWithUs */}
+            <div className="absolute inset-0">
+                {/* Grid pattern moderno */}
+                <div className="absolute inset-0 opacity-10">
+                    <div className="w-full h-full" style={{
+                        backgroundImage: 'radial-gradient(circle at 1px 1px, #25a86b 1px, transparent 0)',
+                        backgroundSize: '50px 50px'
+                    }}></div>
+                </div>
+                
+                {/* Gradientes dinámicos */}
+                <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#25a86b]/10 rounded-full blur-3xl animate-pulse"></div>
+                <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-[#25a86b]/15 rounded-full blur-3xl animate-pulse" style={{animationDelay: "2s"}}></div>
+                <div className="absolute top-1/2 left-0 w-64 h-64 bg-purple-500/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: "4s"}}></div>
+                
+                {/* Líneas geométricas */}
+                <div className="absolute inset-0 opacity-20">
+                    <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="line-gradient-footer" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style={{stopColor: "#25a86b", stopOpacity: 0}} />
+                                <stop offset="50%" style={{stopColor: "#25a86b", stopOpacity: 1}} />
+                                <stop offset="100%" style={{stopColor: "#25a86b", stopOpacity: 0}} />
+                            </linearGradient>
+                        </defs>
+                        <line x1="0%" y1="20%" x2="100%" y2="20%" stroke="url(#line-gradient-footer)" strokeWidth="1" className="animate-pulse" />
+                        <line x1="0%" y1="80%" x2="100%" y2="80%" stroke="url(#line-gradient-footer)" strokeWidth="1" className="animate-pulse" style={{animationDelay: "1s"}} />
+                    </svg>
+                </div>
+                
+                {/* Partículas flotantes modernas */}
+                <div className="absolute inset-0 opacity-30">
+                    {[...Array(12)].map((_, i) => (
+                        <div
+                            key={i}
+                            className="absolute w-2 h-2 bg-[#25a86b] rounded-full animate-pulse"
+                            style={{
+                                left: `${Math.random() * 100}%`,
+                                top: `${Math.random() * 100}%`,
+                                animationDelay: `${Math.random() * 3}s`,
+                                animationDuration: `${3 + Math.random() * 2}s`
+                            }}
+                        />
+                    ))}
+                </div>
+            </div>
             {/* Sección principal del footer */}
-            <div className="py-16">
+            <div className="relative py-16 text-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                         {/* Columna 1: Información de la empresa */}

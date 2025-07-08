@@ -89,29 +89,50 @@ const PortfolioShowcase: React.FC = () => {
 
     return (
         <section id="portfolio-showcase" ref={sectionRef} className="relative py-32 bg-gradient-to-br from-gray-900 via-gray-800 to-black overflow-hidden">
-            {/* Efectos de fondo innovadores */}
+            {/* Efectos de fondo modernos */}
             <div className="absolute inset-0">
-                {/* Gradientes dinámicos */}
-                <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-[#25a86b]/10 via-transparent to-[#25a86b]/5"></div>
-                <div className="absolute top-1/4 right-0 w-96 h-96 bg-gradient-to-l from-[#25a86b]/20 to-transparent rounded-full blur-3xl animate-pulse"></div>
-                <div className="absolute bottom-0 left-1/4 w-80 h-80 bg-gradient-to-r from-[#25a86b]/15 to-transparent rounded-full blur-3xl animate-pulse" style={{animationDelay: "2s"}}></div>
-                
-                {/* Grid pattern futurista */}
-                <div className="absolute inset-0 opacity-20">
+                {/* Grid pattern moderno */}
+                <div className="absolute inset-0 opacity-10">
                     <div className="w-full h-full" style={{
-                        backgroundImage: `
-                            linear-gradient(rgba(37, 168, 107, 0.1) 1px, transparent 1px),
-                            linear-gradient(90deg, rgba(37, 168, 107, 0.1) 1px, transparent 1px)
-                        `,
-                        backgroundSize: '60px 60px'
+                        backgroundImage: 'radial-gradient(circle at 1px 1px, #25a86b 1px, transparent 0)',
+                        backgroundSize: '50px 50px'
                     }}></div>
                 </div>
-
-                {/* Formas geométricas flotantes */}
-                <div className="absolute inset-0 overflow-hidden">
-                    <div className="absolute top-20 left-10 w-20 h-20 border-2 border-[#25a86b]/30 rotate-45 animate-pulse"></div>
-                    <div className="absolute top-1/3 right-20 w-16 h-16 border-2 border-[#25a86b]/30 rounded-full animate-bounce"></div>
-                    <div className="absolute bottom-1/4 left-1/3 w-24 h-24 border-2 border-[#25a86b]/20 rotate-12 animate-pulse" style={{animationDelay: "1s"}}></div>
+                
+                {/* Gradientes dinámicos */}
+                <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#25a86b]/10 rounded-full blur-3xl animate-pulse"></div>
+                <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-[#25a86b]/15 rounded-full blur-3xl animate-pulse" style={{animationDelay: "2s"}}></div>
+                <div className="absolute top-1/2 left-0 w-64 h-64 bg-purple-500/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: "4s"}}></div>
+                
+                {/* Líneas geométricas */}
+                <div className="absolute inset-0 opacity-20">
+                    <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="line-gradient-portfolio" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" style={{stopColor: "#25a86b", stopOpacity: 0}} />
+                                <stop offset="50%" style={{stopColor: "#25a86b", stopOpacity: 1}} />
+                                <stop offset="100%" style={{stopColor: "#25a86b", stopOpacity: 0}} />
+                            </linearGradient>
+                        </defs>
+                        <line x1="0%" y1="20%" x2="100%" y2="20%" stroke="url(#line-gradient-portfolio)" strokeWidth="1" className="animate-pulse" />
+                        <line x1="0%" y1="80%" x2="100%" y2="80%" stroke="url(#line-gradient-portfolio)" strokeWidth="1" className="animate-pulse" style={{animationDelay: "1s"}} />
+                    </svg>
+                </div>
+                
+                {/* Partículas flotantes modernas */}
+                <div className="absolute inset-0 opacity-30">
+                    {[...Array(18)].map((_, i) => (
+                        <div
+                            key={i}
+                            className="absolute w-2 h-2 bg-[#25a86b] rounded-full animate-pulse"
+                            style={{
+                                left: `${Math.random() * 100}%`,
+                                top: `${Math.random() * 100}%`,
+                                animationDelay: `${Math.random() * 3}s`,
+                                animationDuration: `${3 + Math.random() * 2}s`
+                            }}
+                        />
+                    ))}
                 </div>
             </div>
 
