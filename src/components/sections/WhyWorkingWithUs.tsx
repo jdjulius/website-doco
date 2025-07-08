@@ -145,11 +145,7 @@ const WhyWorkingWithUs: React.FC = () => {
             <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 {/* Header principal modernizado */}
                 <div className={`text-center mb-20 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-                    {/* Badge moderno */}
-                    <div className="inline-flex items-center px-4 py-2 bg-[#25a86b]/10 border border-[#25a86b]/20 rounded-full mb-8 backdrop-blur-sm">
-                        <span className="w-2 h-2 bg-[#25a86b] rounded-full mr-2 animate-pulse"></span>
-                        <span className="text-[#25a86b] text-sm font-medium">Nuestra Propuesta de Valor</span>
-                    </div>
+                   
                     
                     <h2 className="text-5xl md:text-7xl font-bold text-white mb-8 leading-tight">
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] animate-pulse">
@@ -231,9 +227,12 @@ const WhyWorkingWithUs: React.FC = () => {
                                 <p className="text-gray-300 mb-8 leading-relaxed">
                                     Descubre por qué más de 100 empresas confían en nosotros para sus proyectos digitales.
                                 </p>
-                                <button className="bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] hover:from-[#1a8a54] hover:to-[#25a86b] text-white font-semibold px-8 py-3 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:shadow-[#25a86b]/25 group-hover:animate-pulse">
+                                <a
+                                    href="/contacto"
+                                    className="bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] hover:from-[#1a8a54] hover:to-[#25a86b] text-white font-semibold px-8 py-3 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:shadow-[#25a86b]/25 group-hover:animate-pulse inline-block"
+                                >
                                     Obtener Cotización
-                                </button>
+                                </a>
                             </div>
                         </div>
                     </div>

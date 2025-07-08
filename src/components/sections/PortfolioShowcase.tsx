@@ -118,12 +118,7 @@ const PortfolioShowcase: React.FC = () => {
             <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 {/* Header principal */}
                 <div className={`text-center mb-20 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-                    {/* Badge innovador */}
-                    <div className="inline-flex items-center px-6 py-3 bg-[#25a86b]/20 border border-[#25a86b]/30 rounded-full mb-8 backdrop-blur-sm">
-                        <div className="w-3 h-3 bg-[#25a86b] rounded-full mr-3 animate-pulse"></div>
-                        <span className="text-[#25a86b] text-sm font-medium">Nuestros Trabajos Destacados</span>
-                    </div>
-                    
+                                       
                     <h2 className="text-5xl md:text-7xl font-bold text-white mb-8 leading-tight">
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] animate-pulse">
                             Proyectos que
@@ -137,27 +132,7 @@ const PortfolioShowcase: React.FC = () => {
                     </p>
                 </div>
 
-                {/* Stats animados */}
-                <div className={`grid grid-cols-2 lg:grid-cols-4 gap-6 mb-20 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{transitionDelay: '200ms'}}>
-                    {stats.map((stat, index) => (
-                        <div
-                            key={stat.label}
-                            className="group relative bg-gradient-to-br from-gray-800/60 to-gray-900/40 backdrop-blur-xl rounded-2xl p-6 border border-gray-700/50 hover:border-[#25a86b]/30 transition-all duration-500 hover:scale-105"
-                            style={{animationDelay: `${index * 100}ms`}}
-                        >
-                            <div className="text-center">
-                                <div className="inline-flex items-center justify-center w-12 h-12 bg-gradient-to-r from-[#25a86b] to-[#1a8a54] rounded-xl mb-4 group-hover:scale-110 transition-transform duration-300">
-                                    <i className={`${stat.icon} text-white text-xl`}></i>
-                                </div>
-                                <div className="text-3xl font-bold text-white mb-2">{stat.number}</div>
-                                <div className="text-gray-400 text-sm">{stat.label}</div>
-                            </div>
-                            
-                            {/* Efecto de brillo */}
-                            <div className="absolute inset-0 bg-gradient-to-r from-[#25a86b]/5 via-transparent to-[#25a86b]/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </div>
-                    ))}
-                </div>
+               
 
                 {/* Proyectos destacados */}
                 <div className={`grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{transitionDelay: '400ms'}}>
@@ -257,9 +232,7 @@ const PortfolioShowcase: React.FC = () => {
                         </div>
                     </div>
                     
-                    <p className="text-gray-400 mt-6 max-w-2xl mx-auto">
-                        Descubre más de 50 proyectos exitosos y encuentra la inspiración para tu próximo proyecto digital.
-                    </p>
+                    
                 </div>
             </div>
         </section>
