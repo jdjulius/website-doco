@@ -14,6 +14,7 @@ import Portafolio from '../components/sections/Portafolio';
 import Contacto from '../components/sections/Contacto';
 import WhyWorkingWithUs from '../components/sections/WhyWorkingWithUs';
 import CaracteristicasPaginasWeb from '../components/sections/CaracteristicasPaginasWeb';
+import PortfolioShowcase from '../components/sections/PortfolioShowcase';
 
 interface HomeProps {
     formData: {
@@ -46,6 +47,7 @@ const Home: React.FC<HomeProps> = ({
             <CaracteristicasPaginasWeb />
             {/* <Servicios /> */}
             <Planes handlePlanSelection={handlePlanSelection} />
+            <PortfolioShowcase />
             <Contacto
                 formData={formData}
                 isSubmitting={isSubmitting}
