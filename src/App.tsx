@@ -15,7 +15,7 @@ import PlanesPage from './pages/PlanesPage';
 import ContactoPage from './pages/ContactoPage';
 
 // Import email service
-import { sendContactEmail } from './services/emailService';
+import { sendContactEmail, validateContactForm } from './services/emailService';
 
 // Import analytics
 import { initGA, trackPageView, trackFormSubmission } from './utils/analytics';
@@ -68,9 +68,10 @@ function App() {
     setSubmitMessage('');
 
     try {
-      // Validar que los campos requeridos estén llenos
-      if (!formData.nombre || !formData.email || !formData.tipoPlan || !formData.mensaje) {
-        setSubmitMessage('Por favor, completa todos los campos obligatorios.');
+      // Validar formulario
+      const validation = validateContactForm(formData);
+      if (!validation.isValid) {
+        setSubmitMessage(`❌ ${validation.errors.join(', ')}`);
         setIsSubmitting(false);
         return;
       }
@@ -82,17 +83,17 @@ function App() {
       const emailSent = await sendContactEmail(formData);
 
       if (emailSent) {
-        setSubmitMessage('¡Gracias por tu mensaje! Te contactaremos pronto a info@dogmacode.com');
+        setSubmitMessage('¡Excelente! Tu mensaje ha sido enviado correctamente a info@dogmacode.com. Nos pondremos en contacto contigo pronto.');
         setFormData({ nombre: '', email: '', telefono: '', tipoPlan: '', mensaje: '' });
 
         // Track successful form submission
         trackFormSubmission('contact_form_success', formData.tipoPlan);
       } else {
-        setSubmitMessage('Para activar el envío automático, configura EmailJS siguiendo las instrucciones en EMAILJS_SETUP.md. Mientras tanto, se abrirá tu cliente de email.');
+        setSubmitMessage('⚠️ Para activar el envío automático, configura EmailJS o Formspree siguiendo las instrucciones en los archivos EMAILJS_SETUP.md o FORMSPREE_SETUP.md. Por ahora se abrirá tu cliente de email.');
       }
     } catch (error) {
       console.error('Error en el envío:', error);
-      setSubmitMessage('Para activar el envío automático, configura EmailJS siguiendo las instrucciones en EMAILJS_SETUP.md. Mientras tanto, se abrirá tu cliente de email.');
+      setSubmitMessage('⚠️ Para activar el envío automático, configura EmailJS o Formspree siguiendo las instrucciones en los archivos EMAILJS_SETUP.md o FORMSPREE_SETUP.md. Por ahora se abrirá tu cliente de email.');
     } finally {
       setIsSubmitting(false);
       // Limpiar mensaje después de 8 segundos

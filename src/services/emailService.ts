@@ -18,12 +18,53 @@ export interface ContactFormData {
   telefono: string;
   tipoPlan: string;
   mensaje: string;
+  empresa?: string; // Campo opcional para futuras extensiones
 }
+
+// Función de validación de email
+export const validateEmail = (email: string): boolean => {
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  return emailRegex.test(email);
+};
+
+// Función de validación del formulario
+export const validateContactForm = (formData: ContactFormData): { isValid: boolean; errors: string[] } => {
+  const errors: string[] = [];
+
+  if (!formData.nombre.trim()) {
+    errors.push('El nombre es obligatorio');
+  }
+
+  if (!formData.email.trim()) {
+    errors.push('El email es obligatorio');
+  } else if (!validateEmail(formData.email)) {
+    errors.push('Por favor ingresa un email válido');
+  }
+
+  if (!formData.tipoPlan.trim()) {
+    errors.push('Por favor selecciona un plan');
+  }
+
+  if (!formData.mensaje.trim()) {
+    errors.push('El mensaje es obligatorio');
+  }
+
+  return {
+    isValid: errors.length === 0,
+    errors
+  };
+};
 
 // Opción 1: Usando Formspree (Recomendado)
 export const sendContactEmailFormspree = async (formData: ContactFormData): Promise<boolean> => {
   try {
     const formId = import.meta.env.VITE_FORMSPREE_FORM_ID || 'YOUR_FORM_ID';
+    
+    if (formId === 'YOUR_FORM_ID' || formId === 'your_form_id_here') {
+      console.log('Formspree no está configurado');
+      return false;
+    }
+    
     const response = await fetch(`https://formspree.io/f/${formId}`, {
       method: 'POST',
       headers: {
@@ -109,8 +150,11 @@ export const sendContactEmail = async (formData: ContactFormData): Promise<boole
   try {
     // Opción 1: EmailJS (Principal)
     if (EMAILJS_SERVICE_ID !== 'your_service_id' && 
+        EMAILJS_SERVICE_ID !== 'your_service_id_here' &&
         EMAILJS_TEMPLATE_ID !== 'your_template_id' && 
-        EMAILJS_PUBLIC_KEY !== 'your_public_key') {
+        EMAILJS_TEMPLATE_ID !== 'your_template_id_here' &&
+        EMAILJS_PUBLIC_KEY !== 'your_public_key' &&
+        EMAILJS_PUBLIC_KEY !== 'your_public_key_here') {
       
       console.log('Enviando email con EmailJS...');
       
@@ -145,7 +189,10 @@ export const sendContactEmail = async (formData: ContactFormData): Promise<boole
     }
 
     // Opción 2: Fallback con Formspree (si está configurado)
-    if (import.meta.env.VITE_FORMSPREE_FORM_ID && import.meta.env.VITE_FORMSPREE_FORM_ID !== 'YOUR_FORM_ID') {
+    const formspreeId = import.meta.env.VITE_FORMSPREE_FORM_ID;
+    if (formspreeId && 
+        formspreeId !== 'YOUR_FORM_ID' && 
+        formspreeId !== 'your_form_id_here') {
       console.log('Intentando fallback con Formspree...');
       const formspreeResult = await sendContactEmailFormspree(formData);
       if (formspreeResult) {
