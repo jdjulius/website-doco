@@ -138,6 +138,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                     <option value="Plan Medio">Plan Medio - $449</option>
                                     <option value="Plan Avanzado">Plan Avanzado - $599 (Más Popular)</option>
                                     <option value="Plan Premium">Plan Premium - $799</option>
+                                    <option value="Plan Emprendedor">Plan Emprendedor - $499 (Especial Startups)</option>
                                     <option value="Consulta Personalizada">Consulta Personalizada</option>
                                 </select>
                             </div>

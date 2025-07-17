@@ -72,6 +72,13 @@ const Navigation: React.FC = () => {
                                     Planes
                                 </Link>
                                 <Link 
+                                    to="/emprendedores" 
+                                    onClick={handleScrollToTop} 
+                                    className="px-4 py-2 text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50 rounded-lg transition-all duration-200 font-medium"
+                                >
+                                    Emprendedores
+                                </Link>
+                                <Link 
                                     to="/contacto" 
                                     onClick={handleScrollToTop} 
                                     className="ml-4 px-6 py-2.5 bg-gradient-to-r from-[#25a86b] to-[#1a8a54] text-white rounded-xl hover:from-[#1a8a54] hover:to-[#25a86b] hover:shadow-lg hover:shadow-[#25a86b]/25 transform hover:-translate-y-0.5 transition-all duration-300 font-semibold"
@@ -108,6 +115,13 @@ const Navigation: React.FC = () => {
                                     className={`px-4 py-2 rounded-lg transition-all duration-200 font-medium ${location.pathname === '/planes' ? 'text-[#25a86b] bg-[#25a86b]/10' : 'text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50'}`}
                                 >
                                     Planes
+                                </Link>
+                                <Link 
+                                    to="/emprendedores" 
+                                    onClick={handleScrollToTop} 
+                                    className={`px-4 py-2 rounded-lg transition-all duration-200 font-medium ${location.pathname === '/emprendedores' ? 'text-[#25a86b] bg-[#25a86b]/10' : 'text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50'}`}
+                                >
+                                    Emprendedores
                                 </Link>
                                 <Link 
                                     to="/contacto" 
@@ -204,6 +218,13 @@ const Navigation: React.FC = () => {
                                     Planes
                                 </Link>
                                 <Link
+                                    to="/emprendedores"
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
+                                    className="block px-4 py-3 text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50 rounded-lg transition-all duration-200 font-medium"
+                                >
+                                    Emprendedores
+                                </Link>
+                                <Link
                                     to="/contacto"
                                     onClick={() => { closeMenu(); handleScrollToTop(); }}
                                     className="block mx-2 mt-4 px-6 py-3 bg-gradient-to-r from-[#25a86b] to-[#1a8a54] text-white text-center rounded-xl hover:from-[#1a8a54] hover:to-[#25a86b] hover:shadow-lg transition-all duration-300 font-semibold"
@@ -254,6 +275,13 @@ const Navigation: React.FC = () => {
                                     className={`block px-4 py-3 rounded-lg transition-all duration-200 font-medium ${location.pathname === '/planes' ? 'text-[#25a86b] bg-[#25a86b]/10' : 'text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50'}`}
                                 >
                                     Planes
+                                </Link>
+                                <Link
+                                    to="/emprendedores"
+                                    onClick={() => { closeMenu(); handleScrollToTop(); }}
+                                    className={`block px-4 py-3 rounded-lg transition-all duration-200 font-medium ${location.pathname === '/emprendedores' ? 'text-[#25a86b] bg-[#25a86b]/10' : 'text-[#2f3240] hover:text-[#25a86b] hover:bg-gray-50'}`}
+                                >
+                                    Emprendedores
                                 </Link>
                                 <Link
                                     to="/contacto"

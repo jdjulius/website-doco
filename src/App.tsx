@@ -13,6 +13,7 @@ import TecnologiaPage from './pages/TecnologiaPage';
 import PortafolioPage from './pages/PortafolioPage';
 import PlanesPage from './pages/PlanesPage';
 import ContactoPage from './pages/ContactoPage';
+import EmprendedoresPage from './pages/EmprendedoresPage';
 
 // Import email service
 import { sendContactEmail, validateContactForm } from './services/emailService';
@@ -121,6 +122,7 @@ function App() {
           <Route path="/tecnologia" element={<TecnologiaPage />} />
           <Route path="/portafolio" element={<PortafolioPage />} />
           <Route path="/planes" element={<PlanesPage />} />
+          <Route path="/emprendedores" element={<EmprendedoresPage />} />
           <Route path="/contacto" element={<ContactoPage />} />
         </Routes>
         <Footer />

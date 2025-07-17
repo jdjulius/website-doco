@@ -1,53 +1,199 @@
-# React + TypeScript + Vite
+# DogmaCode - Sitio Web Profesional
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sitio web corporativo para DogmaCode, empresa especializada en desarrollo web profesional con enfoque en emprendedores y startups.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologías Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 18** - Librería de interfaz de usuario
+- **TypeScript** - Tipado estático para JavaScript
+- **Vite** - Herramienta de desarrollo rápida
+- **Tailwind CSS** - Framework de estilos utilitarios
+- **React Router** - Enrutamiento del lado del cliente
+- **EmailJS/Formspree** - Servicios de envío de emails
+- **Google Analytics** - Análisis de tráfico web
 
-## Expanding the ESLint configuration
+## 📋 Características Principales
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+### ✅ Páginas Implementadas
+- **Home** - Página principal con servicios y portafolio
+- **Nosotros** - Información sobre la empresa
+- **Tecnología** - Stack tecnológico y herramientas
+- **Portafolio** - Proyectos y casos de éxito
+- **Planes** - Paquetes de servicios
+- **Emprendedores** - ⭐ **NUEVA** - Página especializada para startups
+- **Contacto** - Formulario de contacto y información
 
-- Configure the top-level `parserOptions` property like this:
+### 🎯 Página de Emprendedores (Nueva Implementación)
+Página especializada diseñada para atraer y convertir emprendedores y startups:
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ["./tsconfig.node.json", "./tsconfig.app.json"],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-});
+#### Secciones Incluidas:
+1. **Banner Principal** - Mensaje dirigido a emprendedores con CTAs
+2. **Plan Emprendedor** - Oferta específica de $499 USD
+3. **Beneficios** - Ventajas competitivas para startups
+4. **Testimonios** - Casos de éxito reales de emprendedores
+5. **Formulario de Contacto** - Captura de leads especializada
+
+#### Características Técnicas:
+- ✅ Diseño responsive mobile-first
+- ✅ Formulario validado con campos específicos para emprendedores
+- ✅ Integración con servicios de email existentes
+- ✅ Seguimiento de conversiones con Google Analytics
+- ✅ Colores y branding consistentes con la marca
+- ✅ Optimizado para SEO y conversiones
+
+## 🎨 Diseño y Branding
+
+### Paleta de Colores
+- **Verde Primario**: `#25a86b` - Color principal de la marca
+- **Verde Secundario**: `#1a8a54` - Para gradientes y estados hover
+- **Texto Principal**: `#2f3240` - Color de texto principal
+- **Fondo**: `#f9fafb` - Color de fondo base
+
+### Componentes Reutilizables
+- Navigation.tsx - Menú de navegación adaptativo
+- Footer.tsx - Pie de página corporativo
+- WhatsAppButton.tsx - Botón flotante de contacto
+- EmailTestButton.tsx - Botón de prueba de email
+
+## 📱 Responsive Design
+
+- **Mobile First**: Diseño prioritario para dispositivos móviles
+- **Breakpoints**: Adaptación fluida para tablet y desktop
+- **Touch Friendly**: Elementos táctiles apropiados
+- **Performance**: Optimizado para velocidad de carga
+
+## 🔧 Instalación y Desarrollo
+
+### Requisitos
+- Node.js 18+
+- npm o yarn
+
+### Comandos Disponibles
+```bash
+# Instalar dependencias
+npm install
+
+# Desarrollo local
+npm run dev
+
+# Construir para producción
+npm run build
+
+# Vista previa de producción
+npm run preview
+
+# Linting
+npm run lint
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+## 📧 Configuración de Email
 
-```js
-// eslint.config.js
-import react from "eslint-plugin-react";
+### Servicios Soportados
+- **EmailJS** - Configuración en `EMAILJS_SETUP.md`
+- **Formspree** - Configuración en `FORMSPREE_SETUP.md`
 
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: "18.3" } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs["jsx-runtime"].rules,
-  },
-});
+### Validación de Formularios
+- Validación client-side con TypeScript
+- Mensajes de error personalizados
+- Confirmación de envío exitoso
+
+## 📊 Analytics y Seguimiento
+
+### Google Analytics
+- Seguimiento de páginas visitadas
+- Conversiones de formularios
+- Eventos personalizados para emprendedores
+
+### Métricas Clave
+- Tasa de conversión por página
+- Tiempo en página
+- Formularios completados
+- Engagement de emprendedores
+
+## 🗂️ Estructura del Proyecto
+
 ```
+src/
+├── components/
+│   └── sections/
+│       ├── Navigation.tsx
+│       ├── HeroBannerEmprendedores.tsx ⭐ NUEVO
+│       ├── PlanEmprendedores.tsx ⭐ NUEVO
+│       ├── BeneficiosEmprendedores.tsx ⭐ NUEVO
+│       ├── TestimoniosEmprendedores.tsx ⭐ NUEVO
+│       ├── ContactoEmprendedores.tsx ⭐ NUEVO
+│       └── ...
+├── pages/
+│   ├── EmprendedoresPage.tsx ⭐ NUEVO
+│   └── ...
+├── services/
+│   └── emailService.ts
+├── utils/
+│   └── analytics.ts
+└── ...
+```
+
+## 🎯 Optimización para Conversiones
+
+### Elementos de Conversión
+- **Múltiples CTAs**: Botones estratégicamente ubicados
+- **Prueba Social**: Testimonios y estadísticas reales
+- **Urgencia**: Entrega rápida y consulta gratuita
+- **Credibilidad**: Casos de éxito verificados
+
+### SEO Optimization
+- Títulos H1, H2, H3 estructurados
+- Meta descriptions específicas
+- URLs semánticas
+- Contenido optimizado para keywords
+
+## 📚 Documentación
+
+### Documentación Técnica
+- **Página de Emprendedores**: `/docs/pagina-emprendedores.md`
+- **Configuración Email**: `EMAILJS_SETUP.md`, `FORMSPREE_SETUP.md`
+- **Troubleshooting**: `TROUBLESHOOTING_EMAIL.md`
+
+### Guías de Configuración
+- **Google Analytics**: `GOOGLE_ANALYTICS_SETUP.md`
+- **Variables de Entorno**: Configuración en `.env`
+
+## 🚀 Despliegue
+
+### Netlify (Recomendado)
+- Configuración en `netlify.toml`
+- Redirects configurados en `public/_redirects`
+- Deploy automático desde GitHub
+
+### Otros Proveedores
+- Compatible con Vercel, GitHub Pages
+- Build estático optimizado
+- PWA ready
+
+## 🔄 Próximas Mejoras
+
+### Funcionalidades Planificadas
+- [ ] A/B Testing para CTAs
+- [ ] Chatbot integrado
+- [ ] Calculadora de cotización
+- [ ] Blog para emprendedores
+- [ ] Recursos descargables
+
+### Integraciones Futuras
+- [ ] CRM integration
+- [ ] Advanced Analytics
+- [ ] Email Marketing automation
+- [ ] Payment processing
+
+## 📞 Soporte y Contacto
+
+- **Email**: info@dogmacode.com
+- **Respuesta**: 24 horas máximo
+- **Soporte**: 30 días incluidos post-entrega
+
+## 📄 Licencia
+
+© 2025 DogmaCode. Todos los derechos reservados.
 
 # Proyecto Vite + React + TailwindCSS
 
