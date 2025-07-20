@@ -11,5 +11,17 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
+    rollupOptions: {
+      output: {
+        manualChunks: undefined,
+      },
+    },
   },
+  // Configuración adicional para producción
+  preview: {
+    port: 4173,
+    host: true,
+  },
+  // Base URL para producción
+  base: '/',
 })
