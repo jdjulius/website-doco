@@ -261,13 +261,13 @@ const PlanesPage: React.FC = () => {
 
                     <div className={`overflow-x-auto transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: isComparativeVisible ? '0.2s' : '0s' }}>
                         <table className="w-full bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
-                            <thead className="bg-gradient-to-r from-[#2f3240] to-[#25a86b] text-white">
+                            <thead className="bg-[#25a86b] text-white">
                                 <tr>
                                     <th className="px-6 py-4 text-left font-semibold">Características</th>
                                     <th className="px-6 py-4 text-center font-semibold">Básico</th>
                                     <th className="px-6 py-4 text-center font-semibold">Medio</th>
                                     <th className="px-6 py-4 text-center font-semibold">Avanzado</th>
-                                    <th className="px-6 py-4 text-center font-semibold bg-[#25a86b]/20">Premium</th>
+                                    <th className="px-6 py-4 text-center font-semibold bg-[#1a8a54]">Premium</th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -322,27 +322,33 @@ const PlanesPage: React.FC = () => {
             </section>
 
             {/* Call to Action Section */}
-            <section className="bg-gradient-to-r from-[#2f3240] to-[#25a86b] py-20">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                    <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+            <section className="bg-gradient-to-r from-[#25a86b] to-[#1a8a54] py-16">
+                <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
                         ¿Necesitas algo diferente?
                     </h2>
-                    <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
+                    <p className="text-lg text-white/90 mb-8 max-w-2xl mx-auto">
                         Contáctanos para crear un plan personalizado que se adapte perfectamente a las necesidades de tu negocio.
                     </p>
+                    
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <button
                             onClick={handleContactAction}
-                            className="bg-white text-[#2f3240] px-8 py-4 rounded-full font-semibold hover:bg-white/90 transform hover:scale-105 transition-all duration-300 shadow-lg text-center"
+                            className="bg-white text-[#25a86b] hover:bg-gray-100 font-semibold px-8 py-3 rounded-lg transition-colors duration-300 cursor-pointer border-none focus:outline-none focus:ring-2 focus:ring-white/50"
                         >
-                            Solicitar Cotización
+                            <span className="flex items-center justify-center">
+                                <i className="fi fi-ss-envelope mr-2"></i>
+                                Solicitar Cotización
+                            </span>
                         </button>
                         <button
                             onClick={handleWhatsAppAction}
-                            className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-[#2f3240] transform hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2"
+                            className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-[#25a86b] font-semibold px-8 py-3 rounded-lg transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-white/50"
                         >
-                            <span>💬</span>
-                            WhatsApp
+                            <span className="flex items-center justify-center">
+                                <span className="mr-2">💬</span>
+                                WhatsApp
+                            </span>
                         </button>
                     </div>
                 </div>

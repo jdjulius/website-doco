@@ -117,26 +117,33 @@ const PortafolioPage: React.FC = () => {
             <Portafolio />
 
             {/* Call to Action Section */}
-            <section className="bg-gradient-to-r from-[#2f3240] to-[#25a86b] py-16">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                    <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+            <section className="bg-gradient-to-r from-[#25a86b] to-[#1a8a54] py-16">
+                <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
                         ¿Listo para tu próximo proyecto?
                     </h2>
-                    <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
-                        Únete a nuestros clientes satisfechos y lleva tu negocio al siguiente nivel con una solución web profesional.
+                    <p className="text-lg text-white/90 mb-8 max-w-2xl mx-auto">
+                        Únete a nuestros clientes satisfechos y transforma tu negocio con una solución web profesional.
                     </p>
+                    
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <button
                             onClick={handleIniciarProyecto}
-                            className="bg-white text-[#2f3240] px-8 py-4 rounded-full font-semibold hover:bg-white/90 transform hover:scale-105 transition-all duration-300 shadow-lg text-center cursor-pointer"
+                            className="bg-white text-[#25a86b] hover:bg-gray-100 font-semibold px-8 py-3 rounded-lg transition-colors duration-300 cursor-pointer border-none focus:outline-none focus:ring-2 focus:ring-white/50"
                         >
-                            Iniciar Proyecto
+                            <span className="flex items-center justify-center">
+                                <i className="fi fi-ss-rocket mr-2"></i>
+                                Iniciar Proyecto
+                            </span>
                         </button>
                         <button
                             onClick={handleVerPlanes}
-                            className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-[#2f3240] transform hover:scale-105 transition-all duration-300 text-center cursor-pointer"
+                            className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-[#25a86b] font-semibold px-8 py-3 rounded-lg transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-white/50"
                         >
-                            Ver Planes
+                            <span className="flex items-center justify-center">
+                                <i className="fi fi-ss-layers mr-2"></i>
+                                Ver Planes
+                            </span>
                         </button>
                     </div>
                 </div>

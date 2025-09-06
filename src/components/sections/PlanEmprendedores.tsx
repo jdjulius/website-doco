@@ -88,7 +88,7 @@ const PlanEmprendedores: React.FC = () => {
               </div>
 
               <div className="text-center mb-8">
-                <div className="text-5xl font-bold text-[#25a86b] mb-2">$499</div>
+                <div className="text-5xl font-bold text-[#25a86b] mb-2">$299</div>
                 <div className="text-gray-500">Pago único</div>
                 <div className="text-sm text-[#25a86b] font-medium mt-1">Sin mensualidades</div>
               </div>
