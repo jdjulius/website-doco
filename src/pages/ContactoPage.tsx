@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import Contacto from '../components/sections/Contacto';
+import ContactoBanner from '../components/sections/ContactoBanner';
 import { sendContactEmail, validateContactForm } from '../services/emailService';
 import { trackFormSubmission } from '../utils/analytics';
 
@@ -86,65 +87,8 @@ const ContactoPage: React.FC = () => {
 
     return (
         <main className="pt-28">
-            {/* Elegant Header Section */}
-            <section className="relative bg-gradient-to-br from-gray-50 to-white py-20 overflow-hidden">
-                {/* Subtle background elements */}
-                <div className="absolute inset-0 opacity-10">
-                    <div className="absolute top-20 right-20 w-64 h-64 bg-[#25a86b] rounded-full blur-3xl transform rotate-45"></div>
-                    <div className="absolute bottom-10 left-10 w-48 h-48 bg-[#2f3240] rounded-full blur-2xl"></div>
-                </div>
-
-                {/* Elegant geometric pattern */}
-                <div className="absolute inset-0 opacity-5">
-                    <div className="absolute top-0 left-0 w-full h-full"
-                        style={{
-                            backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2324bd89' fill-opacity='0.05'%3E%3Cpolygon points='50 0 60 40 100 50 60 60 50 100 40 60 0 50 40 40'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-                            backgroundSize: '100px 100px'
-                        }}>
-                    </div>
-                </div>
-
-                <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center">
-                         {/* Elegant main title */}
-                        <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight text-[#2f3240]">
-                            Construyamos algo
-                            <span className="block text-[#25a86b] mt-2">extraordinario juntos</span>
-                        </h1>
-
-                        {/* Refined subtitle */}
-                        <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-12 leading-relaxed">
-                            Transformamos ideas en experiencias digitales únicas.
-                            Cuéntanos tu visión y la haremos realidad con la más alta calidad.
-                        </p>
-
-                        {/* Elegant CTA buttons */}
-                        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16">
-                            <a
-                                href="#contacto"
-                                className="bg-[#25a86b] text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl hover:scale-105 transition-all duration-300 text-center"
-                            >
-                                <i className="fi fi-ss-envelope mr-3"></i>
-                                Comenzar conversación
-                            </a>
-                            <a
-                                href="https://wa.me/50212345678"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="border-2 border-[#25a86b] text-[#25a86b] px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#25a86b] hover:text-white hover:scale-105 transition-all duration-300 text-center"
-                            >
-                                <i className="fi fi-brands-whatsapp mr-3"></i>
-                                WhatsApp directo
-                            </a>
-                        </div>
-
-                       
-                    </div>
-                </div>
-
-                {/* Elegant bottom separator */}
-                <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent"></div>
-            </section>
+            {/* Contact Banner */}
+            <ContactoBanner />
 
             {/* Contacto Section */}
             <Contacto
