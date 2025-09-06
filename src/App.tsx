@@ -14,6 +14,9 @@ import PortafolioPage from './pages/PortafolioPage';
 import PlanesPage from './pages/PlanesPage';
 import ContactoPage from './pages/ContactoPage';
 import EmprendedoresPage from './pages/EmprendedoresPage';
+import TerminosPage from './pages/TerminosPage';
+import PrivacidadPage from './pages/PrivacidadPage';
+import CookiesPage from './pages/CookiesPage';
 
 // Import email service
 import { sendContactEmail, validateContactForm } from './services/emailService';
@@ -124,6 +127,9 @@ function App() {
           <Route path="/planes" element={<PlanesPage />} />
           <Route path="/emprendedores" element={<EmprendedoresPage />} />
           <Route path="/contacto" element={<ContactoPage />} />
+          <Route path="/terminos" element={<TerminosPage />} />
+          <Route path="/privacidad" element={<PrivacidadPage />} />
+          <Route path="/cookies" element={<CookiesPage />} />
         </Routes>
         <Footer />
         <WhatsAppButton />

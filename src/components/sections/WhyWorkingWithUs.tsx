@@ -170,7 +170,7 @@ const WhyWorkingWithUs: React.FC = () => {
                    
                     
                     <h2 className="text-5xl md:text-7xl font-bold text-white mb-8 leading-tight">
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] animate-pulse">
+                        <span className="text-[#25a86b]">
                             ¿Por qué
                         </span>
                         <br />
@@ -251,7 +251,7 @@ const WhyWorkingWithUs: React.FC = () => {
                                 </p>
                                 <button
                                     onClick={handleObtenerCotizacion}
-                                    className="bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] hover:from-[#1a8a54] hover:to-[#25a86b] text-white font-semibold px-8 py-3 rounded-2xl transition-all duration-300 hover:shadow-lg hover:scale-105 hover:shadow-[#25a86b]/25 group-hover:animate-pulse cursor-pointer"
+                                    className="bg-[#25a86b] hover:bg-[#1a8a54] text-white font-semibold px-10 py-4 rounded-lg transition-colors duration-300 cursor-pointer border-none focus:outline-none focus:ring-2 focus:ring-[#25a86b]/50 focus:ring-offset-2 focus:ring-offset-gray-900"
                                 >
                                     Obtener Cotización
                                 </button>

@@ -7,7 +7,11 @@ import { useNavigate } from 'react-router-dom';
 const Portafolio: React.FC = () => {
     const [isVisible, setIsVisible] = useState(false);
     const [activeProject, setActiveProject] = useState<number | null>(null);
+    const [isImageViewerOpen, setIsImageViewerOpen] = useState(false);
+    const [selectedProjectImage, setSelectedProjectImage] = useState<string>('');
+    const [imageZoom, setImageZoom] = useState(0.6);
     const sectionRef = useRef<HTMLElement>(null);
+    const imageContainerRef = useRef<HTMLDivElement>(null);
     const navigate = useNavigate();
 
     useEffect(() => {
@@ -36,7 +40,28 @@ const Portafolio: React.FC = () => {
     }, []);
 
     const handleProjectClick = (projectTitle: string) => {
+        console.log('Botón clickeado:', projectTitle); // Para debug
         trackPortfolioView(projectTitle);
+        // Redirigir a la página específica del proyecto
+        window.open('https://vitalis-clinic-health-hub.lovable.app', '_blank');
+    };
+
+    const closeImageViewer = () => {
+        setIsImageViewerOpen(false);
+        setSelectedProjectImage('');
+        setImageZoom(0.6);
+    };
+
+    const handleZoomIn = () => {
+        setImageZoom(prev => Math.min(prev + 0.1, 3));
+    };
+
+    const handleZoomOut = () => {
+        setImageZoom(prev => Math.max(prev - 0.1, 0.1));
+    };
+
+    const handleResetZoom = () => {
+        setImageZoom(0.6);
     };
 
     const handleClick = (page: string) => {
@@ -46,10 +71,10 @@ const Portafolio: React.FC = () => {
     const projects = [
         {
             id: 1,
-            title: "E-commerce Moderno",
-            category: "Comercio Electrónico",
-            description: "Plataforma completa con sistema de pagos integrado y diseño responsive",
-            image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            title: "Clinica medica",
+            category: "Salud",
+            description: "Sistema integral de gestión médica con citas online, expedientes digitales y telemedicina",
+            image: "/portafolio/clinica.png",
             tags: ["React", "Node.js", "Stripe"],
             metrics: {
                 conversion: "+150%",
@@ -195,20 +220,109 @@ const Portafolio: React.FC = () => {
 
                                 {/* Botón de ver proyecto */}
                                 <button
-                                    className="w-full bg-gradient-to-r from-[#25a86b]/10 to-[#25a86b]/5 hover:from-[#25a86b]/20 hover:to-[#25a86b]/10 text-[#25a86b] font-medium py-2 px-4 rounded-lg transition-all duration-300 border border-[#25a86b]/30 hover:border-[#25a86b]/50"
-                                    onClick={() => handleProjectClick(project.title)}
+                                    className="w-full bg-gradient-to-r from-[#25a86b]/10 to-[#25a86b]/5 hover:from-[#25a86b]/20 hover:to-[#25a86b]/10 text-[#25a86b] font-medium py-2 px-4 rounded-lg transition-all duration-300 border border-[#25a86b]/30 hover:border-[#25a86b]/50 relative z-10 cursor-pointer"
+                                    onClick={(e) => {
+                                        e.preventDefault();
+                                        e.stopPropagation();
+                                        handleProjectClick(project.title);
+                                    }}
+                                    type="button"
                                 >
                                     Ver Proyecto →
                                 </button>
                             </div>
 
                             {/* Efecto de brillo animado */}
-                            <div className={`absolute inset-0 bg-gradient-to-r from-[#25a86b]/5 via-transparent to-[#25a86b]/5 transition-opacity duration-300 ${
+                            <div className={`absolute inset-0 bg-gradient-to-r from-[#25a86b]/5 via-transparent to-[#25a86b]/5 transition-opacity duration-300 pointer-events-none ${
                                 activeProject === project.id ? 'opacity-100' : 'opacity-0'
                             }`}></div>
                         </div>
                     ))}
                 </div>
+
+                {/* Modal del visualizador de imágenes */}
+                {isImageViewerOpen && (
+                    <div 
+                        className="fixed inset-0 bg-black/95 z-50 flex items-center justify-center"
+                        onClick={closeImageViewer}
+                    >
+                        {/* Controles de zoom */}
+                        <div className="absolute top-4 left-4 z-60 flex gap-2">
+                            <button
+                                onClick={(e) => {
+                                    e.stopPropagation();
+                                    handleZoomIn();
+                                }}
+                                className="bg-white/20 hover:bg-white/30 text-white p-2 rounded-full transition-all duration-300"
+                                title="Zoom In"
+                            >
+                                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                                </svg>
+                            </button>
+                            <button
+                                onClick={(e) => {
+                                    e.stopPropagation();
+                                    handleZoomOut();
+                                }}
+                                className="bg-white/20 hover:bg-white/30 text-white p-2 rounded-full transition-all duration-300"
+                                title="Zoom Out"
+                            >
+                                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M18 12H6" />
+                                </svg>
+                            </button>
+                            <button
+                                onClick={(e) => {
+                                    e.stopPropagation();
+                                    handleResetZoom();
+                                }}
+                                className="bg-white/20 hover:bg-white/30 text-white p-2 rounded-full transition-all duration-300 text-xs px-3"
+                                title="Reset Zoom"
+                            >
+                                {Math.round(imageZoom * 100)}%
+                            </button>
+                        </div>
+
+                        {/* Botón de cerrar */}
+                        <button
+                            onClick={closeImageViewer}
+                            className="absolute top-4 right-4 z-60 bg-white/20 hover:bg-white/30 text-white p-2 rounded-full transition-all duration-300"
+                            title="Cerrar"
+                        >
+                            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                        
+                        {/* Container con scroll para la imagen */}
+                        <div 
+                            ref={imageContainerRef}
+                            className="w-full h-full overflow-auto p-4 pt-16 flex justify-center items-center"
+                            onClick={(e) => e.stopPropagation()}
+                        >
+                            <img
+                                src={selectedProjectImage}
+                                alt="Vista completa del proyecto"
+                                className="rounded-lg shadow-2xl transition-transform duration-300 cursor-move"
+                                style={{
+                                    transform: `scale(${imageZoom})`,
+                                    minWidth: imageZoom > 0.6 ? '50vw' : 'auto',
+                                    minHeight: imageZoom > 0.6 ? '50vh' : 'auto',
+                                    maxWidth: 'none',
+                                    maxHeight: 'none',
+                                    transformOrigin: 'center center'
+                                }}
+                                onClick={(e) => e.stopPropagation()}
+                            />
+                        </div>
+
+                        {/* Instrucciones */}
+                        <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 text-white/70 text-sm text-center">
+                            <p>Usa los botones de zoom para acercar • Arrastra para desplazar</p>
+                        </div>
+                    </div>
+                )}
             </div>
         </section>
     );

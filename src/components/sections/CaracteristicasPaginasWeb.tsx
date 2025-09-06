@@ -36,63 +36,63 @@ const CaracteristicasPaginasWeb: React.FC = () => {
             id: 1,
             icon: "fi fi-ss-palette",
             title: "Diseño profesional",
-            description: "Contamos con diseños impresionantes, que harán un GRAN web site.",
+            description: "Creamos sitios web modernos y elegantes que proyectan confianza y profesionalismo. Tu marca, presentada de forma única y atractiva.",
             color: "#25a86b"
         },
         {
             id: 2,
             icon: "fi fi-ss-smartphone",
             title: "Web responsive",
-            description: "Compatible con dispositivos móviles, siempre se adaptará y se verá bien.",
+            description: "Tu página se verá perfecta en cualquier dispositivo: móvil, tablet o computadora. Siempre accesible, siempre impecable.",
             color: "#25a86b"
         },
         {
             id: 3,
             icon: "fi fi-ss-edit",
             title: "Editor web",
-            description: "Potente editor, realiza cambios en segundos, sin necesidad de programar.",
+            description: "Gestiona tu página fácilmente con un editor intuitivo. Realiza cambios en segundos, sin necesidad de conocimientos técnicos.",
             color: "#25a86b"
         },
         {
             id: 4,
             icon: "fi fi-ss-comment",
             title: "Botones de chat",
-            description: "Permite que te escriban directamente a tu WhatsApp o Messenger.",
+            description: "Conecta de inmediato con tus clientes a través de WhatsApp o Messenger. Atención rápida = más ventas.",
             color: "#25a86b"
         },
         {
             id: 5,
             icon: "fi fi-ss-link",
-            title: "Links redes",
-            description: "Comparte tus perfiles de redes sociales desde tu web y mantente en conexión.",
+            title: "Enlaces a redes sociales",
+            description: "Integra tus perfiles sociales y mantén a tus visitantes siempre conectados con tu marca.",
             color: "#25a86b"
         },
         {
             id: 6,
             icon: "fi fi-ss-envelope",
             title: "Formulario de contacto",
-            description: "Podrán contactarte directamente desde tu web llenando los campos que necesites.",
+            description: "Recibe mensajes directos desde tu web. Personaliza los campos y mantente siempre disponible para tus clientes.",
             color: "#25a86b"
         },
         {
             id: 7,
             icon: "fi fi-ss-picture",
-            title: "Galería",
-            description: "Con la galería de imágenes podrás mostrar lo más relevante y hermoso de tu negocio.",
+            title: "Galería de imagenes",
+            description: "Muestra tus productos o servicios de manera visual e impactante. Destaca lo mejor de tu negocio en una galería atractiva.",
             color: "#25a86b"
         },
         {
             id: 8,
             icon: "fi fi-ss-marker",
-            title: "Google map",
-            description: "Geolocaliza tu ubicación por medio de Google maps, para que puedan ubicarte.",
+            title: "Google Maps",
+            description: "Haz que tus clientes te encuentren fácilmente con tu ubicación integrada en Google Maps. Visibilidad y confianza al instante.",
             color: "#25a86b"
         },
         {
             id: 9,
             icon: "fi fi-ss-camera",
             title: "Imágenes de stock",
-            description: "Si no cuentas con imágenes, nosotros te proporcionamos de nuestro amplio surtido de Stock.",
+            description: "En caso de no contar con imágenes propias, ponemos a tu disposición nuestro banco de imágenes de stock.",
             color: "#25a86b"
         }
     ];

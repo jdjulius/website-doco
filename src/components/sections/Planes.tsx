@@ -64,10 +64,10 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     </h2>
 
                     {/* Subtitle */}
-                    <p className={`text-lg text-gray-600 max-w-4xl mx-auto mb-8 leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
-                        Desde páginas web básicas hasta soluciones empresariales completas.
+                    <p className={`text-lg text-gray-600 max-w-6xl mx-auto mb-8 leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
+                        Ya sea que necesites una página básica o una solución corporativa completa, tenemos la opción perfecta para ti.
                         <span className="block text-[#25a86b] font-semibold mt-2">
-                            Todos incluyen hosting gratuito y diseño profesional
+                            Cada plan incluye hosting gratuito, diseño profesional y acompañamiento experto.
                         </span>
                     </p>
 
@@ -75,15 +75,15 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     <div className={`flex flex-wrap justify-center gap-6 mb-12 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
                         <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#25a86b]/30 transition-colors">
                             <i className="fi fi-ss-shield-check text-[#25a86b] mr-2"></i>
-                            <span className="text-gray-700 font-medium">Garantía incluida</span>
+                            <span className="text-gray-700 font-medium">Garantía en cada proyecto</span>
                         </div>
                         <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#25a86b]/30 transition-colors">
                             <i className="fi fi-ss-rocket text-[#25a86b] mr-2"></i>
-                            <span className="text-gray-700 font-medium">Entrega rápida</span>
+                            <span className="text-gray-700 font-medium"> Implementación ágil</span>
                         </div>
                         <div className="flex items-center bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full border border-gray-200 hover:border-[#25a86b]/30 transition-colors">
                             <i className="fi fi-ss-headset text-[#25a86b] mr-2"></i>
-                            <span className="text-gray-700 font-medium">Soporte 24/7</span>
+                            <span className="text-gray-700 font-medium">Soporte continuo 24/7</span>
                         </div>
                     </div>
                 </div>

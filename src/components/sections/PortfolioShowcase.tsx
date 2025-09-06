@@ -141,7 +141,7 @@ const PortfolioShowcase: React.FC = () => {
                 <div className={`text-center mb-20 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                                        
                     <h2 className="text-5xl md:text-7xl font-bold text-white mb-8 leading-tight">
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b]">
+                        <span className="text-[#25a86b]">
                             Proyectos que
                         </span>
                         <br />
@@ -224,16 +224,13 @@ const PortfolioShowcase: React.FC = () => {
                     <div className="relative inline-block">
                         <button
                             onClick={handleViewPortfolio}
-                            className="group relative bg-gradient-to-r from-[#25a86b] via-[#2dd4bf] to-[#25a86b] hover:from-[#1a8a54] hover:to-[#25a86b] text-white font-bold px-12 py-4 rounded-2xl transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-[#25a86b]/25 transform"
+                            className="bg-[#25a86b] hover:bg-[#1a8a54] text-white font-semibold px-10 py-4 rounded-lg transition-colors duration-300 cursor-pointer border-none focus:outline-none focus:ring-2 focus:ring-[#25a86b]/50 focus:ring-offset-2 focus:ring-offset-gray-900"
                         >
-                            <span className="relative z-10 flex items-center">
-                                <i className="fi fi-ss-eye mr-3 text-lg group-hover:scale-110 transition-transform duration-300"></i>
+                            <span className="flex items-center">
+                                <i className="fi fi-ss-eye mr-3 text-lg"></i>
                                 Ver Portafolio Completo
-                                <i className="fi fi-ss-arrow-right ml-3 text-lg group-hover:translate-x-1 transition-transform duration-300"></i>
+                                <i className="fi fi-ss-arrow-right ml-3 text-lg"></i>
                             </span>
-                            
-                            {/* Efecto de onda */}
-                            <div className="absolute inset-0 bg-gradient-to-r from-[#25a86b] to-[#2dd4bf] rounded-2xl blur-xl opacity-0 group-hover:opacity-50 transition-opacity duration-300 -z-10"></div>
                         </button>
                     </div>
                     

@@ -273,8 +273,8 @@ const Contacto: React.FC<ContactoProps> = ({
                                     </div>
                                     <div>
                                         <h4 className="text-lg font-semibold text-white">Horario</h4>
-                                        <p className="text-gray-300">Lun - Vie: 8:00 AM - 6:00 PM</p>
-                                        <p className="text-gray-300">Sab: 9:00 AM - 2:00 PM</p>
+                                        <p className="text-gray-300">Lunes - Viernes: 8:00 AM - 6:00 PM</p>
+                                        <p className="text-gray-300">Sábados: 9:00 AM - 2:00 PM</p>
                                     </div>                                </div>
                             </div>                            {/* Línea separadora */}
                             <div className="my-8 border-t border-gray-600"></div>

@@ -162,8 +162,8 @@ const Footer: React.FC = () => {
                                     <i className="fi fi-ss-clock text-[#25a86b] text-lg mr-3"></i>
                                     <div>
                                         <p className="font-medium">Horario</p>
-                                        <p className="text-sm">Lun - Vie: 8:00 AM - 6:00 PM</p>
-                                        <p className="text-sm">Sab: 9:00 AM - 2:00 PM</p>
+                                        <p className="text-sm">Lunes - Viernes: 8:00 AM - 6:00 PM</p>
+                                        <p className="text-sm">Sábados: 9:00 AM - 2:00 PM</p>
                                     </div>
                                 </div>
                             </div>
@@ -179,7 +179,7 @@ const Footer: React.FC = () => {
                 </div>
             </div>
             {/* Footer bottom - Sección verde */}
-            <div className="py-8 bg-[#25a86b]">
+            <div className="relative py-8 bg-[#25a86b] z-10">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="flex flex-col lg:flex-row justify-between items-center gap-6">
                         {/* Logo y derechos */}
@@ -202,20 +202,36 @@ const Footer: React.FC = () => {
                         </div>
 
                         {/* Enlaces legales */}
-                        <div className="flex flex-wrap justify-center lg:justify-end gap-4 lg:gap-6 text-white text-sm">
-                            <a href="#" className="hover:text-green-100 transition-colors flex items-center gap-1">
+                        <div className="relative z-20 flex flex-wrap justify-center lg:justify-end gap-4 lg:gap-6 text-white text-sm">
+                            <a 
+                                href="/privacidad" 
+                                className="relative z-30 hover:text-green-100 transition-colors flex items-center gap-1 cursor-pointer pointer-events-auto"
+                                style={{ pointerEvents: 'auto' }}
+                            >
                                 <i className="fi fi-ss-shield text-xs"></i>
                                 Política de Privacidad
                             </a>
-                            <a href="#" className="hover:text-green-100 transition-colors flex items-center gap-1">
+                            <a 
+                                href="/terminos" 
+                                className="relative z-30 hover:text-green-100 transition-colors flex items-center gap-1 cursor-pointer pointer-events-auto"
+                                style={{ pointerEvents: 'auto' }}
+                            >
                                 <i className="fi fi-ss-document text-xs"></i>
                                 Términos de Servicio
                             </a>
-                            <a href="#" className="hover:text-green-100 transition-colors flex items-center gap-1">
+                            <a 
+                                href="/cookies" 
+                                className="relative z-30 hover:text-green-100 transition-colors flex items-center gap-1 cursor-pointer pointer-events-auto"
+                                style={{ pointerEvents: 'auto' }}
+                            >
                                 <i className="fi fi-ss-cookie text-xs"></i>
                                 Cookies
                             </a>
-                            <a href="#contacto" className="hover:text-green-100 transition-colors flex items-center gap-1">
+                            <a 
+                                href="#contacto" 
+                                className="relative z-30 hover:text-green-100 transition-colors flex items-center gap-1 cursor-pointer pointer-events-auto"
+                                style={{ pointerEvents: 'auto' }}
+                            >
                                 <i className="fi fi-ss-headset text-xs"></i>
                                 Soporte
                             </a>
@@ -223,18 +239,26 @@ const Footer: React.FC = () => {
                     </div>
 
                     {/* Línea separadora y mensaje adicional */}
-                    <div className="mt-6 pt-6 border-t border-green-300">
+                    <div className="relative z-10 mt-6 pt-6 border-t border-green-300">
                         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
                             <p className="text-white text-sm">
                                 <span className="font-medium">¿Listo para llevar tu negocio al siguiente nivel?</span>
                                 <span className="text-green-100 ml-2">Contáctanos hoy mismo.</span>
                             </p>
-                            <div className="flex items-center gap-4">
-                                <a href="https://wa.me/50212345678" className="bg-white text-[#25a86b] px-4 py-2 rounded-full text-sm font-medium hover:bg-green-50 transition-colors flex items-center gap-2">
+                            <div className="relative z-20 flex items-center gap-4">
+                                <a 
+                                    href="https://wa.me/50212345678" 
+                                    className="relative z-30 bg-white text-[#25a86b] px-4 py-2 rounded-full text-sm font-medium hover:bg-green-50 transition-colors flex items-center gap-2 cursor-pointer pointer-events-auto"
+                                    style={{ pointerEvents: 'auto' }}
+                                >
                                     <i className="fi fi-brands-whatsapp"></i>
                                     WhatsApp
                                 </a>
-                                <a href="#contacto" className="border border-white text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white hover:text-[#25a86b] transition-colors">
+                                <a 
+                                    href="#contacto" 
+                                    className="relative z-30 border border-white text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-white hover:text-[#25a86b] transition-colors cursor-pointer pointer-events-auto"
+                                    style={{ pointerEvents: 'auto' }}
+                                >
                                     Cotizar Proyecto
                                 </a>
                             </div>
