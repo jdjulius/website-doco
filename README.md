@@ -19,9 +19,58 @@ Sitio web corporativo para DogmaCode, empresa especializada en desarrollo web pr
 - **Nosotros** - Información sobre la empresa
 - **Tecnología** - Stack tecnológico y herramientas
 - **Portafolio** - Proyectos y casos de éxito
-- **Planes** - Paquetes de servicios
-- **Emprendedores** - ⭐ **NUEVA** - Página especializada para startups
+- **Planes** - Paquetes de servicios con tabla comparativa
+- **Emprendedores** - Página especializada para startups
+- **Soporte** - ⭐ **NUEVA** - Centro de ayuda y soporte técnico
 - **Contacto** - Formulario de contacto y información
+
+### 🛠️ Centro de Soporte (Nueva Implementación)
+Sección integral de soporte técnico con múltiples canales de ayuda:
+
+#### Funcionalidades implementadas:
+1. **Centro de Ayuda** - 5 FAQ específicas de soporte técnico
+2. **Sistema de Tickets** - Formulario para reportar problemas
+3. **Chat en Vivo** - Integración directa con WhatsApp Business
+4. **Documentación** - Tutoriales y guías paso a paso
+5. **Contacto Emergencia** - Para problemas críticos
+
+#### Canales de soporte:
+- **WhatsApp Business**: Respuesta < 15 min en horario laboral
+- **Email Tickets**: Respuesta < 2 horas para casos complejos
+- **FAQ Self-Service**: Disponible 24/7
+- **Emergencias**: Contacto directo < 30 minutos
+
+#### Características técnicas:
+- ✅ Página completa /soporte con hero banner
+- ✅ Componente reutilizable con variantes (full/compact)
+- ✅ Sistema de tabs para organizar contenido
+- ✅ Integración con analytics para tracking
+- ✅ Diseño responsive mobile-first
+- ✅ Link accesible desde footer
+- ✅ Estadísticas de rendimiento del soporte
+
+### 🎯 Tabla Comparativa de Planes (Actualización Reciente)
+Implementación completa de la tabla comparativa en la página de planes:
+
+#### Características de la implementación:
+1. **Sincronización de datos** - Consistencia total con componente Planes.tsx
+2. **16 características detalladas** - Desde precio hasta soporte técnico
+3. **Diseño responsivo** - Scroll horizontal en móviles
+4. **Indicadores visuales** - ✓ verde, ✗ rojo, texto descriptivo
+5. **Animaciones suaves** - Efectos de aparición y hover
+
+#### Planes incluidos:
+- **Básico** ($299): 5 páginas, diseño responsive, SEO básico
+- **Medio** ($449): 8 páginas, blog, analytics, WhatsApp
+- **Avanzado** ($699): 15 páginas, e-commerce básico, panel admin
+- **Premium** ($999): Ilimitado, e-commerce avanzado, multilingüe
+
+#### Características técnicas:
+- ✅ Datos sincronizados con Planes.tsx
+- ✅ Diseño responsive con scroll horizontal
+- ✅ Animaciones con Intersection Observer
+- ✅ Estilos consistentes con la marca
+- ✅ Documentación completa incluida
 
 ### 🎯 Página de Emprendedores (Nueva Implementación)
 Página especializada diseñada para atraer y convertir emprendedores y startups:
@@ -151,6 +200,8 @@ src/
 
 ### Documentación Técnica
 - **Página de Emprendedores**: `/docs/pagina-emprendedores.md`
+- **Sección de Soporte**: `/docs/seccion-soporte.md` ⭐ **NUEVA**
+- **Tabla Comparativa de Planes**: `/docs/tabla-comparativa-planes.md`
 - **Configuración Email**: `EMAILJS_SETUP.md`, `FORMSPREE_SETUP.md`
 - **Troubleshooting**: `TROUBLESHOOTING_EMAIL.md`
 

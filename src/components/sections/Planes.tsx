@@ -126,13 +126,13 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Responsive (móvil/tablet)</span>
+                                    <span className="text-gray-700">Diseño Responsive (móvil y tablet)</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-150">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Formulario de contacto</span>
+                                    <span className="text-gray-700">Formulario de contacto personalizado</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-200">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -144,7 +144,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Hosting gratuito 1 año</span>
+                                    <span className="text-gray-700">1 año de hosting gratuito</span>
                                 </li>
                             </ul>
                         </div>
@@ -184,7 +184,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Todo lo del Plan Básico</span>
+                                    <span className="text-gray-700">Todo lo incluido en el Plan Básico</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-75">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -196,13 +196,13 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Blog básico integrado</span>
+                                    <span className="text-gray-700">Blog integrado</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-150">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Galería de imágenes</span>
+                                    <span className="text-gray-700">Galería de imágenes profesional</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-200">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -214,7 +214,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Chat en vivo básico</span>
+                                    <span className="text-gray-700">Integración con WhatsApp</span>
                                 </li>
                             </ul>
                         </div>
@@ -259,7 +259,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Todo lo del Plan Medio</span>
+                                    <span className="text-gray-700">Todo lo incluido en el Plan Medio</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-75">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -271,25 +271,25 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">E-commerce básico (50 productos)</span>
+                                    <span className="text-gray-700">Tienda en línea básica (hasta 50 productos)</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-150">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Panel de administración</span>
+                                    <span className="text-gray-700">Panel de administración autogestionable</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-200">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Integración redes sociales</span>
+                                    <span className="text-gray-700">Integración completa con redes sociales</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-250">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Hosting gratuito 2 años</span>
+                                    <span className="text-gray-700">2 año de hosting gratuito</span>
                                 </li>
                             </ul>
                         </div>
@@ -329,7 +329,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Todo lo del Plan Avanzado</span>
+                                    <span className="text-gray-700">Todo lo incluido en el Plan Avanzado</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-75">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -341,7 +341,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">E-commerce completo (ilimitado)</span>
+                                    <span className="text-gray-700">Tienda en línea avanzada (productos ilimitados)</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-150">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -353,13 +353,13 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Múltiples idiomas</span>
+                                    <span className="text-gray-700">Sitio multilingüe (varios idiomas)</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-250">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Soporte 24/7 dedicado</span>
+                                    <span className="text-gray-700">Soporte dedicado 24/7</span>
                                 </li>
                             </ul>
                         </div>

@@ -228,7 +228,7 @@ const Footer: React.FC = () => {
                                 Cookies
                             </a>
                             <a 
-                                href="#contacto" 
+                                href="/soporte" 
                                 className="relative z-30 hover:text-green-100 transition-colors flex items-center gap-1 cursor-pointer pointer-events-auto"
                                 style={{ pointerEvents: 'auto' }}
                             >

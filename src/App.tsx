@@ -14,6 +14,7 @@ import PortafolioPage from './pages/PortafolioPage';
 import PlanesPage from './pages/PlanesPage';
 import ContactoPage from './pages/ContactoPage';
 import EmprendedoresPage from './pages/EmprendedoresPage';
+import SoportePage from './pages/SoportePage';
 import TerminosPage from './pages/TerminosPage';
 import PrivacidadPage from './pages/PrivacidadPage';
 import CookiesPage from './pages/CookiesPage';
@@ -126,6 +127,7 @@ function App() {
           <Route path="/portafolio" element={<PortafolioPage />} />
           <Route path="/planes" element={<PlanesPage />} />
           <Route path="/emprendedores" element={<EmprendedoresPage />} />
+          <Route path="/soporte" element={<SoportePage />} />
           <Route path="/contacto" element={<ContactoPage />} />
           <Route path="/terminos" element={<TerminosPage />} />
           <Route path="/privacidad" element={<PrivacidadPage />} />

@@ -9,5 +9,3 @@
 1. Siempre da ejemplos de implementacion
 2. Proporciona ejemplos concretos de lo que deseas lograr
 3. Crea documentacion de la implementacion, si ya existe actualizala, sino creala en la ruta de /docs/
-4. Crea la documentacion del proyecto en el README.md sintentizando las nuevas implementaciones
-5. Por cada nueva adicion de codigo, debes analizarla y actualizar el readme.md

@@ -74,28 +74,42 @@ const PlanesPage: React.FC = () => {
 
     const planComparison = [
         {
+            feature: "Precio",
+            basico: "$299",
+            medio: "$449",
+            avanzado: "$699",
+            premium: "$999"
+        },
+        {
             feature: "Número de Páginas",
             basico: "Hasta 5",
-            medio: "Hasta 10",
-            avanzado: "Hasta 20",
+            medio: "Hasta 8",
+            avanzado: "Hasta 15",
             premium: "Ilimitadas"
         },
         {
-            feature: "Diseño Responsive",
+            feature: "Diseño Web Profesional",
             basico: "✓",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Formulario de Contacto",
+            feature: "Diseño Responsive (móvil y tablet)",
             basico: "✓",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "SEO Básico",
+            feature: "Formulario de Contacto Personalizado",
+            basico: "✓",
+            medio: "✓",
+            avanzado: "✓",
+            premium: "✓"
+        },
+        {
+            feature: "Optimización SEO Básica",
             basico: "✓",
             medio: "✓",
             avanzado: "✓",
@@ -109,49 +123,63 @@ const PlanesPage: React.FC = () => {
             premium: "3 años"
         },
         {
-            feature: "E-commerce",
-            basico: "✗",
-            medio: "Básico (20 productos)",
-            avanzado: "Avanzado (100 productos)",
-            premium: "Ilimitado"
-        },
-        {
-            feature: "Panel de Administración",
-            basico: "✗",
-            medio: "Básico",
-            avanzado: "Avanzado",
-            premium: "Completo"
-        },
-        {
-            feature: "Blog/Noticias",
+            feature: "Blog Integrado",
             basico: "✗",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Chat en Vivo",
+            feature: "Galería de Imágenes Profesional",
             basico: "✗",
-            medio: "✗",
+            medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Múltiples Idiomas",
+            feature: "Integración Google Analytics",
+            basico: "✗",
+            medio: "✓",
+            avanzado: "✓",
+            premium: "✓"
+        },
+        {
+            feature: "Integración con WhatsApp",
+            basico: "✗",
+            medio: "✓",
+            avanzado: "✓",
+            premium: "✓"
+        },
+        {
+            feature: "Tienda en Línea",
+            basico: "✗",
+            medio: "✗",
+            avanzado: "Básica (hasta 50 productos)",
+            premium: "Avanzada (productos ilimitados)"
+        },
+        {
+            feature: "Panel de Administración",
+            basico: "✗",
+            medio: "✗",
+            avanzado: "Autogestionable",
+            premium: "Avanzado"
+        },
+        {
+            feature: "Integración con Redes Sociales",
+            basico: "✗",
+            medio: "✗",
+            avanzado: "Completa",
+            premium: "Completa"
+        },
+        {
+            feature: "Sitio Multilingüe",
             basico: "✗",
             medio: "✗",
             avanzado: "✗",
             premium: "✓"
         },
         {
-            feature: "API Personalizada",
-            basico: "✗",
-            medio: "✗",
-            avanzado: "✗",
-            premium: "✓"
-        },
-        {
-            feature: "Soporte",
+            feature: "Soporte Técnico",
             basico: "Email",
             medio: "Email + Chat",
             avanzado: "Email + Chat + Teléfono",
@@ -380,10 +408,6 @@ const PlanesPage: React.FC = () => {
                             <p className="text-gray-600">El tiempo de desarrollo varía según el plan: Básico (5-7 días), Medio (10-14 días), Avanzado (15-21 días), Premium (21-30 días).</p>
                         </div>
 
-                        <div className="bg-white rounded-lg shadow-md p-6">
-                            <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Ofrecen garantía?</h3>
-                            <p className="text-gray-600">Sí, ofrecemos garantía de satisfacción de 30 días. Si no estás completamente satisfecho, te devolvemos tu dinero.</p>
-                        </div>
                     </div>
 
                     <div className="text-center mt-12">
