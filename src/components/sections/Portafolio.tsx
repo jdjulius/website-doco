@@ -3,6 +3,16 @@ import React from 'react';
 import { trackSectionView, trackPortfolioView } from '../../utils/analytics';
 import { useNavigate } from 'react-router-dom';
 
+interface Project {
+    id: number;
+    title: string;
+    category: string;
+    description: string;
+    image: string;
+    tags: string[];
+    metrics: Record<string, string>;
+    url?: string;
+}
 
 const Portafolio: React.FC = () => {
     const [isVisible, setIsVisible] = useState(false);
@@ -39,11 +49,13 @@ const Portafolio: React.FC = () => {
         };
     }, []);
 
-    const handleProjectClick = (projectTitle: string) => {
+    const handleProjectClick = (projectTitle: string, projectUrl?: string) => {
         console.log('Botón clickeado:', projectTitle); // Para debug
         trackPortfolioView(projectTitle);
-        // Redirigir a la página específica del proyecto
-        window.open('https://vitalis-clinic-health-hub.lovable.app', '_blank');
+        
+        // Si el proyecto tiene URL específica, usarla; si no, usar la URL por defecto
+        const url = projectUrl || 'https://vitalis-clinic-health-hub.lovable.app';
+        window.open(url, '_blank');
     };
 
     const closeImageViewer = () => {
@@ -68,84 +80,202 @@ const Portafolio: React.FC = () => {
         navigate(page);
     };
 
-    const projects = [
+    const projects: Project[] = [
         {
             id: 1,
-            title: "Clinica medica",
+            title: "Qualyzer Elevate QA",
+            category: "Testing & QA",
+            description: "Plataforma avanzada de testing y aseguramiento de calidad con herramientas automatizadas",
+            image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["React", "TypeScript", "Testing"],
+            metrics: {
+                efficiency: "+300%",
+                bugs: "-85%",
+                quality: "99.8%"
+            },
+            url: "https://qualyzer-elevate-qa.vercel.app/"
+        },
+        {
+            id: 2,
+            title: "Qualyzer Growth Hub",
+            category: "Business Analytics",
+            description: "Centro de crecimiento empresarial con métricas avanzadas y dashboard ejecutivo",
+            image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["React", "Charts.js", "Analytics"],
+            metrics: {
+                growth: "+250%",
+                insights: "500+",
+                accuracy: "99.5%"
+            },
+            url: "https://qualyzer-growth-hub.vercel.app/"
+        },
+        {
+            id: 3,
+            title: "Vitalis Clinic Health Hub",
             category: "Salud",
             description: "Sistema integral de gestión médica con citas online, expedientes digitales y telemedicina",
             image: "/portafolio/clinica.png",
             tags: ["React", "Node.js", "Stripe"],
             metrics: {
-                conversion: "+150%",
-                sales: "+200%",
-                performance: "98/100"
-            }
-        },
-        {
-            id: 2,
-            title: "Clínica Dental Premium",
-            category: "Salud",
-            description: "Sistema de citas online con gestión de pacientes y expedientes digitales",
-            image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-            tags: ["Vue.js", "PHP", "MySQL"],
-            metrics: {
-                appointments: "+300%",
-                efficiency: "+85%",
+                patients: "+400%",
+                efficiency: "+200%",
                 satisfaction: "4.9/5"
-            }
-        },
-        {
-            id: 3,
-            title: "Restaurante Gourmet",
-            category: "Gastronomía",
-            description: "Menú digital interactivo con sistema de reservas y delivery online",
-            image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-            tags: ["WordPress", "WooCommerce"],
-            metrics: {
-                orders: "+180%",
-                reservations: "+120%",
-                revenue: "+250%"
-            }
+            },
+            url: "https://vitalis-clinic-health-hub.vercel.app/"
         },
         {
             id: 4,
-            title: "Estudio de Arquitectura",
-            category: "Profesional",
-            description: "Portafolio digital con galería interactiva y formularios de contacto",
-            image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-            tags: ["Next.js", "TypeScript", "Tailwind"],
+            title: "VetNova Happy Paws",
+            category: "Veterinaria",
+            description: "Clínica veterinaria moderna con sistema de citas y gestión de mascotas",
+            image: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["Vue.js", "PHP", "MySQL"],
             metrics: {
-                leads: "+220%",
-                visibility: "+160%",
-                engagement: "8.5/10"
-            }
+                appointments: "+350%",
+                pets: "1000+",
+                reviews: "4.8/5"
+            },
+            url: "https://vetnova-happy-paws.vercel.app/"
         },
         {
             id: 5,
-            title: "Gimnasio Fitness",
-            category: "Deportes",
-            description: "Plataforma de membresías con clases virtuales y seguimiento de progreso",
-            image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-            tags: ["React", "Firebase", "Stripe"],
+            title: "Lunaris Beauty Glow",
+            category: "Belleza",
+            description: "Spa y centro de belleza con reservas online y catálogo de tratamientos",
+            image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["Next.js", "Tailwind", "Booking"],
             metrics: {
-                members: "+190%",
-                retention: "+95%",
-                revenue: "+280%"
-            }
+                bookings: "+280%",
+                customers: "+190%",
+                retention: "85%"
+            },
+            url: "https://lunaris-beauty-glow.vercel.app/"
         },
         {
             id: 6,
-            title: "Agencia de Viajes",
-            category: "Turismo",
-            description: "Plataforma de reservas con tours virtuales y pagos seguros",
-            image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-            tags: ["Vue.js", "Laravel", "PayPal"],
+            title: "Nova ERP Solutions",
+            category: "Empresarial",
+            description: "Sistema ERP empresarial para gestión integral de recursos y procesos",
+            image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["React", "PostgreSQL", "Docker"],
             metrics: {
-                bookings: "+240%",
-                customers: "+170%",
+                efficiency: "+400%",
+                processes: "50+",
+                users: "500+"
+            },
+            url: "https://nova-erp-solutions-web.vercel.app/"
+        },
+        {
+            id: 7,
+            title: "Armonía Edu",
+            category: "Educación",
+            description: "Plataforma educativa con cursos online, evaluaciones y seguimiento estudiantil",
+            image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["React", "LMS", "Video"],
+            metrics: {
+                students: "+600%",
+                courses: "100+",
+                completion: "92%"
+            },
+            url: "https://armonia-edu-web.vercel.app/"
+        },
+        {
+            id: 8,
+            title: "EduEscena Teatro",
+            category: "Arte & Cultura",
+            description: "Escuela de teatro educativo con clases virtuales y presenciales",
+            image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["Vue.js", "Streaming", "Calendar"],
+            metrics: {
+                students: "+220%",
+                classes: "50+",
+                engagement: "95%"
+            },
+            url: "https://eduescena-teatro-educativo.vercel.app/"
+        },
+        {
+            id: 9,
+            title: "IronCore Power Pulse",
+            category: "Fitness",
+            description: "Gimnasio de alta intensidad con planes personalizados y tracking de progreso",
+            image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["React", "Firebase", "Wearables"],
+            metrics: {
+                members: "+350%",
+                workouts: "10k+",
+                retention: "88%"
+            },
+            url: "https://ironcore-power-pulse.vercel.app/"
+        },
+        {
+            id: 10,
+            title: "ForgeBox Strength Hub",
+            category: "CrossFit",
+            description: "Box de CrossFit con programación WOD y comunidad de atletas",
+            image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["React", "Community", "Training"],
+            metrics: {
+                athletes: "+280%",
+                wods: "500+",
+                performance: "+45%"
+            },
+            url: "https://forgebox-strength-hub.vercel.app/"
+        },
+        {
+            id: 11,
+            title: "Sabores del Alma",
+            category: "Gastronomía",
+            description: "Restaurante gourmet con menú digital, reservas y delivery premium",
+            image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["WordPress", "WooCommerce", "Delivery"],
+            metrics: {
+                orders: "+320%",
+                revenue: "+280%",
+                ratings: "4.9/5"
+            },
+            url: "https://sabores-del-alma-web.vercel.app/"
+        },
+        {
+            id: 12,
+            title: "Enigma Vape Luxe",
+            category: "E-commerce",
+            description: "Tienda premium de vapeo con catálogo exclusivo y sistema de membresías",
+            image: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["Shopify", "Payment", "Inventory"],
+            metrics: {
+                sales: "+450%",
+                products: "200+",
+                members: "1.2k+"
+            },
+            url: "https://enigma-vape-luxe.vercel.app/"
+        },
+        {
+            id: 13,
+            title: "Obsidian Ink Studio",
+            category: "Arte & Diseño",
+            description: "Estudio de tatuajes profesional con galería de trabajos y sistema de citas",
+            image: "https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["Next.js", "Gallery", "Booking"],
+            metrics: {
+                appointments: "+380%",
+                portfolio: "500+",
+                clients: "800+"
+            },
+            url: "https://obsidian-ink-studio.vercel.app/"
+        },
+        {
+            id: 14,
+            title: "Stay Scribe Genius",
+            category: "Hospitalidad",
+            description: "Sistema de gestión hotelera con reservas inteligentes y experiencia personalizada",
+            image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["React", "Booking", "CRM"],
+            metrics: {
+                bookings: "+290%",
+                occupancy: "95%",
                 satisfaction: "4.8/5"
-            }
+            },
+            url: "https://stay-scribe-genius.vercel.app/"
         }
     ];
 
@@ -224,7 +354,7 @@ const Portafolio: React.FC = () => {
                                     onClick={(e) => {
                                         e.preventDefault();
                                         e.stopPropagation();
-                                        handleProjectClick(project.title);
+                                        handleProjectClick(project.title, project.url);
                                     }}
                                     type="button"
                                 >

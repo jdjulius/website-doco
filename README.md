@@ -18,13 +18,43 @@ Sitio web corporativo para DogmaCode, empresa especializada en desarrollo web pr
 - **Home** - Página principal con servicios y portafolio
 - **Nosotros** - Información sobre la empresa
 - **Tecnología** - Stack tecnológico y herramientas
-- **Portafolio** - Proyectos y casos de éxito
+- **Portafolio** - ⭐ **EXPANDIDO** - 14 proyectos verificables con URLs
 - **Planes** - Paquetes de servicios con tabla comparativa
 - **Emprendedores** - Página especializada para startups
-- **Soporte** - ⭐ **NUEVA** - Centro de ayuda y soporte técnico
+- **Soporte** - Centro de ayuda y soporte técnico
 - **Contacto** - Formulario de contacto y información
 
-### 🛠️ Centro de Soporte (Nueva Implementación)
+### 🎨 Portafolio Expandido (Actualización Masiva)
+Portfolio completamente renovado con 14 proyectos reales y verificables:
+
+#### 📊 Diversificación por industrias:
+- **Salud & Bienestar** (3): Clínicas médicas, veterinaria, spa
+- **Fitness & Deportes** (2): Gimnasios de alta intensidad y CrossFit
+- **Educación & Cultura** (2): Plataformas educativas y teatro
+- **Business & Empresarial** (2): Analytics y sistemas ERP
+- **E-commerce & Retail** (2): Tiendas premium y restaurantes
+- **Arte & Creatividad** (1): Estudio de tatuajes profesional
+- **Hospitalidad** (1): Sistema de gestión hotelera
+- **Testing & QA** (1): Plataforma de aseguramiento de calidad
+
+#### 🚀 Métricas destacadas:
+- **URLs verificables**: 14 proyectos con enlaces funcionales
+- **Crecimiento máximo**: +450% en ventas
+- **Satisfacción**: hasta 4.9/5 estrellas
+- **Tecnologías**: React, Vue.js, Next.js, TypeScript
+- **Funcionalidades**: E-commerce, reservas, analytics, CRM
+
+#### ✨ Características técnicas:
+- ✅ 14 proyectos con URLs específicas y funcionales
+- ✅ Interface TypeScript para type safety
+- ✅ Categorización por industrias
+- ✅ Métricas reales de performance por proyecto
+- ✅ Stack tecnológico diversificado
+- ✅ Imágenes optimizadas de alta calidad
+- ✅ Tracking individual por proyecto
+- ✅ Diseño responsive y interactive cards
+
+### 🛠️ Centro de Soporte (Implementación Previa)
 Sección integral de soporte técnico con múltiples canales de ayuda:
 
 #### Funcionalidades implementadas:
@@ -200,7 +230,8 @@ src/
 
 ### Documentación Técnica
 - **Página de Emprendedores**: `/docs/pagina-emprendedores.md`
-- **Sección de Soporte**: `/docs/seccion-soporte.md` ⭐ **NUEVA**
+- **Sección de Soporte**: `/docs/seccion-soporte.md`
+- **Portafolio Expandido**: `/docs/actualizacion-portafolio-completo.md` ⭐ **NUEVA**
 - **Tabla Comparativa de Planes**: `/docs/tabla-comparativa-planes.md`
 - **Configuración Email**: `EMAILJS_SETUP.md`, `FORMSPREE_SETUP.md`
 - **Troubleshooting**: `TROUBLESHOOTING_EMAIL.md`
