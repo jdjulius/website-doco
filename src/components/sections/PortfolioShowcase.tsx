@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { trackSectionView, trackButtonClick } from '../../utils/analytics';
+import { trackSectionView, trackButtonClick, trackPortfolioView } from '../../utils/analytics';
 
 const PortfolioShowcase: React.FC = () => {
     const [isVisible, setIsVisible] = useState(false);
@@ -38,45 +38,57 @@ const PortfolioShowcase: React.FC = () => {
         navigate('/portafolio');
     };
 
+    const handleProjectClick = (projectTitle: string, projectUrl?: string) => {
+        console.log('Botón clickeado:', projectTitle); // Para debug
+        trackPortfolioView(projectTitle);
+        
+        // Si el proyecto tiene URL específica, usarla; si no, usar la URL por defecto
+        const url = projectUrl || 'https://vitalis-clinic-health-hub.lovable.app';
+        window.open(url, '_blank');
+    };
+
     const featuredProjects = [
         {
             id: 1,
-            title: "E-commerce Moderno",
-            category: "Comercio Electrónico",
-            description: "Plataforma completa con sistema de pagos integrado y diseño responsive",
-            image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-            tags: ["React", "Node.js", "Stripe"],
+            title: "Qualyzer Elevate QA",
+            category: "Testing & QA",
+            description: "Plataforma avanzada de testing y aseguramiento de calidad con herramientas automatizadas",
+            image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["React", "TypeScript", "Testing"],
             metrics: {
-                conversion: "+150%",
-                sales: "+200%",
-                performance: "98/100"
-            }
+                efficiency: "+300%",
+                bugs: "-85%",
+                quality: "99.8%"
+            },
+            url: "https://qualyzer-elevate-qa.vercel.app/"
         },
         {
             id: 2,
-            title: "Clínica Dental Premium",
-            category: "Salud",
-            description: "Sistema de citas online con gestión de pacientes y expedientes digitales",
-            image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-            tags: ["Vue.js", "PHP", "MySQL"],
+            title: "Qualyzer Growth Hub",
+            category: "Business Analytics",
+            description: "Centro de crecimiento empresarial con métricas avanzadas y dashboard ejecutivo",
+            image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+            tags: ["React", "Charts.js", "Analytics"],
             metrics: {
-                appointments: "+300%",
-                efficiency: "+85%",
-                satisfaction: "4.9/5"
-            }
+                growth: "+250%",
+                insights: "500+",
+                accuracy: "99.5%"
+            },
+            url: "https://qualyzer-growth-hub.vercel.app/"
         },
         {
             id: 3,
-            title: "Restaurante Gourmet",
-            category: "Gastronomía",
-            description: "Menú digital interactivo con sistema de reservas y delivery online",
-            image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
-            tags: ["WordPress", "WooCommerce"],
+            title: "Vitalis Clinic Health Hub",
+            category: "Salud",
+            description: "Sistema integral de gestión médica con citas online, expedientes digitales y telemedicina",
+            image: "/portafolio/clinica.png",
+            tags: ["React", "Node.js", "Stripe"],
             metrics: {
-                orders: "+180%",
-                reservations: "+120%",
-                revenue: "+250%"
-            }
+                patients: "+400%",
+                efficiency: "+200%",
+                satisfaction: "4.9/5"
+            },
+            url: "https://vitalis-clinic-health-hub.vercel.app/"
         }
     ];
 
@@ -201,7 +213,7 @@ const PortfolioShowcase: React.FC = () => {
                                 </div>
 
                                 {/* Métricas de éxito */}
-                                <div className="grid grid-cols-3 gap-2 text-center">
+                                <div className="grid grid-cols-3 gap-2 text-center mb-4">
                                     {Object.entries(project.metrics).map(([key, value], metricIndex) => (
                                         <div key={metricIndex} className="bg-gray-700/30 rounded-lg p-2">
                                             <div className="text-sm font-bold text-[#25a86b]">{value}</div>
@@ -209,6 +221,19 @@ const PortfolioShowcase: React.FC = () => {
                                         </div>
                                     ))}
                                 </div>
+
+                                {/* Botón de ver proyecto */}
+                                <button
+                                    className="w-full bg-gradient-to-r from-[#25a86b]/20 to-[#25a86b]/10 hover:from-[#25a86b]/30 hover:to-[#25a86b]/20 text-[#25a86b] font-medium py-2 px-4 rounded-lg transition-all duration-300 border border-[#25a86b]/30 hover:border-[#25a86b]/50 relative z-10 cursor-pointer"
+                                    onClick={(e) => {
+                                        e.preventDefault();
+                                        e.stopPropagation();
+                                        handleProjectClick(project.title, project.url);
+                                    }}
+                                    type="button"
+                                >
+                                    Ver Proyecto →
+                                </button>
                             </div>
 
                             {/* Efecto de brillo animado */}
