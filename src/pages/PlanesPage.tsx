@@ -66,7 +66,7 @@ const PlanesPage: React.FC = () => {
 
     const handleWhatsAppAction = () => {
         // Abrir WhatsApp en una nueva ventana
-        const whatsappNumber = '593123456789'; // Reemplaza con el número real
+        const whatsappNumber = '50247507745'; // Número actualizado de Guatemala
         const message = encodeURIComponent('¡Hola! Me interesa obtener más información sobre sus planes de páginas web.');
         const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
         window.open(whatsappUrl, '_blank');

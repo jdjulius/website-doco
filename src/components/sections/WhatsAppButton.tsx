@@ -10,7 +10,7 @@ const WhatsAppButton: React.FC = () => {
         <>
             {/* Botón WhatsApp Sticky */}
             <a
-                href="https://wa.me/15551234567?text=Hola,%20me%20interesa%20obtener%20información%20sobre%20sus%20servicios%20de%20páginas%20web.%20¿Podrían%20ayudarme?"
+                href="https://wa.me/50247507745?text=Hola,%20me%20interesa%20obtener%20información%20sobre%20sus%20servicios%20de%20páginas%20web.%20¿Podrían%20ayudarme?"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="fixed bottom-6 right-6 z-50 bg-[#25a86b] text-white p-4 rounded-full shadow-lg hover:bg-[#1a8a54] transition-all duration-300 hover:scale-110 group"

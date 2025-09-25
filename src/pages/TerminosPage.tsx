@@ -172,7 +172,7 @@ const TerminosPage: React.FC = () => {
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-gray-600">
                                 <div>
                                     <p><strong>Email:</strong> info@dogmacode.com</p>
-                                    <p><strong>WhatsApp:</strong> +502 1234-5678</p>
+                                    <p><strong>WhatsApp:</strong> +502 4750-7745</p>
                                 </div>
                                 <div>
                                     <p><strong>Ubicación:</strong> Ciudad de Guatemala, Guatemala</p>

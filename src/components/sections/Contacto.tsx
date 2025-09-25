@@ -112,7 +112,7 @@ const Contacto: React.FC<ContactoProps> = ({
                                     value={formData.telefono}
                                     onChange={handleInputChange}
                                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#25a86b] focus:border-transparent transition-all"
-                                    placeholder="Ej: +502 1234 5678"
+                                    placeholder="Ej: +502 4750-7745"
                                 />
                             </div>
 
@@ -251,8 +251,8 @@ const Contacto: React.FC<ContactoProps> = ({
                                     </div>
                                     <div>
                                         <h4 className="text-lg font-semibold text-white">Teléfono</h4>
-                                        <p className="text-gray-300">+502 1234-5678</p>
-                                        <p className="text-gray-300">WhatsApp: +502 9876-5432</p>
+                                        <p className="text-gray-300">+502 4750-7745</p>
+                                        <p className="text-gray-300">WhatsApp: +502 4750-7745</p>
                                     </div>
                                 </div>
 
@@ -288,7 +288,9 @@ const Contacto: React.FC<ContactoProps> = ({
                                     Nuestro equipo está listo para atenderte. ¡Contáctanos ahora mismo!
                                 </p>
                                 <a
-                                    href="https://wa.me/50212345678"
+                                    href="https://wa.me/50247507745"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
                                     className="inline-flex items-center bg-white text-[#25a86b] px-6 py-3 rounded-lg font-semibold hover:bg-green-50 transform hover:scale-105 transition-all duration-300"
                                 >
                                     <i className="fi fi-brands-whatsapp mr-2 text-lg"></i>

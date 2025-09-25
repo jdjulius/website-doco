@@ -29,7 +29,7 @@ const SoportePage: React.FC = () => {
     }, []);
 
     const handleWhatsAppSupport = () => {
-        const whatsappNumber = '593123456789'; // Reemplaza con el número real
+        const whatsappNumber = '50247507745'; // Número actualizado de Guatemala
         const message = encodeURIComponent('¡Hola! Necesito ayuda con soporte técnico.');
         const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
         window.open(whatsappUrl, '_blank');

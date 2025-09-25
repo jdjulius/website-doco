@@ -80,7 +80,7 @@ const ContactoBanner: React.FC = () => {
                             </span>
                         </a>
                         <a
-                            href="https://wa.me/50212345678"
+                            href="https://wa.me/50247507745"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="bg-transparent border-2 border-gray-600 hover:border-[#25a86b] text-gray-300 hover:text-[#25a86b] font-semibold px-10 py-4 rounded-lg transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#25a86b]/50 focus:ring-offset-2 focus:ring-offset-gray-900"
