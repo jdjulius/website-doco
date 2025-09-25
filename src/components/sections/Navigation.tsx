@@ -27,7 +27,7 @@ const Navigation: React.FC = () => {
                         <Link to="/" className="flex items-center space-x-3 group">
                             <div className="relative">
                                 <img
-                                    src="/logo-dcode.png"
+                                    src="/svgdcode.svg"
                                     alt="Dogma Code Logo"
                                     className="h-12 w-auto object-contain group-hover:scale-105 transition-transform duration-300"
                                 />
