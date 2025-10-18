@@ -14,27 +14,27 @@ const Footer: React.FC = () => {
                         backgroundSize: '50px 50px'
                     }}></div>
                 </div>
-                
+
                 {/* Gradientes dinámicos */}
                 <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#25a86b]/10 rounded-full blur-3xl animate-pulse"></div>
-                <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-[#25a86b]/15 rounded-full blur-3xl animate-pulse" style={{animationDelay: "2s"}}></div>
-                <div className="absolute top-1/2 left-0 w-64 h-64 bg-purple-500/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: "4s"}}></div>
-                
+                <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-[#25a86b]/15 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "2s" }}></div>
+                <div className="absolute top-1/2 left-0 w-64 h-64 bg-purple-500/5 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "4s" }}></div>
+
                 {/* Líneas geométricas */}
                 <div className="absolute inset-0 opacity-20">
                     <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
                         <defs>
                             <linearGradient id="line-gradient-footer" x1="0%" y1="0%" x2="100%" y2="0%">
-                                <stop offset="0%" style={{stopColor: "#25a86b", stopOpacity: 0}} />
-                                <stop offset="50%" style={{stopColor: "#25a86b", stopOpacity: 1}} />
-                                <stop offset="100%" style={{stopColor: "#25a86b", stopOpacity: 0}} />
+                                <stop offset="0%" style={{ stopColor: "#25a86b", stopOpacity: 0 }} />
+                                <stop offset="50%" style={{ stopColor: "#25a86b", stopOpacity: 1 }} />
+                                <stop offset="100%" style={{ stopColor: "#25a86b", stopOpacity: 0 }} />
                             </linearGradient>
                         </defs>
                         <line x1="0%" y1="20%" x2="100%" y2="20%" stroke="url(#line-gradient-footer)" strokeWidth="1" className="animate-pulse" />
-                        <line x1="0%" y1="80%" x2="100%" y2="80%" stroke="url(#line-gradient-footer)" strokeWidth="1" className="animate-pulse" style={{animationDelay: "1s"}} />
+                        <line x1="0%" y1="80%" x2="100%" y2="80%" stroke="url(#line-gradient-footer)" strokeWidth="1" className="animate-pulse" style={{ animationDelay: "1s" }} />
                     </svg>
                 </div>
-                
+
                 {/* Partículas flotantes modernas */}
                 <div className="absolute inset-0 opacity-30">
                     {[...Array(12)].map((_, i) => (
@@ -67,7 +67,7 @@ const Footer: React.FC = () => {
                                 <p className="text-gray-300 mb-6 leading-relaxed">
                                     Más de 5 años creando soluciones web profesionales que impulsan el crecimiento de tu negocio. Tu socio estratégico en el mundo digital.
                                 </p>                                {/* Redes sociales */}
-                                <div className="flex space-x-4">                                    
+                                <div className="flex space-x-4">
                                     <a href="https://www.linkedin.com/company/dogma-code" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-[#0077b5] text-white rounded-full flex items-center justify-center hover:bg-[#005885] transition-colors group" title="LinkedIn">
                                         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                                             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
@@ -87,9 +87,40 @@ const Footer: React.FC = () => {
                             </div>
                         </div>
 
-                        {/* Columna 2: Servicios */}
+                        {/* Columna 2: Navegación Principal */}
                         <div>
-                            <h4 className="text-2xl font-semibold mb-6 text-[#25a86b]">Nuestros Servicios</h4>
+                            <h4 className="text-2xl font-semibold mb-6 text-[#25a86b]">Navegación</h4>
+                            <ul className="space-y-3 text-gray-300">
+                                <li><a href="/" className="hover:text-[#25a86b] transition-colors flex items-center">
+                                    <i className="fi fi-ss-home text-sm mr-2"></i>
+                                    Inicio
+                                </a></li>
+                                <li><a href="/nosotros" className="hover:text-[#25a86b] transition-colors flex items-center">
+                                    <i className="fi fi-ss-users text-sm mr-2"></i>
+                                    Nosotros
+                                </a></li>
+                                <li><a href="/portafolio" className="hover:text-[#25a86b] transition-colors flex items-center">
+                                    <i className="fi fi-ss-folder text-sm mr-2"></i>
+                                    Portafolio
+                                </a></li>
+                                <li><a href="/planes" className="hover:text-[#25a86b] transition-colors flex items-center">
+                                    <i className="fi fi-ss-list text-sm mr-2"></i>
+                                    Planes
+                                </a></li>
+                                <li><a href="/emprendedores" className="hover:text-[#25a86b] transition-colors flex items-center">
+                                    <i className="fi fi-ss-rocket text-sm mr-2"></i>
+                                    Emprendedores
+                                </a></li>
+                                <li><a href="/contacto" className="hover:text-[#25a86b] transition-colors flex items-center">
+                                    <i className="fi fi-ss-envelope text-sm mr-2"></i>
+                                    Contacto
+                                </a></li>
+                            </ul>
+                        </div>
+
+                        {/* Columna 3: Servicios */}
+                        <div>
+                            <h4 className="text-2xl font-semibold mb-6 text-[#25a86b]">Servicios</h4>
                             <ul className="space-y-3 text-gray-300">
                                 <li><a href="#servicios" className="hover:text-[#25a86b] transition-colors flex items-center">
                                     <i className="fi fi-ss-globe text-sm mr-2"></i>
@@ -107,24 +138,14 @@ const Footer: React.FC = () => {
                                     <i className="fi fi-ss-search text-sm mr-2"></i>
                                     SEO y Marketing Digital
                                 </a></li>
-                                <li><a href="#servicios" className="hover:text-[#25a86b] transition-colors flex items-center">
+                                <li><a href="#nuestro-proceso" className="hover:text-[#25a86b] transition-colors flex items-center">
+                                    <i className="fi fi-ss-process text-sm mr-2"></i>
+                                    Nuestro Proceso
+                                </a></li>
+                                <li><a href="#soporte" className="hover:text-[#25a86b] transition-colors flex items-center">
                                     <i className="fi fi-ss-headset text-sm mr-2"></i>
                                     Soporte y Mantenimiento
                                 </a></li>
-                            </ul>
-                        </div>
-
-                        {/* Columna 3: Enlaces útiles */}
-                        <div>
-                            <h4 className="text-2xl font-semibold mb-6 text-[#25a86b]">Empresa</h4>
-                            <ul className="space-y-3 text-gray-300">
-                                <li><a href="#beneficios" className="hover:text-[#25a86b] transition-colors">Nuestros Beneficios</a></li>
-                                <li><a href="#nuestro-proceso" className="hover:text-[#25a86b] transition-colors">Nuestro Proceso</a></li>
-                                <li><a href="#tecnologias" className="hover:text-[#25a86b] transition-colors">Tecnologías</a></li>
-                                <li><a href="#nuestro-impacto" className="hover:text-[#25a86b] transition-colors">Nuestro Impacto</a></li>
-                                <li><a href="#partners" className="hover:text-[#25a86b] transition-colors">Aliados</a></li>
-                                <li><a href="#portafolio" className="hover:text-[#25a86b] transition-colors">Portafolio</a></li>
-                                <li><a href="#planes" className="hover:text-[#25a86b] transition-colors">Planes y Precios</a></li>
                             </ul>
                         </div>
 
@@ -163,7 +184,7 @@ const Footer: React.FC = () => {
                                 </div>
                             </div>
 
-                           
+
                         </div>
                     </div>
                 </div>
@@ -193,32 +214,32 @@ const Footer: React.FC = () => {
 
                         {/* Enlaces legales */}
                         <div className="relative z-20 flex flex-wrap justify-center lg:justify-end gap-4 lg:gap-6 text-white text-sm">
-                            <a 
-                                href="/privacidad" 
+                            <a
+                                href="/privacidad"
                                 className="relative z-30 hover:text-green-100 transition-colors flex items-center gap-1 cursor-pointer pointer-events-auto"
                                 style={{ pointerEvents: 'auto' }}
                             >
                                 <i className="fi fi-ss-shield text-xs"></i>
                                 Política de Privacidad
                             </a>
-                            <a 
-                                href="/terminos" 
+                            <a
+                                href="/terminos"
                                 className="relative z-30 hover:text-green-100 transition-colors flex items-center gap-1 cursor-pointer pointer-events-auto"
                                 style={{ pointerEvents: 'auto' }}
                             >
                                 <i className="fi fi-ss-document text-xs"></i>
                                 Términos de Servicio
                             </a>
-                            <a 
-                                href="/cookies" 
+                            <a
+                                href="/cookies"
                                 className="relative z-30 hover:text-green-100 transition-colors flex items-center gap-1 cursor-pointer pointer-events-auto"
                                 style={{ pointerEvents: 'auto' }}
                             >
                                 <i className="fi fi-ss-cookie text-xs"></i>
                                 Cookies
                             </a>
-                            <a 
-                                href="/soporte" 
+                            <a
+                                href="/soporte"
                                 className="relative z-30 hover:text-green-100 transition-colors flex items-center gap-1 cursor-pointer pointer-events-auto"
                                 style={{ pointerEvents: 'auto' }}
                             >
@@ -228,7 +249,7 @@ const Footer: React.FC = () => {
                         </div>
                     </div>
 
-                  
+
                 </div>
             </div>
         </footer>
