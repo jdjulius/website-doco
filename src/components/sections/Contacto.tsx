@@ -134,11 +134,11 @@ const Contacto: React.FC<ContactoProps> = ({
                                     }}
                                 >
                                     <option value="">Selecciona un plan</option>
-                                    <option value="Plan Básico">Plan Básico - $299</option>
-                                    <option value="Plan Medio">Plan Medio - $449</option>
-                                    <option value="Plan Avanzado">Plan Avanzado - $599 (Más Popular)</option>
-                                    <option value="Plan Premium">Plan Premium - $799</option>
-                                    <option value="Plan Emprendedor">Plan Emprendedor - $499 (Especial Startups)</option>
+                                    <option value="Web Starter">Web Starter - Q2,300</option>
+                                    <option value="Web Professional">Web Professional - Q3,500</option>
+                                    <option value="Web Enterprise">Web Enterprise - Q5,400 (Más Popular)</option>
+                                    <option value="Web Ultimate">Web Ultimate - Q7,750</option>
+                                    <option value="Plan Emprendedores">Plan Emprendedores</option>
                                     <option value="Consulta Personalizada">Consulta Personalizada</option>
                                 </select>
                             </div>
@@ -184,27 +184,27 @@ const Contacto: React.FC<ContactoProps> = ({
                                     backgroundSize: '50px 50px'
                                 }}></div>
                             </div>
-                            
+
                             {/* Gradientes dinámicos */}
                             <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#25a86b]/10 rounded-full blur-3xl animate-pulse"></div>
-                            <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-[#25a86b]/15 rounded-full blur-3xl animate-pulse" style={{animationDelay: "2s"}}></div>
-                            <div className="absolute top-1/2 left-0 w-64 h-64 bg-purple-500/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: "4s"}}></div>
-                            
+                            <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-[#25a86b]/15 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "2s" }}></div>
+                            <div className="absolute top-1/2 left-0 w-64 h-64 bg-purple-500/5 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "4s" }}></div>
+
                             {/* Líneas geométricas */}
                             <div className="absolute inset-0 opacity-20">
                                 <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
                                     <defs>
                                         <linearGradient id="line-gradient-contact" x1="0%" y1="0%" x2="100%" y2="0%">
-                                            <stop offset="0%" style={{stopColor: "#25a86b", stopOpacity: 0}} />
-                                            <stop offset="50%" style={{stopColor: "#25a86b", stopOpacity: 1}} />
-                                            <stop offset="100%" style={{stopColor: "#25a86b", stopOpacity: 0}} />
+                                            <stop offset="0%" style={{ stopColor: "#25a86b", stopOpacity: 0 }} />
+                                            <stop offset="50%" style={{ stopColor: "#25a86b", stopOpacity: 1 }} />
+                                            <stop offset="100%" style={{ stopColor: "#25a86b", stopOpacity: 0 }} />
                                         </linearGradient>
                                     </defs>
                                     <line x1="0%" y1="20%" x2="100%" y2="20%" stroke="url(#line-gradient-contact)" strokeWidth="1" className="animate-pulse" />
-                                    <line x1="0%" y1="80%" x2="100%" y2="80%" stroke="url(#line-gradient-contact)" strokeWidth="1" className="animate-pulse" style={{animationDelay: "1s"}} />
+                                    <line x1="0%" y1="80%" x2="100%" y2="80%" stroke="url(#line-gradient-contact)" strokeWidth="1" className="animate-pulse" style={{ animationDelay: "1s" }} />
                                 </svg>
                             </div>
-                            
+
                             {/* Partículas flotantes modernas */}
                             <div className="absolute inset-0 opacity-30">
                                 {[...Array(12)].map((_, i) => (
@@ -229,74 +229,74 @@ const Contacto: React.FC<ContactoProps> = ({
                                     <i className="fi fi-ss-phone-call mr-3 text-[#25a86b] transform transition-transform duration-300 hover:scale-110"></i>
                                     Información de Contacto
                                 </h3>
-                            <p className="text-gray-300 mb-8">
-                                Estamos aquí para ayudarte a crear la página web perfecta para tu negocio.
-                                Contáctanos por cualquiera de estos medios:
-                            </p>
-
-                            <div className="space-y-6">
-                                <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
-                                    <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
-                                        <i className="fi fi-ss-envelope text-white text-lg"></i>
-                                    </div>
-                                    <div>
-                                        <h4 className="text-lg font-semibold text-white">Email</h4>
-                                        <p className="text-gray-300">info@dogmacode.com</p>
-                                    </div>
-                                </div>
-
-                                <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
-                                    <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
-                                        <i className="fi fi-ss-phone-call text-white text-lg"></i>
-                                    </div>
-                                    <div>
-                                        <h4 className="text-lg font-semibold text-white">Teléfono</h4>
-                                        <p className="text-gray-300">+502 4750-7745</p>
-                                        <p className="text-gray-300">WhatsApp: +502 4750-7745</p>
-                                    </div>
-                                </div>
-
-                                <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
-                                    <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
-                                        <i className="fi fi-ss-marker text-white text-lg"></i>
-                                    </div>
-                                    <div>
-                                        <h4 className="text-lg font-semibold text-white">Ubicación</h4>
-                                        <p className="text-gray-300">Ciudad de Guatemala</p>
-                                        <p className="text-gray-300">Guatemala, CA</p>
-                                    </div>
-                                </div>
-
-                                <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
-                                    <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
-                                        <i className="fi fi-ss-clock text-white text-lg"></i>
-                                    </div>
-                                    <div>
-                                        <h4 className="text-lg font-semibold text-white">Horario</h4>
-                                        <p className="text-gray-300">Lunes - Viernes: 8:00 AM - 6:00 PM</p>
-                                        <p className="text-gray-300">Sábados: 9:00 AM - 2:00 PM</p>
-                                    </div>                                </div>
-                            </div>                            {/* Línea separadora */}
-                            <div className="my-8 border-t border-gray-600"></div>
-
-                            {/* Call to Action integrado con fondo verde */}
-                            <div className="bg-[#25a86b] p-6 rounded-lg text-center hover:bg-[#1a8a54] transform hover:scale-105 transition-all duration-300">
-                                <h4 className="text-xl font-bold text-white mb-4">
-                                    ¿Necesitas ayuda inmediata?
-                                </h4>
-                                <p className="text-green-100 mb-6">
-                                    Nuestro equipo está listo para atenderte. ¡Contáctanos ahora mismo!
+                                <p className="text-gray-300 mb-8">
+                                    Estamos aquí para ayudarte a crear la página web perfecta para tu negocio.
+                                    Contáctanos por cualquiera de estos medios:
                                 </p>
-                                <a
-                                    href="https://wa.me/50247507745"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="inline-flex items-center bg-white text-[#25a86b] px-6 py-3 rounded-lg font-semibold hover:bg-green-50 transform hover:scale-105 transition-all duration-300"
-                                >
-                                    <i className="fi fi-brands-whatsapp mr-2 text-lg"></i>
-                                    Chatear por WhatsApp
-                                </a>
-                            </div>
+
+                                <div className="space-y-6">
+                                    <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
+                                        <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
+                                            <i className="fi fi-ss-envelope text-white text-lg"></i>
+                                        </div>
+                                        <div>
+                                            <h4 className="text-lg font-semibold text-white">Email</h4>
+                                            <p className="text-gray-300">info@dogmacode.com</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
+                                        <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
+                                            <i className="fi fi-ss-phone-call text-white text-lg"></i>
+                                        </div>
+                                        <div>
+                                            <h4 className="text-lg font-semibold text-white">Teléfono</h4>
+                                            <p className="text-gray-300">+502 4750-7745</p>
+                                            <p className="text-gray-300">WhatsApp: +502 4750-7745</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
+                                        <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
+                                            <i className="fi fi-ss-marker text-white text-lg"></i>
+                                        </div>
+                                        <div>
+                                            <h4 className="text-lg font-semibold text-white">Ubicación</h4>
+                                            <p className="text-gray-300">Ciudad de Guatemala</p>
+                                            <p className="text-gray-300">Guatemala, CA</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start space-x-4 p-4 rounded-lg bg-gray-700/30 hover:bg-gray-700/50 transform hover:scale-105 transition-all duration-300">
+                                        <div className="w-12 h-12 bg-[#25a86b] rounded-lg flex items-center justify-center flex-shrink-0 shadow-lg hover:shadow-[#25a86b]/30 transition-shadow">
+                                            <i className="fi fi-ss-clock text-white text-lg"></i>
+                                        </div>
+                                        <div>
+                                            <h4 className="text-lg font-semibold text-white">Horario</h4>
+                                            <p className="text-gray-300">Lunes - Viernes: 8:00 AM - 6:00 PM</p>
+                                            <p className="text-gray-300">Sábados: 9:00 AM - 2:00 PM</p>
+                                        </div>                                </div>
+                                </div>                            {/* Línea separadora */}
+                                <div className="my-8 border-t border-gray-600"></div>
+
+                                {/* Call to Action integrado con fondo verde */}
+                                <div className="bg-[#25a86b] p-6 rounded-lg text-center hover:bg-[#1a8a54] transform hover:scale-105 transition-all duration-300">
+                                    <h4 className="text-xl font-bold text-white mb-4">
+                                        ¿Necesitas ayuda inmediata?
+                                    </h4>
+                                    <p className="text-green-100 mb-6">
+                                        Nuestro equipo está listo para atenderte. ¡Contáctanos ahora mismo!
+                                    </p>
+                                    <a
+                                        href="https://wa.me/50247507745"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center bg-white text-[#25a86b] px-6 py-3 rounded-lg font-semibold hover:bg-green-50 transform hover:scale-105 transition-all duration-300"
+                                    >
+                                        <i className="fi fi-brands-whatsapp mr-2 text-lg"></i>
+                                        Chatear por WhatsApp
+                                    </a>
+                                </div>
                             </div>
                         </div>
                     </div>                </div>

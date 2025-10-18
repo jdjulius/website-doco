@@ -33,8 +33,8 @@ const PlanesPage: React.FC = () => {
 
     const handlePlanSelection = (planName: string) => {
         // Navegar a la página de contacto con el plan preseleccionado
-        navigate('/contacto', { 
-            state: { selectedPlan: planName } 
+        navigate('/contacto', {
+            state: { selectedPlan: planName }
         });
         // Hacer scroll a la sección de contacto después de navegar
         setTimeout(() => {
@@ -75,10 +75,10 @@ const PlanesPage: React.FC = () => {
     const planComparison = [
         {
             feature: "Precio",
-            basico: "$299",
-            medio: "$449",
-            avanzado: "$699",
-            premium: "$999"
+            basico: "Q2,300",
+            medio: "Q3,500",
+            avanzado: "Q5,400",
+            premium: "Q7,750"
         },
         {
             feature: "Número de Páginas",
@@ -116,11 +116,25 @@ const PlanesPage: React.FC = () => {
             premium: "✓"
         },
         {
-            feature: "Hosting Gratuito",
-            basico: "1 año",
-            medio: "1 año",
-            avanzado: "2 años",
-            premium: "3 años"
+            feature: "1 Año de Hosting Gratuito",
+            basico: "✓",
+            medio: "✓",
+            avanzado: "✓",
+            premium: "✓"
+        },
+        {
+            feature: "Certificado SSL Incluido",
+            basico: "✓",
+            medio: "✓",
+            avanzado: "✓",
+            premium: "✓"
+        },
+        {
+            feature: "Correos Corporativos",
+            basico: "1 cuenta",
+            medio: "5 cuentas",
+            avanzado: "15 cuentas",
+            premium: "25 cuentas"
         },
         {
             feature: "Blog Integrado",
@@ -154,14 +168,14 @@ const PlanesPage: React.FC = () => {
             feature: "Tienda en Línea",
             basico: "✗",
             medio: "✗",
-            avanzado: "Básica (hasta 50 productos)",
+            avanzado: "Avanzada (hasta 50 productos)",
             premium: "Avanzada (productos ilimitados)"
         },
         {
             feature: "Panel de Administración",
             basico: "✗",
             medio: "✗",
-            avanzado: "Autogestionable",
+            avanzado: "Profesional",
             premium: "Avanzado"
         },
         {
@@ -210,11 +224,11 @@ const PlanesPage: React.FC = () => {
                             </div>
                         ))}
                     </div>
-                    
+
                     {/* Círculos decorativos */}
                     <div className="absolute top-20 left-10 w-96 h-96 bg-[#25a86b]/5 rounded-full blur-3xl animate-pulse"></div>
                     <div className="absolute bottom-20 right-10 w-80 h-80 bg-[#25a86b]/3 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
-                    
+
                     {/* Grid pattern */}
                     <div className="absolute inset-0 opacity-5">
                         <div className="w-full h-full" style={{
@@ -226,7 +240,7 @@ const PlanesPage: React.FC = () => {
 
                 <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center">
-                       
+
 
                         {/* Título principal */}
                         <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold mb-8">
@@ -239,8 +253,8 @@ const PlanesPage: React.FC = () => {
 
                         {/* Descripción */}
                         <p className="text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed mb-12">
-                            Encuentra el plan perfecto para hacer crecer tu negocio online con 
-                            <span className="text-[#25a86b] font-semibold"> soluciones profesionales</span> que 
+                            Encuentra el plan perfecto para hacer crecer tu negocio online con
+                            <span className="text-[#25a86b] font-semibold"> soluciones profesionales</span> que
                             se adaptan a tus necesidades y presupuesto.
                         </p>
 
@@ -265,7 +279,7 @@ const PlanesPage: React.FC = () => {
                             ))}
                         </div>
 
-                       
+
                     </div>
                 </div>
             </section>
@@ -292,16 +306,16 @@ const PlanesPage: React.FC = () => {
                             <thead className="bg-[#25a86b] text-white">
                                 <tr>
                                     <th className="px-6 py-4 text-left font-semibold">Características</th>
-                                    <th className="px-6 py-4 text-center font-semibold">Básico</th>
-                                    <th className="px-6 py-4 text-center font-semibold">Medio</th>
-                                    <th className="px-6 py-4 text-center font-semibold">Avanzado</th>
-                                    <th className="px-6 py-4 text-center font-semibold bg-[#1a8a54]">Premium</th>
+                                    <th className="px-6 py-4 text-center font-semibold">Web Starter</th>
+                                    <th className="px-6 py-4 text-center font-semibold">Web Professional</th>
+                                    <th className="px-6 py-4 text-center font-semibold">Web Enterprise</th>
+                                    <th className="px-6 py-4 text-center font-semibold bg-[#1a8a54]">Web Ultimate</th>
                                 </tr>
                             </thead>
                             <tbody>
                                 {planComparison.map((row, index) => (
-                                    <tr 
-                                        key={row.feature} 
+                                    <tr
+                                        key={row.feature}
                                         className={`border-b border-gray-100 hover:bg-gray-50 transition-colors ${index % 2 === 0 ? 'bg-gray-50/50' : 'bg-white'}`}
                                     >
                                         <td className="px-6 py-4 font-medium text-[#2f3240]">{row.feature}</td>
@@ -358,7 +372,7 @@ const PlanesPage: React.FC = () => {
                     <p className="text-lg text-white/90 mb-8 max-w-2xl mx-auto">
                         Contáctanos para crear un plan personalizado que se adapte perfectamente a las necesidades de tu negocio.
                     </p>
-                    
+
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <button
                             onClick={handleContactAction}

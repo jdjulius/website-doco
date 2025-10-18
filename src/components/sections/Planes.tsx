@@ -102,7 +102,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                 Básico
                             </div>
 
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Plan Básico</h3>
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Starter</h3>
                             <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 Q2,300
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
@@ -152,15 +152,21 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     </div>
                                     <span className="text-gray-700">Certificado SSL incluido</span>
                                 </li>
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-325">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">1 correo corporativo</span>
+                                </li>
                             </ul>
                         </div>
 
                         {/* Button with enhanced styling */}
                         <button
-                            onClick={() => handlePlanSelection('Plan Básico')}
+                            onClick={() => handlePlanSelection('Web Starter')}
                             className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
-                            <span className="relative z-10">Elegir Plan Básico</span>
+                            <span className="relative z-10">Elegir Web Starter</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
@@ -178,7 +184,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                 Popular
                             </div>
 
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Plan Medio</h3>
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Professional</h3>
                             <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 Q3,500
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
@@ -190,7 +196,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Todo lo incluido en el Plan Básico</span>
+                                    <span className="text-gray-700">Todo lo incluido en Web Starter</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-75">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -234,15 +240,21 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     </div>
                                     <span className="text-gray-700">Certificado SSL incluido</span>
                                 </li>
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-325">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">5 correos corporativos</span>
+                                </li>
                             </ul>
                         </div>
 
                         {/* Button with enhanced styling */}
                         <button
-                            onClick={() => handlePlanSelection('Plan Medio')}
+                            onClick={() => handlePlanSelection('Web Professional')}
                             className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
-                            <span className="relative z-10">Elegir Plan Medio</span>
+                            <span className="relative z-10">Elegir Web Professional</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
@@ -260,12 +272,12 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                         {/* Content */}
                         <div className="relative z-10 text-center flex-1">
                             {/* Badge */}
-                            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#25a86b]/10 text-[#25a86b] text-sm font-medium mb-4 mt-4">
+                            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#25a86b]/10 text-[#25a86b] text-sm font-medium mb-4">
                                 <span className="w-2 h-2 bg-[#25a86b] rounded-full mr-2"></span>
                                 Recomendado
                             </div>
 
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Plan Avanzado</h3>
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Enterprise</h3>
                             <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 Q5,400
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
@@ -277,7 +289,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Todo lo incluido en el Plan Medio</span>
+                                    <span className="text-gray-700">Todo lo incluido en Web Professional</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-75">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -315,15 +327,21 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     </div>
                                     <span className="text-gray-700">Certificado SSL incluido</span>
                                 </li>
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-325">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">15 correos corporativos</span>
+                                </li>
                             </ul>
                         </div>
 
                         {/* Button with enhanced styling */}
                         <button
-                            onClick={() => handlePlanSelection('Plan Avanzado')}
+                            onClick={() => handlePlanSelection('Web Enterprise')}
                             className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
-                            <span className="relative z-10">Elegir Plan Avanzado</span>
+                            <span className="relative z-10">Elegir Web Enterprise</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
@@ -341,7 +359,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                 Premium
                             </div>
 
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Plan Premium</h3>
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Ultimate</h3>
                             <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
                                 Q7,750
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
@@ -353,7 +371,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
                                         <span className="text-green-600 text-sm font-bold">✓</span>
                                     </div>
-                                    <span className="text-gray-700">Todo lo incluido en el Plan Avanzado</span>
+                                    <span className="text-gray-700">Todo lo incluido en Web Enterprise</span>
                                 </li>
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-75">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -397,15 +415,21 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                                     </div>
                                     <span className="text-gray-700">Certificado SSL incluido</span>
                                 </li>
+                                <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300 delay-325">
+                                    <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                                        <span className="text-green-600 text-sm font-bold">✓</span>
+                                    </div>
+                                    <span className="text-gray-700">25 correos corporativos</span>
+                                </li>
                             </ul>
                         </div>
 
                         {/* Button with enhanced styling */}
                         <button
-                            onClick={() => handlePlanSelection('Plan Premium')}
+                            onClick={() => handlePlanSelection('Web Ultimate')}
                             className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
-                            <span className="relative z-10">Elegir Plan Premium</span>
+                            <span className="relative z-10">Elegir Web Ultimate</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
