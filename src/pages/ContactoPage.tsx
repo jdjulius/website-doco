@@ -8,7 +8,7 @@ import { trackFormSubmission } from '../utils/analytics';
 const ContactoPage: React.FC = () => {
     const location = useLocation();
     const selectedPlan = location.state?.selectedPlan || '';
-    
+
     const [formData, setFormData] = useState({
         nombre: '',
         email: '',
@@ -86,7 +86,7 @@ const ContactoPage: React.FC = () => {
     };
 
     return (
-        <main className="pt-28">
+        <main className="pt-20">
             {/* Contact Banner */}
             <ContactoBanner />
 

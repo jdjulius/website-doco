@@ -202,239 +202,256 @@ const PlanesPage: React.FC = () => {
     ];
 
     return (
-        <div className="min-h-screen bg-[#f2f2f2]">
-            {/* Hero Banner */}
-            <section className="relative py-32 bg-[#0b170b] overflow-hidden">
-                {/* Efectos de fondo */}
-                <div className="absolute inset-0">
-                    {/* Símbolos de dinero y precio */}
-                    <div className="absolute inset-0 opacity-20">
-                        {[...Array(30)].map((_, i) => (
-                            <div
-                                key={i}
-                                className="absolute text-[#25a86b] text-xs font-mono animate-pulse"
-                                style={{
-                                    left: `${Math.random() * 100}%`,
-                                    top: `${Math.random() * 100}%`,
-                                    animationDelay: `${Math.random() * 3}s`,
-                                    animationDuration: `${2 + Math.random() * 2}s`
-                                }}
-                            >
-                                {['$', '€', '₹', '¥', '£', '%', '+', '='][Math.floor(Math.random() * 8)]}
-                            </div>
-                        ))}
-                    </div>
-
-                    {/* Círculos decorativos */}
-                    <div className="absolute top-20 left-10 w-96 h-96 bg-[#25a86b]/5 rounded-full blur-3xl animate-pulse"></div>
-                    <div className="absolute bottom-20 right-10 w-80 h-80 bg-[#25a86b]/3 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
-
-                    {/* Grid pattern */}
-                    <div className="absolute inset-0 opacity-5">
-                        <div className="w-full h-full" style={{
-                            backgroundImage: 'linear-gradient(#25a86b 1px, transparent 1px), linear-gradient(90deg, #25a86b 1px, transparent 1px)',
-                            backgroundSize: '50px 50px'
-                        }}></div>
-                    </div>
-                </div>
-
-                <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center">
-
-
-                        {/* Título principal */}
-                        <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold mb-8">
-                            <span className="text-white">Planes y</span>
-                            <br />
-                            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25a86b] to-[#1a8a54]">
-                                Precios
-                            </span>
-                        </h1>
-
-                        {/* Descripción */}
-                        <p className="text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed mb-12">
-                            Encuentra el plan perfecto para hacer crecer tu negocio online con
-                            <span className="text-[#25a86b] font-semibold"> soluciones profesionales</span> que
-                            se adaptan a tus necesidades y presupuesto.
-                        </p>
-
-                        {/* Stats rápidas */}
-                        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
-                            {[
-                                { number: '4', label: 'Planes Disponibles' },
-                                { number: '0', label: 'Costos Ocultos' },
-                                { number: '24/7', label: 'Soporte Técnico' },
-                                { number: '99.9%', label: 'Uptime Garantizado' }
-                            ].map((stat, index) => (
-                                <div key={stat.label} className="group">
-                                    <div className="bg-[#1a1a1a]/30 backdrop-blur-lg rounded-2xl p-6 border border-[#25a86b]/20 hover:border-[#25a86b]/40 transition-all duration-300 hover:scale-105">
-                                        <div className="text-3xl md:text-4xl font-bold text-[#25a86b] mb-2 group-hover:scale-110 transition-transform duration-300">
-                                            {stat.number}
-                                        </div>
-                                        <div className="text-sm md:text-base text-gray-300 font-medium">
-                                            {stat.label}
-                                        </div>
-                                    </div>
+        <>
+            <style>{`
+                @keyframes fadeInUp {
+                    0% {
+                        opacity: 0;
+                        transform: translateY(30px);
+                    }
+                    100% {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+                .animate-fadeInUp {
+                    animation: fadeInUp 0.8s ease-out forwards;
+                }
+            `}</style>
+            <div className="min-h-screen bg-[#f2f2f2]">
+                {/* Hero Banner */}
+                <section className="relative py-32 bg-[#0b170b] overflow-hidden">
+                    {/* Efectos de fondo */}
+                    <div className="absolute inset-0">
+                        {/* Símbolos de dinero y precio */}
+                        <div className="absolute inset-0 opacity-20">
+                            {[...Array(30)].map((_, i) => (
+                                <div
+                                    key={i}
+                                    className="absolute text-[#25a86b] text-xs font-mono animate-pulse"
+                                    style={{
+                                        left: `${Math.random() * 100}%`,
+                                        top: `${Math.random() * 100}%`,
+                                        animationDelay: `${Math.random() * 3}s`,
+                                        animationDuration: `${2 + Math.random() * 2}s`
+                                    }}
+                                >
+                                    {['$', '€', '₹', '¥', '£', '%', '+', '='][Math.floor(Math.random() * 8)]}
                                 </div>
                             ))}
                         </div>
 
+                        {/* Círculos decorativos */}
+                        <div className="absolute top-20 left-10 w-96 h-96 bg-[#25a86b]/5 rounded-full blur-3xl animate-pulse"></div>
+                        <div className="absolute bottom-20 right-10 w-80 h-80 bg-[#25a86b]/3 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
 
-                    </div>
-                </div>
-            </section>
-
-            {/* Plans Section */}
-            <Planes handlePlanSelection={handlePlanSelection} />
-
-            {/* Comparison Table Section */}
-            <section ref={comparativeRef} className="py-20 bg-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className={`text-center mb-16 transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-                        <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                            <span className="text-[#2f3240]">Comparativa</span>
-                            <span className="block text-[#25a86b]">Detallada</span>
-                        </h2>
-                        <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                            Compara todas las características de nuestros planes para tomar la mejor decisión
-                        </p>
-                        <div className="w-24 h-1 bg-[#25a86b] mx-auto mt-6 rounded-full"></div>
+                        {/* Grid pattern */}
+                        <div className="absolute inset-0 opacity-5">
+                            <div className="w-full h-full" style={{
+                                backgroundImage: 'linear-gradient(#25a86b 1px, transparent 1px), linear-gradient(90deg, #25a86b 1px, transparent 1px)',
+                                backgroundSize: '50px 50px'
+                            }}></div>
+                        </div>
                     </div>
 
-                    <div className={`overflow-x-auto transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: isComparativeVisible ? '0.2s' : '0s' }}>
-                        <table className="w-full bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
-                            <thead className="bg-[#25a86b] text-white">
-                                <tr>
-                                    <th className="px-6 py-4 text-left font-semibold">Características</th>
-                                    <th className="px-6 py-4 text-center font-semibold">Web Starter</th>
-                                    <th className="px-6 py-4 text-center font-semibold">Web Professional</th>
-                                    <th className="px-6 py-4 text-center font-semibold">Web Enterprise</th>
-                                    <th className="px-6 py-4 text-center font-semibold bg-[#1a8a54]">Web Ultimate</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                {planComparison.map((row, index) => (
-                                    <tr
-                                        key={row.feature}
-                                        className={`border-b border-gray-100 hover:bg-gray-50 transition-colors ${index % 2 === 0 ? 'bg-gray-50/50' : 'bg-white'}`}
-                                    >
-                                        <td className="px-6 py-4 font-medium text-[#2f3240]">{row.feature}</td>
-                                        <td className="px-6 py-4 text-center">
-                                            {row.basico === '✓' ? (
-                                                <span className="text-[#25a86b] text-xl">✓</span>
-                                            ) : row.basico === '✗' ? (
-                                                <span className="text-red-500 text-xl">✗</span>
-                                            ) : (
-                                                <span className="text-gray-700">{row.basico}</span>
-                                            )}
-                                        </td>
-                                        <td className="px-6 py-4 text-center">
-                                            {row.medio === '✓' ? (
-                                                <span className="text-[#25a86b] text-xl">✓</span>
-                                            ) : row.medio === '✗' ? (
-                                                <span className="text-red-500 text-xl">✗</span>
-                                            ) : (
-                                                <span className="text-gray-700">{row.medio}</span>
-                                            )}
-                                        </td>
-                                        <td className="px-6 py-4 text-center">
-                                            {row.avanzado === '✓' ? (
-                                                <span className="text-[#25a86b] text-xl">✓</span>
-                                            ) : row.avanzado === '✗' ? (
-                                                <span className="text-red-500 text-xl">✗</span>
-                                            ) : (
-                                                <span className="text-gray-700">{row.avanzado}</span>
-                                            )}
-                                        </td>
-                                        <td className="px-6 py-4 text-center bg-[#25a86b]/5">
-                                            {row.premium === '✓' ? (
-                                                <span className="text-[#25a86b] text-xl">✓</span>
-                                            ) : row.premium === '✗' ? (
-                                                <span className="text-red-500 text-xl">✗</span>
-                                            ) : (
-                                                <span className="text-[#25a86b] font-medium">{row.premium}</span>
-                                            )}
-                                        </td>
-                                    </tr>
+                    <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center">
+
+
+                            {/* Título principal */}
+                            <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold mb-8 opacity-0 translate-y-8 animate-fadeInUp">
+                                <span className="text-white">Planes y</span>
+                                <br />
+                                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#25a86b] to-[#1a8a54]">
+                                    Precios
+                                </span>
+                            </h1>
+
+                            {/* Descripción */}
+                            <p className="text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed mb-12 opacity-0 translate-y-8 animate-fadeInUp" style={{ animationDelay: '0.2s' }}>
+                                Encuentra el plan perfecto para hacer crecer tu negocio online con
+                                <span className="text-[#25a86b] font-semibold"> soluciones profesionales</span> que
+                                se adaptan a tus necesidades y presupuesto.
+                            </p>
+
+                            {/* Stats rápidas */}
+                            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+                                {[
+                                    { number: '4', label: 'Planes Disponibles' },
+                                    { number: '0', label: 'Costos Ocultos' },
+                                    { number: '24/7', label: 'Soporte Técnico' },
+                                    { number: '99.9%', label: 'Uptime Garantizado' }
+                                ].map((stat, index) => (
+                                    <div key={stat.label} className="group opacity-0 translate-y-8 animate-fadeInUp" style={{ animationDelay: `${(index + 1) * 0.1 + 0.4}s` }}>
+                                        <div className="bg-[#1a1a1a]/30 backdrop-blur-lg rounded-2xl p-6 border border-[#25a86b]/20 hover:border-[#25a86b]/40 transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:shadow-xl hover:shadow-[#25a86b]/20">
+                                            <div className="text-3xl md:text-4xl font-bold text-[#25a86b] mb-2 group-hover:scale-110 transition-transform duration-300">
+                                                {stat.number}
+                                            </div>
+                                            <div className="text-sm md:text-base text-gray-300 font-medium">
+                                                {stat.label}
+                                            </div>
+                                        </div>
+                                    </div>
                                 ))}
-                            </tbody>
-                        </table>
+                            </div>
+
+
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            {/* Call to Action Section */}
-            <section className="bg-gradient-to-r from-[#25a86b] to-[#1a8a54] py-16">
-                <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                    <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-                        ¿Necesitas algo diferente?
-                    </h2>
-                    <p className="text-lg text-white/90 mb-8 max-w-2xl mx-auto">
-                        Contáctanos para crear un plan personalizado que se adapte perfectamente a las necesidades de tu negocio.
-                    </p>
+                {/* Plans Section */}
+                <Planes handlePlanSelection={handlePlanSelection} />
 
-                    <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                        <button
-                            onClick={handleContactAction}
-                            className="bg-white text-[#25a86b] hover:bg-gray-100 font-semibold px-8 py-3 rounded-lg transition-colors duration-300 cursor-pointer border-none focus:outline-none focus:ring-2 focus:ring-white/50"
-                        >
-                            <span className="flex items-center justify-center">
-                                <i className="fi fi-ss-envelope mr-2"></i>
-                                Solicitar Cotización
-                            </span>
-                        </button>
-                        <button
-                            onClick={handleWhatsAppAction}
-                            className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-[#25a86b] font-semibold px-8 py-3 rounded-lg transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-white/50"
-                        >
-                            <span className="flex items-center justify-center">
-                                <span className="mr-2">💬</span>
-                                WhatsApp
-                            </span>
-                        </button>
+                {/* Comparison Table Section */}
+                <section ref={comparativeRef} className="py-20 bg-white">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className={`text-center mb-16 transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+                            <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                                <span className="text-[#2f3240]">Comparativa</span>
+                                <span className="block text-[#25a86b]">Detallada</span>
+                            </h2>
+                            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                                Compara todas las características de nuestros planes para tomar la mejor decisión
+                            </p>
+                            <div className="w-24 h-1 bg-[#25a86b] mx-auto mt-6 rounded-full"></div>
+                        </div>
+
+                        <div className={`overflow-x-auto transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: isComparativeVisible ? '0.2s' : '0s' }}>
+                            <table className="w-full bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
+                                <thead className="bg-[#25a86b] text-white">
+                                    <tr>
+                                        <th className="px-6 py-4 text-left font-semibold">Características</th>
+                                        <th className="px-6 py-4 text-center font-semibold">Web Starter</th>
+                                        <th className="px-6 py-4 text-center font-semibold">Web Professional</th>
+                                        <th className="px-6 py-4 text-center font-semibold">Web Enterprise</th>
+                                        <th className="px-6 py-4 text-center font-semibold bg-[#1a8a54]">Web Ultimate</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {planComparison.map((row, index) => (
+                                        <tr
+                                            key={row.feature}
+                                            className={`border-b border-gray-100 hover:bg-gray-50 transition-colors ${index % 2 === 0 ? 'bg-gray-50/50' : 'bg-white'}`}
+                                        >
+                                            <td className="px-6 py-4 font-medium text-[#2f3240]">{row.feature}</td>
+                                            <td className="px-6 py-4 text-center">
+                                                {row.basico === '✓' ? (
+                                                    <span className="text-[#25a86b] text-xl">✓</span>
+                                                ) : row.basico === '✗' ? (
+                                                    <span className="text-red-500 text-xl">✗</span>
+                                                ) : (
+                                                    <span className="text-gray-700">{row.basico}</span>
+                                                )}
+                                            </td>
+                                            <td className="px-6 py-4 text-center">
+                                                {row.medio === '✓' ? (
+                                                    <span className="text-[#25a86b] text-xl">✓</span>
+                                                ) : row.medio === '✗' ? (
+                                                    <span className="text-red-500 text-xl">✗</span>
+                                                ) : (
+                                                    <span className="text-gray-700">{row.medio}</span>
+                                                )}
+                                            </td>
+                                            <td className="px-6 py-4 text-center">
+                                                {row.avanzado === '✓' ? (
+                                                    <span className="text-[#25a86b] text-xl">✓</span>
+                                                ) : row.avanzado === '✗' ? (
+                                                    <span className="text-red-500 text-xl">✗</span>
+                                                ) : (
+                                                    <span className="text-gray-700">{row.avanzado}</span>
+                                                )}
+                                            </td>
+                                            <td className="px-6 py-4 text-center bg-[#25a86b]/5">
+                                                {row.premium === '✓' ? (
+                                                    <span className="text-[#25a86b] text-xl">✓</span>
+                                                ) : row.premium === '✗' ? (
+                                                    <span className="text-red-500 text-xl">✗</span>
+                                                ) : (
+                                                    <span className="text-[#25a86b] font-medium">{row.premium}</span>
+                                                )}
+                                            </td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            {/* FAQ Section */}
-            <section className="py-20 bg-gray-50">
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-16">
-                        <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                            <span className="text-[#2f3240]">Preguntas</span>
-                            <span className="block text-[#25a86b]">Frecuentes</span>
+                {/* Call to Action Section */}
+                <section className="bg-gradient-to-r from-[#25a86b] to-[#1a8a54] py-16">
+                    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                        <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+                            ¿Necesitas algo diferente?
                         </h2>
-                    </div>
+                        <p className="text-lg text-white/90 mb-8 max-w-2xl mx-auto">
+                            Contáctanos para crear un plan personalizado que se adapte perfectamente a las necesidades de tu negocio.
+                        </p>
 
-                    <div className="space-y-6">
-                        <div className="bg-white rounded-lg shadow-md p-6">
-                            <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Qué incluye el hosting gratuito?</h3>
-                            <p className="text-gray-600">El hosting incluye certificado SSL, copias de seguridad automáticas, soporte técnico 24/7 y garantía de uptime del 99.9%.</p>
+                        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                            <button
+                                onClick={handleContactAction}
+                                className="bg-white text-[#25a86b] hover:bg-gray-100 font-semibold px-8 py-3 rounded-lg transition-colors duration-300 cursor-pointer border-none focus:outline-none focus:ring-2 focus:ring-white/50"
+                            >
+                                <span className="flex items-center justify-center">
+                                    <i className="fi fi-ss-envelope mr-2"></i>
+                                    Solicitar Cotización
+                                </span>
+                            </button>
+                            <button
+                                onClick={handleWhatsAppAction}
+                                className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-[#25a86b] font-semibold px-8 py-3 rounded-lg transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-white/50"
+                            >
+                                <span className="flex items-center justify-center">
+                                    <span className="mr-2">💬</span>
+                                    WhatsApp
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                {/* FAQ Section */}
+                <section className="py-20 bg-gray-50">
+                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-16">
+                            <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                                <span className="text-[#2f3240]">Preguntas</span>
+                                <span className="block text-[#25a86b]">Frecuentes</span>
+                            </h2>
                         </div>
 
-                        <div className="bg-white rounded-lg shadow-md p-6">
-                            <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Puedo cambiar de plan después?</h3>
-                            <p className="text-gray-600">Sí, puedes actualizar tu plan en cualquier momento. Solo pagas la diferencia y obtienes todas las características adicionales.</p>
+                        <div className="space-y-6">
+                            <div className="bg-white rounded-lg shadow-md p-6">
+                                <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Qué incluye el hosting gratuito?</h3>
+                                <p className="text-gray-600">El hosting incluye certificado SSL, copias de seguridad automáticas, soporte técnico 24/7 y garantía de uptime del 99.9%.</p>
+                            </div>
+
+                            <div className="bg-white rounded-lg shadow-md p-6">
+                                <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Puedo cambiar de plan después?</h3>
+                                <p className="text-gray-600">Sí, puedes actualizar tu plan en cualquier momento. Solo pagas la diferencia y obtienes todas las características adicionales.</p>
+                            </div>
+
+                            <div className="bg-white rounded-lg shadow-md p-6">
+                                <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Cuánto tiempo toma desarrollar mi sitio web?</h3>
+                                <p className="text-gray-600">El tiempo de desarrollo varía según el plan: Básico (5-7 días), Medio (10-14 días), Avanzado (15-21 días), Premium (21-30 días).</p>
+                            </div>
+
                         </div>
 
-                        <div className="bg-white rounded-lg shadow-md p-6">
-                            <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Cuánto tiempo toma desarrollar mi sitio web?</h3>
-                            <p className="text-gray-600">El tiempo de desarrollo varía según el plan: Básico (5-7 días), Medio (10-14 días), Avanzado (15-21 días), Premium (21-30 días).</p>
+                        <div className="text-center mt-12">
+                            <button
+                                onClick={handleContactAction}
+                                className="bg-[#25a86b] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#1a8a54] transform hover:scale-105 transition-all duration-300 shadow-lg"
+                            >
+                                ¿Tienes más preguntas? Contáctanos
+                            </button>
                         </div>
-
                     </div>
-
-                    <div className="text-center mt-12">
-                        <button
-                            onClick={handleContactAction}
-                            className="bg-[#25a86b] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#1a8a54] transform hover:scale-105 transition-all duration-300 shadow-lg"
-                        >
-                            ¿Tienes más preguntas? Contáctanos
-                        </button>
-                    </div>
-                </div>
-            </section>
-        </div>
+                </section>
+            </div>
+        </>
     );
 };
 

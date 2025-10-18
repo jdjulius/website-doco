@@ -185,7 +185,7 @@ const HeroSection: React.FC = () => {
                                 onClick={handleVerPlanes}
                                 className="group bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white px-8 py-4 rounded-xl text-lg font-semibold hover:from-[#1fa876] hover:to-[#25a86b] hover:shadow-xl hover:shadow-[#25a86b]/25 transform hover:-translate-y-1 transition-all duration-300 text-center cursor-pointer flex items-center justify-center"
                             >
-                                <i className="fi fi-ss-layers mr-3 text-white"></i>
+                                <i className="fi fi-ss-credit-card mr-3 text-white"></i>
                                 Ver Nuestros Planes
                                 <svg className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
@@ -193,9 +193,9 @@ const HeroSection: React.FC = () => {
                             </button>
                             <a
                                 href="/portafolio"
-                                className="group border-2 border-[#25a86b] text-[#25a86b] px-8 py-4 rounded-xl text-lg font-semibold hover:bg-[#25a86b] hover:text-white hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 text-center flex items-center justify-center backdrop-blur-sm"
+                                className="group border-2 border-[#25a86b] text-[#25a86b] px-8 py-4 rounded-xl text-lg font-semibold hover:bg-[#25a86b] hover:text-white hover:shadow-xl hover:shadow-[#25a86b]/30 hover:border-[#1fa876] transform hover:-translate-y-1 hover:scale-105 transition-all duration-300 text-center flex items-center justify-center backdrop-blur-sm focus:ring-4 focus:ring-[#25a86b]/20 focus:bg-[#25a86b] focus:text-white"
                             >
-                                <i className="fi fi-ss-folder mr-3 text-[#25a86b] group-hover:text-white"></i>
+                                <i className="fi fi-ss-folder mr-3 text-[#25a86b] group-hover:text-white group-focus:text-white"></i>
                                 Ver Portafolio
                                 <svg className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />

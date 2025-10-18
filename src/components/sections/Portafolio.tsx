@@ -33,8 +33,8 @@ const Portafolio: React.FC = () => {
                 }
             },
             {
-                threshold: 0.2,
-                rootMargin: '0px 0px -50px 0px'
+                threshold: 0.05,
+                rootMargin: '0px 0px 200px 0px'
             }
         );
 
@@ -52,7 +52,7 @@ const Portafolio: React.FC = () => {
     const handleProjectClick = (projectTitle: string, projectUrl?: string) => {
         console.log('Botón clickeado:', projectTitle); // Para debug
         trackPortfolioView(projectTitle);
-        
+
         // Si el proyecto tiene URL específica, usarla; si no, usar la URL por defecto
         const url = projectUrl || 'https://vitalis-clinic-health-hub.lovable.app';
         window.open(url, '_blank');
@@ -282,7 +282,7 @@ const Portafolio: React.FC = () => {
     return (
         <section ref={sectionRef} id="portafolio" className="py-20 bg-white">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className={`text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+                <div className={`text-center mb-16 transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                     <h2 className="text-4xl md:text-5xl font-bold mb-4">
                         <span className="text-gray-900">Proyectos</span>
                         <span className="block text-[#25a86b]">Creados</span>
@@ -294,11 +294,11 @@ const Portafolio: React.FC = () => {
                 </div>
 
                 {/* Proyectos con diseño del PortfolioShowcase adaptado a colores claros */}
-                <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{transitionDelay: '400ms'}}>
+                <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '200ms' }}>
                     {projects.map((project, index) => (
                         <div
                             key={project.id}
-                            className="group relative bg-white backdrop-blur-xl rounded-3xl overflow-hidden border border-gray-200 hover:border-[#25a86b]/50 transition-all duration-500 hover:scale-105 hover:-translate-y-2 shadow-lg hover:shadow-xl"
+                            className="group relative bg-white backdrop-blur-xl rounded-3xl overflow-hidden border border-gray-200 hover:border-[#25a86b]/50 transition-all duration-300 hover:scale-105 hover:-translate-y-2 shadow-lg hover:shadow-xl"
                             onMouseEnter={() => setActiveProject(project.id)}
                             onMouseLeave={() => setActiveProject(null)}
                         >
@@ -307,10 +307,10 @@ const Portafolio: React.FC = () => {
                                 <img
                                     src={project.image}
                                     alt={project.title}
-                                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
-                                
+
                                 {/* Badge de categoría */}
                                 <div className="absolute top-4 left-4 px-3 py-1 bg-gradient-to-r from-[#25a86b] to-[#1a8a54] rounded-full text-white text-xs font-medium">
                                     {project.category}
@@ -363,16 +363,15 @@ const Portafolio: React.FC = () => {
                             </div>
 
                             {/* Efecto de brillo animado */}
-                            <div className={`absolute inset-0 bg-gradient-to-r from-[#25a86b]/5 via-transparent to-[#25a86b]/5 transition-opacity duration-300 pointer-events-none ${
-                                activeProject === project.id ? 'opacity-100' : 'opacity-0'
-                            }`}></div>
+                            <div className={`absolute inset-0 bg-gradient-to-r from-[#25a86b]/5 via-transparent to-[#25a86b]/5 transition-opacity duration-300 pointer-events-none ${activeProject === project.id ? 'opacity-100' : 'opacity-0'
+                                }`}></div>
                         </div>
                     ))}
                 </div>
 
                 {/* Modal del visualizador de imágenes */}
                 {isImageViewerOpen && (
-                    <div 
+                    <div
                         className="fixed inset-0 bg-black/95 z-50 flex items-center justify-center"
                         onClick={closeImageViewer}
                     >
@@ -424,9 +423,9 @@ const Portafolio: React.FC = () => {
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                             </svg>
                         </button>
-                        
+
                         {/* Container con scroll para la imagen */}
-                        <div 
+                        <div
                             ref={imageContainerRef}
                             className="w-full h-full overflow-auto p-4 pt-16 flex justify-center items-center"
                             onClick={(e) => e.stopPropagation()}
