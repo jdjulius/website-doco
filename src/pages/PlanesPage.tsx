@@ -75,10 +75,10 @@ const PlanesPage: React.FC = () => {
     const planComparison = [
         {
             feature: "Precio",
-            basico: "Q2,300",
-            medio: "Q3,500",
-            avanzado: "Q5,400",
-            premium: "Q7,750"
+            basico: "$299",
+            medio: "$449",
+            avanzado: "$699",
+            premium: "$999"
         },
         {
             feature: "Número de Páginas",

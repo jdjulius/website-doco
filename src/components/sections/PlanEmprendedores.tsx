@@ -88,7 +88,7 @@ const PlanEmprendedores: React.FC = () => {
               </div>
 
               <div className="text-center mb-8">
-                <div className="text-5xl font-bold text-[#25a86b] mb-2">Q2,300</div>
+                <div className="text-5xl font-bold text-[#25a86b] mb-2">$250</div>
                 <div className="text-gray-500">Pago único</div>
                 <div className="text-sm text-[#25a86b] font-medium mt-1">Sin mensualidades</div>
               </div>
@@ -123,6 +123,18 @@ const PlanEmprendedores: React.FC = () => {
                     <span className="text-white text-xs">✓</span>
                   </div>
                   <span className="text-gray-700">SEO básico incluido</span>
+                </div>
+                <div className="flex items-center space-x-3">
+                  <div className="w-5 h-5 bg-[#25a86b] rounded-full flex items-center justify-center">
+                    <span className="text-white text-xs">✓</span>
+                  </div>
+                  <span className="text-gray-700">Certificado SSL incluido</span>
+                </div>
+                <div className="flex items-center space-x-3">
+                  <div className="w-5 h-5 bg-[#25a86b] rounded-full flex items-center justify-center">
+                    <span className="text-white text-xs">✓</span>
+                  </div>
+                  <span className="text-gray-700">1 correo corporativo</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <div className="w-5 h-5 bg-[#25a86b] rounded-full flex items-center justify-center">

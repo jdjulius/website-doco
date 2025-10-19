@@ -104,11 +104,9 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
 
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Starter</h3>
                             <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
-                                Q2,300
+                                $299
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
-                            </div>
-
-                            {/* Features list with improved styling */}
+                            </div>                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -186,11 +184,9 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
 
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Professional</h3>
                             <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
-                                Q3,500
+                                $449
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
-                            </div>
-
-                            {/* Features list with improved styling */}
+                            </div>                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -279,11 +275,9 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
 
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Enterprise</h3>
                             <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
-                                Q5,400
+                                $699
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
-                            </div>
-
-                            {/* Features list with improved styling */}
+                            </div>                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -361,11 +355,9 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
 
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Ultimate</h3>
                             <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
-                                Q7,750
+                                $999
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
-                            </div>
-
-                            {/* Features list with improved styling */}
+                            </div>                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">

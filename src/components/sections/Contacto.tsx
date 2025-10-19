@@ -134,11 +134,11 @@ const Contacto: React.FC<ContactoProps> = ({
                                     }}
                                 >
                                     <option value="">Selecciona un plan</option>
-                                    <option value="Web Starter">Web Starter - Q2,300</option>
-                                    <option value="Web Professional">Web Professional - Q3,500</option>
-                                    <option value="Web Enterprise">Web Enterprise - Q5,400 (Más Popular)</option>
-                                    <option value="Web Ultimate">Web Ultimate - Q7,750</option>
-                                    <option value="Plan Emprendedores">Plan Emprendedores</option>
+                                    <option value="Plan Emprendedores">Plan Emprendedores - $250</option>
+                                    <option value="Web Starter">Web Starter - $299</option>
+                                    <option value="Web Professional">Web Professional - $449</option>
+                                    <option value="Web Enterprise">Web Enterprise - $699 (Más Popular)</option>
+                                    <option value="Web Ultimate">Web Ultimate - $999</option>
                                     <option value="Consulta Personalizada">Consulta Personalizada</option>
                                 </select>
                             </div>
