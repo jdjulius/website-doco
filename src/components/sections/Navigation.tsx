@@ -44,7 +44,7 @@ const Navigation: React.FC = () => {
                     }`}>
                     {/* Ultra Modern Logo */}
                     <div className="flex items-center">
-                        <Link to="/" className="flex items-center space-x-3 group">
+                        <Link to="/" onClick={handleScrollToTop} className="flex items-center space-x-3 group">
                             <div className="relative">
                                 <img
                                     src="/svgdcode.svg"
