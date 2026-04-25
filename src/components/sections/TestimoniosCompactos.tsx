@@ -161,7 +161,7 @@ const TestimoniosCompactos: React.FC = () => {
                                                 {/* Avatar with initials */}
                                                 <div className="w-12 h-12 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] rounded-full mx-auto mb-3 flex items-center justify-center shadow-md">
                                                     <span className="text-white font-bold text-sm">
-                                                        {testimonial.name.split(' ').map(n => n[0]).join('')}
+                                                        {testimonial.name.split(' ').filter(n => n.length > 0).map(n => n[0]).join('')}
                                                     </span>
                                                 </div>
                                                 

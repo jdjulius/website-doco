@@ -40,7 +40,7 @@ const TecnologiaPage: React.FC = () => {
                                     animationDuration: `${2 + Math.random() * 2}s`
                                 }}
                             >
-                                {['</>', '{}', '[]', '<>', '//', '==', '=>', '&&'][Math.floor(Math.random() * 8)]}
+                                {(() => { const s = ['</>', '{}', '[]', '<>', '//', '==', '=>', '&&']; return s[Math.floor(Math.random() * s.length)]; })()}
                             </div>
                         ))}
                     </div>
