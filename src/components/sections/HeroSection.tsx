@@ -264,7 +264,7 @@ const HeroSection: React.FC = () => {
                             </div>
 
                             {/* Partículas de código */}
-                            {[...Array(8)].map((_, i) => (
+                            {(['</', '{ }', '/>', '===', '=>', '( )', '[ ]', '++']).map((symbol, i) => (
                                 <div
                                     key={i}
                                     className="absolute text-[#25a86b]/30 font-mono text-xs animate-ping"
@@ -275,7 +275,7 @@ const HeroSection: React.FC = () => {
                                         animationDuration: '2s'
                                     }}
                                 >
-                                    {['</', '{ }', '/>', '===', '=>', '( )', '[ ]', '++'][i]}
+                                    {symbol}
                                 </div>
                             ))}
 
