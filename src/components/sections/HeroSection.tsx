@@ -149,15 +149,18 @@ const HeroSection: React.FC = () => {
                         {/* Título principal con efectos */}
                         <h1 className={`text-5xl md:text-6xl lg:text-7xl font-bold mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.2s' : '0s' }}>
                             <span className="text-[#2f3240] block mb-2">
-                                Transformamos
+                                Páginas web
                             </span>
                             <span className="bg-gradient-to-r from-[#25a86b] via-[#1fa876] to-[#25a86b] bg-clip-text text-transparent block">
-                                Ideas en Webs
-                            </span>
-                            <span className="text-[#2f3240] block">
-                                Exitosas
+                                profesionales
                             </span>
                         </h1>
+
+                        {/* Precio destacado */}
+                        <div className={`inline-flex items-center gap-3 bg-[#25a86b]/10 border border-[#25a86b]/30 rounded-2xl px-5 py-3 mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.35s' : '0s' }}>
+                            <span className="text-3xl font-bold text-[#25a86b]">Desde $299</span>
+                            <span className="text-gray-500 font-medium">· pago único · hosting incluido</span>
+                        </div>
 
                         {/* Descripción mejorada */}
                         <p className={`text-xl text-gray-600 mb-8 max-w-2xl leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>

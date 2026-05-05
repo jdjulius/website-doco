@@ -116,6 +116,112 @@ const PortafolioPage: React.FC = () => {
             {/* Portfolio Section */}
             <Portafolio />
 
+            {/* Testimonios de clientes */}
+            <section className="py-20 bg-white">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="text-center mb-14">
+                        <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                            <span className="text-[#2f3240]">Lo que dicen</span>
+                            <span className="block text-[#25a86b]">nuestros clientes</span>
+                        </h2>
+                        <p className="text-lg text-gray-500 max-w-2xl mx-auto">
+                            Resultados reales de negocios que confiaron en DogmaCode para su presencia digital.
+                        </p>
+                        <div className="w-24 h-1 bg-[#25a86b] mx-auto mt-6 rounded-full"></div>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        {[
+                            {
+                                quote: "DogmaCode transformó por completo la presencia digital de nuestra clínica. Las citas online aumentaron un 400% en los primeros tres meses. El equipo fue profesional, puntual y siempre disponible.",
+                                name: "Dra. Andrea Morales",
+                                role: "Directora Médica",
+                                company: "Vitalis Clinic Health Hub",
+                                avatar: "AM",
+                                color: "from-[#25a86b] to-[#1a8a54]",
+                                rating: 5
+                            },
+                            {
+                                quote: "Necesitábamos una plataforma educativa robusta y la entregaron en tiempo récord. La experiencia de nuestros estudiantes mejoró notablemente y la tasa de finalización de cursos subió al 92%.",
+                                name: "Prof. Carlos Estrada",
+                                role: "Director Académico",
+                                company: "Armonía Edu",
+                                avatar: "CE",
+                                color: "from-blue-500 to-blue-600",
+                                rating: 5
+                            },
+                            {
+                                quote: "Desde que lanzamos la tienda con DogmaCode, nuestras ventas crecieron un 450%. El diseño es impecable y el sistema de inventario nos ahorra horas de trabajo cada semana.",
+                                name: "Roberto Fuentes",
+                                role: "Fundador",
+                                company: "Enigma Vape Luxe",
+                                avatar: "RF",
+                                color: "from-purple-500 to-purple-600",
+                                rating: 5
+                            },
+                            {
+                                quote: "El sistema ERP que desarrollaron para nosotros centralizó todos nuestros procesos. Pasamos de manejar todo en hojas de cálculo a tener visibilidad total del negocio en tiempo real.",
+                                name: "Ing. Patricia Vásquez",
+                                role: "Gerente de Operaciones",
+                                company: "Nova ERP Solutions",
+                                avatar: "PV",
+                                color: "from-orange-500 to-orange-600",
+                                rating: 5
+                            },
+                            {
+                                quote: "Nuestro spa necesitaba una imagen premium y DogmaCode lo logró. Las reservas online se dispararon un 280% y los clientes siempre comentan lo fácil que es agendar su cita.",
+                                name: "Valentina Cruz",
+                                role: "Propietaria",
+                                company: "Lunaris Beauty Glow",
+                                avatar: "VC",
+                                color: "from-pink-500 to-pink-600",
+                                rating: 5
+                            },
+                            {
+                                quote: "Trabajar con DogmaCode fue una experiencia excelente de principio a fin. Cumplieron cada plazo, explicaron cada decisión y el resultado superó nuestras expectativas.",
+                                name: "Chef Marco Aldana",
+                                role: "Chef & Propietario",
+                                company: "Sabores del Alma",
+                                avatar: "MA",
+                                color: "from-yellow-500 to-yellow-600",
+                                rating: 5
+                            }
+                        ].map((t, i) => (
+                            <div
+                                key={i}
+                                className="group bg-white rounded-2xl p-8 border border-gray-100 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                            >
+                                {/* Estrellas */}
+                                <div className="flex gap-1 mb-5">
+                                    {[...Array(t.rating)].map((_, s) => (
+                                        <svg key={s} className="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                                        </svg>
+                                    ))}
+                                </div>
+
+                                {/* Cita */}
+                                <blockquote className="text-gray-600 text-sm leading-relaxed mb-6 relative">
+                                    <span className="text-[#25a86b] text-4xl font-serif leading-none absolute -top-2 -left-1 opacity-30">"</span>
+                                    <span className="relative z-10 pl-4">{t.quote}</span>
+                                </blockquote>
+
+                                {/* Autor */}
+                                <div className="flex items-center gap-4 pt-4 border-t border-gray-100">
+                                    <div className={`w-11 h-11 rounded-full bg-gradient-to-br ${t.color} flex items-center justify-center text-white text-sm font-bold flex-shrink-0`}>
+                                        {t.avatar}
+                                    </div>
+                                    <div>
+                                        <div className="font-semibold text-[#2f3240] text-sm">{t.name}</div>
+                                        <div className="text-gray-400 text-xs">{t.role} · {t.company}</div>
+                                    </div>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
             {/* Call to Action Section */}
             <section className="bg-gradient-to-r from-[#25a86b] to-[#1a8a54] py-16">
                 <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

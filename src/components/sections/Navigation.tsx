@@ -290,32 +290,6 @@ const Navigation: React.FC = () => {
                                     </span>
                                     <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] opacity-0 group-hover:opacity-100 transition-all duration-300 rounded-2xl transform scale-x-0 group-hover:scale-x-100 origin-left"></div>
                                 </Link>
-                                <a
-                                    href="#servicios"
-                                    onClick={closeMenu}
-                                    className="block px-6 py-4 text-[#2f3240] hover:text-white rounded-2xl font-semibold transition-all duration-300 group overflow-hidden hover:scale-105 hover:shadow-lg hover:shadow-[#25a86b]/25 relative"
-                                >
-                                    <span className="relative z-10 flex items-center justify-between">
-                                        <span>Servicios</span>
-                                        <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                                        </svg>
-                                    </span>
-                                    <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] opacity-0 group-hover:opacity-100 transition-all duration-300 rounded-2xl transform scale-x-0 group-hover:scale-x-100 origin-left"></div>
-                                </a>
-                                <a
-                                    href="#nuestro-proceso"
-                                    onClick={closeMenu}
-                                    className="block px-6 py-4 text-[#2f3240] hover:text-white rounded-2xl font-semibold transition-all duration-300 group overflow-hidden hover:scale-105 hover:shadow-lg hover:shadow-[#25a86b]/25 relative"
-                                >
-                                    <span className="relative z-10 flex items-center justify-between">
-                                        <span>Proceso</span>
-                                        <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                                        </svg>
-                                    </span>
-                                    <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] opacity-0 group-hover:opacity-100 transition-all duration-300 rounded-2xl transform scale-x-0 group-hover:scale-x-100 origin-left"></div>
-                                </a>
                                 <Link
                                     to="/planes"
                                     onClick={() => { closeMenu(); handleScrollToTop(); }}
@@ -425,32 +399,6 @@ const Navigation: React.FC = () => {
                                     {location.pathname !== '/portafolio' && (
                                         <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] opacity-0 group-hover:opacity-100 transition-all duration-300 rounded-2xl transform scale-x-0 group-hover:scale-x-100 origin-left"></div>
                                     )}
-                                </Link>
-                                <Link
-                                    to="/#servicios"
-                                    onClick={closeMenu}
-                                    className="block px-6 py-4 text-[#2f3240] hover:text-white rounded-2xl font-semibold transition-all duration-300 group overflow-hidden hover:scale-105 hover:shadow-lg hover:shadow-[#25a86b]/25 relative"
-                                >
-                                    <span className="relative z-10 flex items-center justify-between">
-                                        <span>Servicios</span>
-                                        <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                                        </svg>
-                                    </span>
-                                    <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] opacity-0 group-hover:opacity-100 transition-all duration-300 rounded-2xl transform scale-x-0 group-hover:scale-x-100 origin-left"></div>
-                                </Link>
-                                <Link
-                                    to="/#nuestro-proceso"
-                                    onClick={closeMenu}
-                                    className="block px-6 py-4 text-[#2f3240] hover:text-white rounded-2xl font-semibold transition-all duration-300 group overflow-hidden hover:scale-105 hover:shadow-lg hover:shadow-[#25a86b]/25 relative"
-                                >
-                                    <span className="relative z-10 flex items-center justify-between">
-                                        <span>Proceso</span>
-                                        <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                                        </svg>
-                                    </span>
-                                    <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] opacity-0 group-hover:opacity-100 transition-all duration-300 rounded-2xl transform scale-x-0 group-hover:scale-x-100 origin-left"></div>
                                 </Link>
                                 <Link
                                     to="/planes"

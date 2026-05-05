@@ -89,9 +89,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["React", "TypeScript", "Testing"],
             metrics: {
-                efficiency: "+300%",
-                bugs: "-85%",
-                quality: "99.8%"
+                tipo: "App web",
+                entrega: "4 semanas",
+                estado: "En producción"
             },
             url: "https://qualyzer-elevate-qa.vercel.app/"
         },
@@ -103,9 +103,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["React", "Charts.js", "Analytics"],
             metrics: {
-                growth: "+250%",
-                insights: "500+",
-                accuracy: "99.5%"
+                tipo: "Dashboard",
+                entrega: "3 semanas",
+                estado: "En producción"
             },
             url: "https://qualyzer-growth-hub.vercel.app/"
         },
@@ -117,9 +117,9 @@ const Portafolio: React.FC = () => {
             image: "/portafolio/clinica.png",
             tags: ["React", "Node.js", "Stripe"],
             metrics: {
-                patients: "+400%",
-                efficiency: "+200%",
-                satisfaction: "4.9/5"
+                tipo: "Sistema médico",
+                citas: "Online 24/7",
+                calificación: "4.9 / 5"
             },
             url: "https://vitalis-clinic-health-hub.vercel.app/"
         },
@@ -131,9 +131,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["Vue.js", "PHP", "MySQL"],
             metrics: {
-                appointments: "+350%",
-                pets: "1000+",
-                reviews: "4.8/5"
+                tipo: "Sitio + citas",
+                mascotas: "Registro digital",
+                calificación: "4.8 / 5"
             },
             url: "https://vetnova-happy-paws.vercel.app/"
         },
@@ -145,9 +145,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["Next.js", "Tailwind", "Booking"],
             metrics: {
-                bookings: "+280%",
-                customers: "+190%",
-                retention: "85%"
+                tipo: "Sitio + reservas",
+                pagos: "Integrados",
+                entrega: "3 semanas"
             },
             url: "https://lunaris-beauty-glow.vercel.app/"
         },
@@ -159,9 +159,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["React", "PostgreSQL", "Docker"],
             metrics: {
-                efficiency: "+400%",
-                processes: "50+",
-                users: "500+"
+                tipo: "ERP a medida",
+                módulos: "8 módulos",
+                usuarios: "Multi-usuario"
             },
             url: "https://nova-erp-solutions-web.vercel.app/"
         },
@@ -173,9 +173,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["React", "LMS", "Video"],
             metrics: {
-                students: "+600%",
-                courses: "100+",
-                completion: "92%"
+                tipo: "Plataforma LMS",
+                cursos: "100+ cursos",
+                completación: "92% promedio"
             },
             url: "https://armonia-edu-web.vercel.app/"
         },
@@ -187,9 +187,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["Vue.js", "Streaming", "Calendar"],
             metrics: {
-                students: "+220%",
-                classes: "50+",
-                engagement: "95%"
+                tipo: "Sitio + streaming",
+                clases: "50+ clases",
+                modalidad: "Virtual y presencial"
             },
             url: "https://eduescena-teatro-educativo.vercel.app/"
         },
@@ -201,9 +201,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["React", "Firebase", "Wearables"],
             metrics: {
-                members: "+350%",
-                workouts: "10k+",
-                retention: "88%"
+                tipo: "App + membresías",
+                tracking: "Progreso en tiempo real",
+                entrega: "5 semanas"
             },
             url: "https://ironcore-power-pulse.vercel.app/"
         },
@@ -215,9 +215,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["React", "Community", "Training"],
             metrics: {
-                athletes: "+280%",
-                wods: "500+",
-                performance: "+45%"
+                tipo: "Sitio + comunidad",
+                wods: "500+ WODs",
+                entrega: "4 semanas"
             },
             url: "https://forgebox-strength-hub.vercel.app/"
         },
@@ -229,9 +229,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["WordPress", "WooCommerce", "Delivery"],
             metrics: {
-                orders: "+320%",
-                revenue: "+280%",
-                ratings: "4.9/5"
+                tipo: "Sitio + delivery",
+                menú: "Digital interactivo",
+                calificación: "4.9 / 5"
             },
             url: "https://sabores-del-alma-web.vercel.app/"
         },
@@ -243,9 +243,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["Shopify", "Payment", "Inventory"],
             metrics: {
-                sales: "+450%",
-                products: "200+",
-                members: "1.2k+"
+                tipo: "Tienda online",
+                productos: "200+ productos",
+                pagos: "Multi-método"
             },
             url: "https://enigma-vape-luxe.vercel.app/"
         },
@@ -257,9 +257,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["Next.js", "Gallery", "Booking"],
             metrics: {
-                appointments: "+380%",
-                portfolio: "500+",
-                clients: "800+"
+                tipo: "Sitio + galería",
+                portafolio: "500+ trabajos",
+                citas: "Reservas online"
             },
             url: "https://obsidian-ink-studio.vercel.app/"
         },
@@ -271,9 +271,9 @@ const Portafolio: React.FC = () => {
             image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
             tags: ["React", "Booking", "CRM"],
             metrics: {
-                bookings: "+290%",
-                occupancy: "95%",
-                satisfaction: "4.8/5"
+                tipo: "Sistema hotelero",
+                ocupación: "95% promedio",
+                calificación: "4.8 / 5"
             },
             url: "https://stay-scribe-genius.vercel.app/"
         }

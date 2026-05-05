@@ -51,7 +51,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                 </div>
             </div>
 
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                 {/* Modern Header */}
                 <div className={`text-center mb-20 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`}>
 
@@ -67,7 +67,10 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     <p className={`text-lg text-gray-600 max-w-6xl mx-auto mb-8 leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
                         Ya sea que necesites una página básica o una solución corporativa completa, tenemos la opción perfecta para ti.
                         <span className="block text-[#25a86b] font-semibold mt-2">
-                            Cada plan incluye hosting gratuito, diseño profesional y acompañamiento experto.
+                            Cada plan incluye hosting gratuito el primer año, diseño profesional y acompañamiento experto.
+                        </span>
+                        <span className="block text-gray-500 text-sm mt-1">
+                            * A partir del segundo año, el hosting tiene un costo de renovación anual. Consulta con nosotros para más detalles.
                         </span>
                     </p>
 
@@ -88,9 +91,55 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     </div>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
-                    {/* Plan Básico */}
-                    <div className={`relative group bg-gradient-to-br from-white to-gray-50/50 backdrop-blur-lg border border-gray-200/60 rounded-2xl p-8 hover:border-[#25a86b]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#25a86b]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
+                {/* Plan Emprendedores - Card destacada */}
+                <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6 max-w-[1600px] mx-auto">
+                    {/* Plan Emprendedores */}
+                    <div className={`relative group bg-gradient-to-br from-[#25a86b]/10 via-white to-[#1a8a54]/5 backdrop-blur-lg border-2 border-[#25a86b]/30 rounded-2xl p-6 hover:border-[#25a86b]/60 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#25a86b]/15 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.55s' : '0s' }}>
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b]/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+
+                        <div className="relative z-10 text-center flex-1">
+                            <div className="inline-flex items-center px-3 py-1 rounded-full bg-[#25a86b]/15 text-[#25a86b] text-sm font-medium mb-4">
+                                <span className="w-2 h-2 bg-[#25a86b] rounded-full mr-2"></span>
+                                Emprendedor
+                            </div>
+
+                            <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Emprendedor</h3>
+                            <div className="text-4xl font-bold text-[#25a86b] mb-1 transition-all duration-300 group-hover:scale-110">
+                                $250
+                                <span className="text-lg text-gray-500 font-normal">/único pago</span>
+                            </div>
+                            <div className="text-xs text-gray-400 mb-6">≈ Q1,950 GTQ</div>
+
+                            <ul className="text-left space-y-3 mb-8">
+                                {[
+                                    'Sitio web profesional responsive',
+                                    'Diseño mobile-first',
+                                    'Formulario de contacto',
+                                    'Optimización SEO básica',
+                                    'Velocidad de carga optimizada',
+                                    '1 año de hosting gratuito',
+                                    'Certificado SSL incluido',
+                                    'Soporte técnico incluido',
+                                ].map((item, i) => (
+                                    <li key={item} className={`flex items-center group-hover:translate-x-1 transition-transform duration-300`} style={{ transitionDelay: `${i * 25}ms` }}>
+                                        <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                                            <span className="text-green-600 text-sm font-bold">✓</span>
+                                        </div>
+                                        <span className="text-gray-700 text-sm">{item}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+
+                        <button
+                            onClick={() => handlePlanSelection('Plan Emprendedores')}
+                            className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
+                        >
+                            <span className="relative z-10">Elegir Web Emprendedor</span>
+                            <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        </button>
+                    </div>
+                    <div className={`relative group bg-gradient-to-br from-white to-gray-50/50 backdrop-blur-lg border border-gray-200/60 rounded-2xl p-6 hover:border-[#25a86b]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#25a86b]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.6s' : '0s' }}>
                         {/* Glow effect background */}
                         <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b]/5 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
 
@@ -103,10 +152,12 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             </div>
 
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Starter</h3>
-                            <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
+                            <div className={`text-4xl font-bold text-[#25a86b] mb-1 transition-all duration-300 group-hover:scale-110 }`}>
                                 $299
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
-                            </div>                            {/* Features list with improved styling */}
+                            </div>
+                            <div className="text-xs text-gray-400 mb-6">≈ Q2,330 GTQ</div>
+                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -170,7 +221,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     </div>
 
                     {/* Plan Medio */}
-                    <div className={`relative group bg-gradient-to-br from-white to-blue-50/30 backdrop-blur-lg border border-blue-200/60 rounded-2xl p-8 hover:border-[#25a86b]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#25a86b]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.7s' : '0s' }}>
+                    <div className={`relative group bg-gradient-to-br from-white to-blue-50/30 backdrop-blur-lg border border-blue-200/60 rounded-2xl p-6 hover:border-[#25a86b]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#25a86b]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.7s' : '0s' }}>
                         {/* Glow effect background */}
                         <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b]/5 to-blue-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
 
@@ -183,10 +234,12 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             </div>
 
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Professional</h3>
-                            <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
+                            <div className={`text-4xl font-bold text-[#25a86b] mb-1 transition-all duration-300 group-hover:scale-110 }`}>
                                 $449
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
-                            </div>                            {/* Features list with improved styling */}
+                            </div>
+                            <div className="text-xs text-gray-400 mb-6">≈ Q3,500 GTQ</div>
+                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -256,7 +309,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     </div>
 
                     {/* Plan Avanzado */}
-                    <div className={`relative group bg-gradient-to-br from-white to-purple-50/30 backdrop-blur-lg border-2 border-[#25a86b]/30 rounded-2xl p-8 hover:border-[#25a86b]/60 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-xl hover:shadow-2xl hover:shadow-[#25a86b]/20 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.8s' : '0s' }}>
+                    <div className={`relative group bg-gradient-to-br from-white to-purple-50/30 backdrop-blur-lg border-2 border-[#25a86b]/30 rounded-2xl p-6 hover:border-[#25a86b]/60 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-xl hover:shadow-2xl hover:shadow-[#25a86b]/20 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.8s' : '0s' }}>
                         {/* Popular badge */}
                         <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg">
                             Más Popular
@@ -274,10 +327,12 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             </div>
 
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Enterprise</h3>
-                            <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
+                            <div className={`text-4xl font-bold text-[#25a86b] mb-1 transition-all duration-300 group-hover:scale-110 }`}>
                                 $699
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
-                            </div>                            {/* Features list with improved styling */}
+                            </div>
+                            <div className="text-xs text-gray-400 mb-6">≈ Q5,450 GTQ</div>
+                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">
@@ -341,7 +396,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                     </div>
 
                     {/* Plan Premium */}
-                    <div className={`relative group bg-gradient-to-br from-white to-yellow-50/30 backdrop-blur-lg border border-yellow-200/60 rounded-2xl p-8 hover:border-[#25a86b]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#25a86b]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.9s' : '0s' }}>
+                    <div className={`relative group bg-gradient-to-br from-white to-yellow-50/30 backdrop-blur-lg border border-yellow-200/60 rounded-2xl p-6 hover:border-[#25a86b]/50 transition-all duration-500 flex flex-col hover:scale-105 hover:-translate-y-4 shadow-lg hover:shadow-2xl hover:shadow-[#25a86b]/10 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.9s' : '0s' }}>
                         {/* Glow effect background */}
                         <div className="absolute inset-0 bg-gradient-to-br from-[#25a86b]/5 to-yellow-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
 
@@ -354,10 +409,12 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             </div>
 
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Ultimate</h3>
-                            <div className={`text-4xl font-bold text-[#25a86b] mb-6 transition-all duration-300 group-hover:scale-110 }`}>
+                            <div className={`text-4xl font-bold text-[#25a86b] mb-1 transition-all duration-300 group-hover:scale-110 }`}>
                                 $999
                                 <span className="text-lg text-gray-500 font-normal">/único pago</span>
-                            </div>                            {/* Features list with improved styling */}
+                            </div>
+                            <div className="text-xs text-gray-400 mb-6">≈ Q7,790 GTQ</div>
+                            {/* Features list with improved styling */}
                             <ul className="text-left space-y-3 mb-8">
                                 <li className="flex items-center group-hover:translate-x-1 transition-transform duration-300">
                                     <div className="w-5 h-5 bg-green-100 rounded-full flex items-center justify-center mr-3">

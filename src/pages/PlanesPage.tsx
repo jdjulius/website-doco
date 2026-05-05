@@ -75,128 +75,154 @@ const PlanesPage: React.FC = () => {
     const planComparison = [
         {
             feature: "Precio",
+            emprendedor: "$250",
             basico: "$299",
             medio: "$449",
             avanzado: "$699",
             premium: "$999"
         },
         {
-            feature: "Número de Páginas",
+            feature: "Precio en quetzales",
+            emprendedor: "≈ Q1,950",
+            basico: "≈ Q2,330",
+            medio: "≈ Q3,500",
+            avanzado: "≈ Q5,450",
+            premium: "≈ Q7,790"
+        },
+        {
+            feature: "Número de páginas",
+            emprendedor: "Hasta 3",
             basico: "Hasta 5",
             medio: "Hasta 8",
             avanzado: "Hasta 15",
             premium: "Ilimitadas"
         },
         {
-            feature: "Diseño Web Profesional",
+            feature: "Diseño web profesional",
+            emprendedor: "✓",
             basico: "✓",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Diseño Responsive (móvil y tablet)",
+            feature: "Diseño responsive (móvil y tablet)",
+            emprendedor: "✓",
             basico: "✓",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Formulario de Contacto Personalizado",
+            feature: "Formulario de contacto",
+            emprendedor: "✓",
             basico: "✓",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Optimización SEO Básica",
+            feature: "Optimización SEO",
+            emprendedor: "✓",
             basico: "✓",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "1 Año de Hosting Gratuito",
+            feature: "1 año de hosting gratuito",
+            emprendedor: "✓",
             basico: "✓",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Certificado SSL Incluido",
+            feature: "Certificado SSL",
+            emprendedor: "✓",
             basico: "✓",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Correos Corporativos",
+            feature: "Correos corporativos",
+            emprendedor: "1 cuenta",
             basico: "1 cuenta",
             medio: "5 cuentas",
             avanzado: "15 cuentas",
             premium: "25 cuentas"
         },
         {
-            feature: "Blog Integrado",
+            feature: "Integración WhatsApp",
+            emprendedor: "✗",
             basico: "✗",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Galería de Imágenes Profesional",
+            feature: "Blog integrado",
+            emprendedor: "✗",
             basico: "✗",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Integración Google Analytics",
+            feature: "Galería de imágenes",
+            emprendedor: "✗",
             basico: "✗",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Integración con WhatsApp",
+            feature: "Google Analytics",
+            emprendedor: "✗",
             basico: "✗",
             medio: "✓",
             avanzado: "✓",
             premium: "✓"
         },
         {
-            feature: "Tienda en Línea",
+            feature: "Tienda en línea",
+            emprendedor: "✗",
             basico: "✗",
             medio: "✗",
-            avanzado: "Avanzada (hasta 50 productos)",
-            premium: "Avanzada (productos ilimitados)"
+            avanzado: "Hasta 50 productos",
+            premium: "Productos ilimitados"
         },
         {
-            feature: "Panel de Administración",
+            feature: "Panel de administración",
+            emprendedor: "✗",
             basico: "✗",
             medio: "✗",
             avanzado: "Profesional",
             premium: "Avanzado"
         },
         {
-            feature: "Integración con Redes Sociales",
+            feature: "Integración redes sociales",
+            emprendedor: "✗",
             basico: "✗",
             medio: "✗",
-            avanzado: "Completa",
-            premium: "Completa"
+            avanzado: "✓",
+            premium: "✓"
         },
         {
-            feature: "Sitio Multilingüe",
+            feature: "Sitio multilingüe",
+            emprendedor: "✗",
             basico: "✗",
             medio: "✗",
             avanzado: "✗",
             premium: "✓"
         },
         {
-            feature: "Soporte Técnico",
+            feature: "Soporte técnico",
+            emprendedor: "Email",
             basico: "Email",
             medio: "Email + Chat",
-            avanzado: "Email + Chat + Teléfono",
+            avanzado: "Email + Chat + Tel.",
             premium: "24/7 Dedicado"
         }
     ];
@@ -304,80 +330,109 @@ const PlanesPage: React.FC = () => {
                 <Planes handlePlanSelection={handlePlanSelection} />
 
                 {/* Comparison Table Section */}
-                <section ref={comparativeRef} className="py-20 bg-white">
-                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                        <div className={`text-center mb-16 transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+                <section ref={comparativeRef} className="py-20 bg-gray-50">
+                    <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                        <div className={`text-center mb-14 transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
                             <h2 className="text-4xl md:text-5xl font-bold mb-4">
                                 <span className="text-[#2f3240]">Comparativa</span>
-                                <span className="block text-[#25a86b]">Detallada</span>
+                                <span className="block text-[#25a86b]">de Planes</span>
                             </h2>
-                            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                                Compara todas las características de nuestros planes para tomar la mejor decisión
+                            <p className="text-lg text-gray-500 max-w-2xl mx-auto">
+                                Todos los planes en una sola vista para que elijas sin dudas.
                             </p>
-                            <div className="w-24 h-1 bg-[#25a86b] mx-auto mt-6 rounded-full"></div>
                         </div>
 
                         <div className={`overflow-x-auto transition-all duration-1000 ${isComparativeVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: isComparativeVisible ? '0.2s' : '0s' }}>
-                            <table className="w-full bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200">
-                                <thead className="bg-[#25a86b] text-white">
-                                    <tr>
-                                        <th className="px-6 py-4 text-left font-semibold">Características</th>
-                                        <th className="px-6 py-4 text-center font-semibold">Web Starter</th>
-                                        <th className="px-6 py-4 text-center font-semibold">Web Professional</th>
-                                        <th className="px-6 py-4 text-center font-semibold">Web Enterprise</th>
-                                        <th className="px-6 py-4 text-center font-semibold bg-[#1a8a54]">Web Ultimate</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    {planComparison.map((row, index) => (
-                                        <tr
-                                            key={row.feature}
-                                            className={`border-b border-gray-100 hover:bg-gray-50 transition-colors ${index % 2 === 0 ? 'bg-gray-50/50' : 'bg-white'}`}
-                                        >
-                                            <td className="px-6 py-4 font-medium text-[#2f3240]">{row.feature}</td>
-                                            <td className="px-6 py-4 text-center">
-                                                {row.basico === '✓' ? (
-                                                    <span className="text-[#25a86b] text-xl">✓</span>
-                                                ) : row.basico === '✗' ? (
-                                                    <span className="text-red-500 text-xl">✗</span>
-                                                ) : (
-                                                    <span className="text-gray-700">{row.basico}</span>
-                                                )}
-                                            </td>
-                                            <td className="px-6 py-4 text-center">
-                                                {row.medio === '✓' ? (
-                                                    <span className="text-[#25a86b] text-xl">✓</span>
-                                                ) : row.medio === '✗' ? (
-                                                    <span className="text-red-500 text-xl">✗</span>
-                                                ) : (
-                                                    <span className="text-gray-700">{row.medio}</span>
-                                                )}
-                                            </td>
-                                            <td className="px-6 py-4 text-center">
-                                                {row.avanzado === '✓' ? (
-                                                    <span className="text-[#25a86b] text-xl">✓</span>
-                                                ) : row.avanzado === '✗' ? (
-                                                    <span className="text-red-500 text-xl">✗</span>
-                                                ) : (
-                                                    <span className="text-gray-700">{row.avanzado}</span>
-                                                )}
-                                            </td>
-                                            <td className="px-6 py-4 text-center bg-[#25a86b]/5">
-                                                {row.premium === '✓' ? (
-                                                    <span className="text-[#25a86b] text-xl">✓</span>
-                                                ) : row.premium === '✗' ? (
-                                                    <span className="text-red-500 text-xl">✗</span>
-                                                ) : (
-                                                    <span className="text-[#25a86b] font-medium">{row.premium}</span>
-                                                )}
-                                            </td>
+                            <div className="inline-block min-w-full align-middle">
+                                <table className="w-full text-sm border-collapse">
+
+                                    {/* ── CABECERA ── */}
+                                    <thead>
+                                        <tr className="border-b-2 border-gray-100">
+                                            <th className="w-52 px-5 py-5 text-left bg-white" />
+
+                                            <th className="px-4 py-5 text-center bg-white border-l border-gray-100">
+                                                <span className="block text-[11px] font-bold text-[#25a86b] uppercase tracking-wider mb-2">Emprendedor</span>
+                                                <span className="block text-xl font-black text-[#2f3240]">$250</span>
+                                                <span className="block text-xs text-gray-400 mt-1">≈ Q1,950</span>
+                                            </th>
+
+                                            <th className="px-4 py-5 text-center bg-white border-l border-gray-100">
+                                                <span className="block text-[11px] font-bold text-gray-400 uppercase tracking-wider mb-2">Starter</span>
+                                                <span className="block text-xl font-black text-[#2f3240]">$299</span>
+                                                <span className="block text-xs text-gray-400 mt-1">≈ Q2,330</span>
+                                            </th>
+
+                                            <th className="px-4 py-5 text-center bg-white border-l border-gray-100">
+                                                <span className="block text-[11px] font-bold text-blue-400 uppercase tracking-wider mb-2">Professional</span>
+                                                <span className="block text-xl font-black text-[#2f3240]">$449</span>
+                                                <span className="block text-xs text-gray-400 mt-1">≈ Q3,500</span>
+                                            </th>
+
+                                            <th className="px-4 py-5 text-center bg-white border-l border-gray-100">
+                                                <span className="block text-[11px] font-bold text-[#25a86b] uppercase tracking-wider mb-2">Enterprise</span>
+                                                <span className="block text-xl font-black text-[#2f3240]">$699</span>
+                                                <span className="block text-xs text-gray-400 mt-1">≈ Q5,450</span>
+                                            </th>
+
+                                            <th className="px-4 py-5 text-center bg-white border-l border-gray-100">
+                                                <span className="block text-[11px] font-bold text-yellow-500 uppercase tracking-wider mb-2">Ultimate</span>
+                                                <span className="block text-xl font-black text-[#2f3240]">$999</span>
+                                                <span className="block text-xs text-gray-400 mt-1">≈ Q7,790</span>
+                                            </th>
                                         </tr>
-                                    ))}
-                                </tbody>
-                            </table>
+                                    </thead>
+
+                                    {/* ── FILAS ── */}
+                                    <tbody className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                                        {planComparison
+                                            .filter(r => r.feature !== 'Precio' && r.feature !== 'Precio en quetzales')
+                                            .map((row, i, arr) => {
+                                                const isLast = i === arr.length - 1;
+                                                const isEven = i % 2 === 0;
+
+                                                const Check = ({ enterprise = false }) => (
+                                                    <span className={`inline-flex items-center justify-center w-7 h-7 rounded-full ${enterprise ? 'bg-white/20' : 'bg-[#25a86b]/10'}`}>
+                                                        <svg className={`w-4 h-4 ${enterprise ? 'text-white' : 'text-[#25a86b]'}`} fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24">
+                                                            <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                                                        </svg>
+                                                    </span>
+                                                );
+
+                                                const Dash = () => (
+                                                    <span className="inline-block w-5 h-0.5 bg-gray-200 rounded-full mx-auto" />
+                                                );
+
+                                                const Val = ({ v, enterprise = false }: { v: string; enterprise?: boolean }) => {
+                                                    if (v === '✓') return <Check enterprise={enterprise} />;
+                                                    if (v === '✗') return <Dash />;
+                                                    return <span className={`text-xs font-medium leading-tight ${enterprise ? 'text-white' : 'text-gray-600'}`}>{v}</span>;
+                                                };
+
+                                                return (
+                                                    <tr key={row.feature} className={`${isEven ? 'bg-white' : 'bg-gray-50/60'} ${!isLast ? 'border-b border-gray-100' : ''} hover:bg-gray-50 transition-colors`}>
+                                                        <td className="px-5 py-3.5 font-medium text-[#2f3240] text-xs">{row.feature}</td>
+                                                        <td className="px-2 py-3.5 text-center border-l border-gray-100"><Val v={row.emprendedor} /></td>
+                                                        <td className="px-2 py-3.5 text-center border-l border-gray-100"><Val v={row.basico} /></td>
+                                                        <td className="px-2 py-3.5 text-center border-l border-gray-100"><Val v={row.medio} /></td>
+                                                        <td className="px-2 py-3.5 text-center border-l border-gray-100"><Val v={row.avanzado} /></td>
+                                                        <td className="px-2 py-3.5 text-center border-l border-gray-100"><Val v={row.premium} /></td>
+                                                    </tr>
+                                                );
+                                            })}
+
+                                    </tbody>
+                                </table>
+                            </div>
                         </div>
+
+                        <p className="text-center text-xs text-gray-400 mt-5">
+                            * Todos los planes incluyen hosting gratuito el primer año. A partir del segundo año aplica costo de renovación anual.
+                        </p>
                     </div>
                 </section>
+
 
                 {/* Call to Action Section */}
                 <section className="bg-gradient-to-r from-[#25a86b] to-[#1a8a54] py-16">
