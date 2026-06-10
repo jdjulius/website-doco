@@ -156,29 +156,25 @@ const HeroSection: React.FC = () => {
                             </span>
                         </h1>
 
-                        {/* Precio destacado */}
-                        <div className={`inline-flex items-center gap-3 bg-[#25a86b]/10 border border-[#25a86b]/30 rounded-2xl px-5 py-3 mb-6 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.35s' : '0s' }}>
-                            <span className="text-3xl font-bold text-[#25a86b]">Desde $299</span>
-                            <span className="text-gray-500 font-medium">· pago único · hosting incluido</span>
-                        </div>
+                        {/* Descripción */}
+                        <p className={`text-xl text-gray-600 mb-8 max-w-2xl leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.35s' : '0s' }}>
+                            Diseñamos la presencia digital que tu marca merece —{' '}
+                            <span className="text-[#25a86b] font-semibold">a la medida, con un proceso cuidado</span> de principio a fin.
+                        </p>
 
-                        {/* Descripción mejorada */}
-                        <p className={`text-xl text-gray-600 mb-8 max-w-2xl leading-relaxed transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.4s' : '0s' }}>
-                            Creamos páginas web <span className="text-[#25a86b] font-semibold">modernas y profesionales</span> que
-                            impulsan tu negocio al siguiente nivel. Tu éxito digital comienza aquí.
-                        </p>                        {/* Stats rápidos */}
+                        {/* Stats de resultado */}
                         <div className={`grid grid-cols-3 gap-6 mb-8 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '0.5s' : '0s' }}>
+                            <div className="text-center">
+                                <div className="text-3xl font-bold text-[#25a86b] mb-1">+400%</div>
+                                <div className="text-sm text-gray-500">citas para Vitalis Clinic</div>
+                            </div>
                             <div className="text-center">
                                 <div className="text-3xl font-bold text-[#25a86b] mb-1">5+</div>
                                 <div className="text-sm text-gray-500">Años de Experiencia</div>
                             </div>
                             <div className="text-center">
-                                <div className="text-3xl font-bold text-[#25a86b] mb-1">100+</div>
-                                <div className="text-sm text-gray-500">Proyectos Exitosos</div>
-                            </div>
-                            <div className="text-center">
-                                <div className="text-3xl font-bold text-[#25a86b] mb-1">24/7</div>
-                                <div className="text-sm text-gray-500">Soporte Técnico</div>
+                                <div className="text-3xl font-bold text-[#25a86b] mb-1">&lt;24 h</div>
+                                <div className="text-sm text-gray-500">Tiempo de respuesta</div>
                             </div>
                         </div>
 

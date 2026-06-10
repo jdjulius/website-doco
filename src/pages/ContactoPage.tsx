@@ -67,7 +67,7 @@ const ContactoPage: React.FC = () => {
             const emailSent = await sendContactEmail(formData);
 
             if (emailSent) {
-                setSubmitMessage('¡Excelente! Tu mensaje ha sido enviado correctamente a info@dogmacode.com. Nos pondremos en contacto contigo pronto.');
+                setSubmitMessage('Recibimos tu mensaje. En menos de 24 horas un miembro del equipo se pondrá en contacto contigo para hablar sobre tu proyecto.');
                 setFormData({ nombre: '', email: '', telefono: '', tipoPlan: selectedPlan, mensaje: '' });
 
                 // Track successful form submission
@@ -99,58 +99,6 @@ const ContactoPage: React.FC = () => {
                 handleSubmit={handleSubmit}
             />
 
-            {/* Additional Info Section with modern design */}
-            <section className="py-20 bg-white relative overflow-hidden">
-                {/* Background decoration */}
-                <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-[#25a86b]/5 to-transparent rounded-full blur-3xl"></div>
-                <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-tr from-[#2f3240]/5 to-transparent rounded-full blur-3xl"></div>
-
-                <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-16">
-                        <h2 className="text-3xl md:text-4xl font-bold text-[#2f3240] mb-4">
-                            ¿Por qué elegirnos?
-                        </h2>
-                        <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                            Trabajamos con los más altos estándares de calidad para garantizar tu éxito
-                        </p>
-                    </div>
-
-                    <div className="grid md:grid-cols-3 gap-8">
-                        <div className="group text-center p-8 bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#25a86b]/20 transform hover:-translate-y-2">
-                            <div className="w-20 h-20 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                                <i className="fi fi-ss-clock text-white text-3xl"></i>
-                            </div>
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-4">Respuesta Rápida</h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                Respondemos a todos los mensajes en menos de 24 horas,
-                                porque entendemos que tu tiempo es valioso
-                            </p>
-                        </div>
-
-                        <div className="group text-center p-8 bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#25a86b]/20 transform hover:-translate-y-2">
-                            <div className="w-20 h-20 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                                <i className="fi fi-ss-users text-white text-3xl"></i>
-                            </div>
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-4">Consulta Gratuita</h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                La primera consulta sobre tu proyecto es completamente gratuita.
-                                Analizamos tus necesidades sin compromiso
-                            </p>
-                        </div>
-
-                        <div className="group text-center p-8 bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-[#25a86b]/20 transform hover:-translate-y-2">
-                            <div className="w-20 h-20 bg-gradient-to-br from-[#25a86b] to-[#1a8a54] rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                                <i className="fi fi-ss-rocket text-white text-3xl"></i>
-                            </div>
-                            <h3 className="text-2xl font-bold text-[#2f3240] mb-4">Inicio Inmediato</h3>
-                            <p className="text-gray-600 leading-relaxed">
-                                Podemos comenzar a trabajar en tu proyecto en menos de 48 horas.
-                                Agilidad sin comprometer la calidad
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </section>
 
 
         </main>

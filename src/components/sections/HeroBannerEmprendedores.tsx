@@ -38,20 +38,19 @@ const HeroBannerEmprendedores: React.FC = () => {
             <div className="text-center lg:text-left">
               <div className="mb-6 opacity-0 translate-y-8 animate-fadeInUp">
                 <span className="inline-block px-4 py-2 bg-white/20 text-white rounded-full text-sm font-medium backdrop-blur-sm">
-                  🚀 Especial para Emprendedores
+                  Primera presencia digital
                 </span>
               </div>
 
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight opacity-0 translate-y-8 animate-fadeInUp" style={{ animationDelay: '0.2s' }}>
-                Impulsa tu
+                Tu primera presencia
                 <span className="block text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-orange-400">
-                  Emprendimiento
+                  digital importa.
                 </span>
-                con Tecnología
               </h1>
 
               <p className="text-lg md:text-xl text-green-100 mb-8 max-w-2xl opacity-0 translate-y-8 animate-fadeInUp" style={{ animationDelay: '0.4s' }}>
-                Soluciones web especializadas para emprendedores que buscan destacar en el mercado digital con presupuestos inteligentes y resultados garantizados.
+                Te ayudamos a construirla bien desde el primer día, sin atajos. Una base sólida que no tendrás que rehacer en 6 meses.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start opacity-0 translate-y-8 animate-fadeInUp" style={{ animationDelay: '0.6s' }}>

@@ -1,60 +1,57 @@
-import React, { useState } from 'react';
+import React from 'react';
+import { useNavigate } from 'react-router-dom';
 
 // Import components
 import HeroSection from '../components/sections/HeroSection';
-import SobreNosotros from '../components/sections/SobreNosotros';
-import Beneficios from '../components/sections/Beneficios';
-import NuestroProceso from '../components/sections/NuestroProceso';
-import Partners from '../components/sections/Partners';
-import Tecnologias from '../components/sections/Tecnologias';
-import NuestroImpacto from '../components/sections/NuestroImpacto';
-import Servicios from '../components/sections/Servicios';
-import Planes from '../components/sections/Planes';
-import Portafolio from '../components/sections/Portafolio';
-import Contacto from '../components/sections/Contacto';
 import WhyWorkingWithUs from '../components/sections/WhyWorkingWithUs';
-import CaracteristicasPaginasWeb from '../components/sections/CaracteristicasPaginasWeb';
+import Planes from '../components/sections/Planes';
 import PortfolioShowcase from '../components/sections/PortfolioShowcase';
 
 interface HomeProps {
-    formData: {
-        nombre: string;
-        email: string;
-        telefono: string;
-        tipoPlan: string;
-        mensaje: string;
-    };
-    isSubmitting: boolean;
-    submitMessage: string;
     handlePlanSelection: (planName: string) => void;
-    handleFormSubmit: (e: React.FormEvent) => void;
-    handleInputChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => void;
 }
 
-const Home: React.FC<HomeProps> = ({
-    formData,
-    isSubmitting,
-    submitMessage,
-    handlePlanSelection,
-    handleFormSubmit,
-    handleInputChange
-}) => {
+const HomeCTA: React.FC = () => {
+    const navigate = useNavigate();
+    return (
+        <section className="py-20 bg-gradient-to-br from-gray-50 to-gray-100">
+            <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 className="text-4xl font-bold text-[#2f3240] mb-4">
+                    ¿Tienes un proyecto en mente?
+                </h2>
+                <p className="text-xl text-gray-600 mb-8">
+                    Hablemos. La primera conversación no tiene costo ni compromiso.
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button
+                        onClick={() => navigate('/contacto')}
+                        className="bg-[#25a86b] text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-[#1a8a54] hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300"
+                    >
+                        Iniciar mi proyecto
+                    </button>
+                    <a
+                        href="https://wa.me/50247507745"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="border-2 border-[#25a86b] text-[#25a86b] px-8 py-4 rounded-xl text-lg font-semibold hover:bg-[#25a86b] hover:text-white transition-all duration-300 flex items-center justify-center gap-2"
+                    >
+                        <i className="fi fi-brands-whatsapp"></i>
+                        Consulta por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    );
+};
+
+const Home: React.FC<HomeProps> = ({ handlePlanSelection }) => {
     return (
         <main>
             <HeroSection />
-            {/* <Beneficios /> */}
             <WhyWorkingWithUs />
-            <CaracteristicasPaginasWeb />
-            {/* <Servicios /> */}
             <Planes handlePlanSelection={handlePlanSelection} />
             <PortfolioShowcase />
-            <Contacto
-                formData={formData}
-                isSubmitting={isSubmitting}
-                submitMessage={submitMessage}
-                handleInputChange={handleInputChange}
-                handleSubmit={handleFormSubmit}
-            />
+            <HomeCTA />
         </main>
     );
 };

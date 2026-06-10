@@ -44,23 +44,23 @@ const MisionVision: React.FC = () => {
     const data = {
         mision: {
             title: "MISIÓN",
-            subtitle: "Transformamos Ideas en Realidad Digital",
-            description: "Creamos experiencias digitales extraordinarias que impulsan el crecimiento empresarial, combinando innovación tecnológica con diseño centrado en el usuario para generar resultados excepcionales.",
+            subtitle: "Sitios que funcionan como herramientas de negocio",
+            description: "Creamos sitios web que funcionan como herramientas de negocio, no como tarjetas de presentación. Cada proyecto empieza con una conversación honesta sobre objetivos y termina cuando los resultados son medibles.",
             image: "🎯",
             features: [
                 {
-                    title: "Innovación Constante",
-                    description: "Adoptamos las últimas tecnologías y metodologías para mantenernos a la vanguardia.",
-                    icon: "🚀"
+                    title: "Tecnología que no caduca",
+                    description: "Trabajamos con un stack moderno que escala con tu negocio — no construimos sitios que tendrás que rehacer en 2 años.",
+                    icon: "⚡"
                 },
                 {
-                    title: "Calidad Superior",
-                    description: "Cada línea de código y pixel de diseño refleja nuestro compromiso con la excelencia.",
-                    icon: "💎"
+                    title: "Dos rondas de revisión antes de publicar",
+                    description: "Cada proyecto pasa por revisión de diseño y pruebas funcionales antes de tocar código de producción.",
+                    icon: "✓"
                 },
                 {
-                    title: "Resultados Medibles",
-                    description: "Enfocamos nuestro trabajo en generar un impacto real y cuantificable.",
+                    title: "KPIs acordados antes de empezar",
+                    description: "Antes de empezar, acordamos contigo cómo se ve el éxito. Al cerrar, revisamos juntos si lo logramos.",
                     icon: "📊"
                 }
             ],

@@ -135,7 +135,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             onClick={() => handlePlanSelection('Plan Emprendedores')}
                             className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
-                            <span className="relative z-10">Elegir Web Emprendedor</span>
+                            <span className="relative z-10">Quiero este plan</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
@@ -148,7 +148,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             {/* Badge */}
                             <div className="inline-flex items-center px-3 py-1 rounded-full bg-gray-100 text-gray-600 text-sm font-medium mb-4">
                                 <span className="w-2 h-2 bg-gray-400 rounded-full mr-2"></span>
-                                Básico
+                                Crecimiento
                             </div>
 
                             <h3 className="text-2xl font-bold text-[#2f3240] mb-2 group-hover:text-[#25a86b] transition-colors duration-300">Web Starter</h3>
@@ -215,7 +215,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             onClick={() => handlePlanSelection('Web Starter')}
                             className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
-                            <span className="relative z-10">Elegir Web Starter</span>
+                            <span className="relative z-10">Empezar con este plan</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
@@ -303,7 +303,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             onClick={() => handlePlanSelection('Web Professional')}
                             className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
-                            <span className="relative z-10">Elegir Web Professional</span>
+                            <span className="relative z-10">Empezar con este plan</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
@@ -390,7 +390,7 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             onClick={() => handlePlanSelection('Web Enterprise')}
                             className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
-                            <span className="relative z-10">Elegir Web Enterprise</span>
+                            <span className="relative z-10">Empezar con este plan</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
@@ -478,10 +478,24 @@ const Planes: React.FC<PlanesProps> = ({ handlePlanSelection }) => {
                             onClick={() => handlePlanSelection('Web Ultimate')}
                             className="relative z-10 w-full bg-gradient-to-r from-[#25a86b] to-[#1fa876] text-white py-4 rounded-xl font-semibold hover:from-[#1fa876] hover:to-[#25a86b] transition-all duration-300 mt-auto hover:scale-105 shadow-lg hover:shadow-xl transform hover:-translate-y-1 group-hover:shadow-[#25a86b]/25"
                         >
-                            <span className="relative z-10">Elegir Web Ultimate</span>
+                            <span className="relative z-10">Empezar con este plan</span>
                             <div className="absolute inset-0 bg-white/20 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                         </button>
                     </div>
+                </div>
+
+                {/* CTA secundario */}
+                <div className={`text-center mt-12 transition-all duration-1000 ${isVisible ? 'animate-fade-in-up opacity-100' : 'opacity-0 translate-y-8'}`} style={{ animationDelay: isVisible ? '1s' : '0s' }}>
+                    <p className="text-gray-600 mb-4">Cada proyecto es diferente. Construimos el tuyo a la medida.</p>
+                    <a
+                        href="/planes"
+                        className="inline-flex items-center gap-2 border border-[#25a86b] text-[#25a86b] px-6 py-3 rounded-lg font-medium hover:bg-[#25a86b] hover:text-white transition-all duration-300"
+                    >
+                        Ver comparativa completa de planes
+                        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                        </svg>
+                    </a>
                 </div>
             </div>
         </section>

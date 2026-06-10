@@ -18,7 +18,7 @@ const PlanEmprendedores: React.FC = () => {
             <span className="block text-[#25a86b]">Emprendedores</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Diseñado específicamente para startups y emprendedores que necesitan una presencia digital profesional con presupuesto inteligente.
+            El punto de partida para negocios que están construyendo su presencia digital desde cero — con todo lo que necesitan y nada que sobre.
           </p>
         </div>
 
@@ -104,7 +104,7 @@ const PlanEmprendedores: React.FC = () => {
                   <div className="w-5 h-5 bg-[#25a86b] rounded-full flex items-center justify-center">
                     <span className="text-white text-xs">✓</span>
                   </div>
-                  <span className="text-gray-700">Hasta 5 páginas</span>
+                  <span className="text-gray-700">Hasta 3 páginas</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <div className="w-5 h-5 bg-[#25a86b] rounded-full flex items-center justify-center">
@@ -148,12 +148,19 @@ const PlanEmprendedores: React.FC = () => {
                 onClick={scrollToContact}
                 className="w-full bg-gradient-to-r from-[#25a86b] to-[#1a8a54] text-white py-4 rounded-xl font-semibold hover:from-[#1a8a54] hover:to-[#25a86b] transform hover:-translate-y-1 transition-all duration-300 shadow-lg hover:shadow-xl"
               >
-                Solicitar Plan Emprendedor
+                Empezar con este plan
               </button>
+
+              <div className="mt-5 p-4 bg-gray-50 rounded-xl border border-gray-100">
+                <p className="text-sm text-gray-600 text-center">
+                  <span className="font-medium text-[#25a86b]">Construimos tu sitio pensando en los próximos 2 años.</span>{' '}
+                  Cuando crezcas, actualizar es sencillo — solo pagas la diferencia y no pierdes lo que ya tienes.
+                </p>
+              </div>
 
               <div className="text-center mt-4">
                 <p className="text-sm text-gray-500">
-                  ¿Tienes dudas? <button onClick={scrollToContact} className="text-[#25a86b] hover:underline">Consulta gratuita</button>
+                  ¿Tienes dudas? <button onClick={scrollToContact} className="text-[#25a86b] hover:underline">La primera consulta es sin costo</button>
                 </p>
               </div>
             </div>

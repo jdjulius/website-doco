@@ -70,29 +70,25 @@ const ContactoBanner: React.FC = () => {
                     <div className="text-center">
 
 
-                        {/* Título principal más llamativo */}
+                        {/* Título principal */}
                         <h1 className="text-5xl md:text-7xl font-bold mb-8 leading-tight opacity-0 translate-y-8 animate-fadeInUp">
-                            <span className="text-white">¿Listo para dar el siguiente paso?</span>
-                            <br />
-                            <span className="text-[#25a86b]">Hablemos hoy.</span>
-                            <br />
+                            <span className="text-white">Hablemos.</span>
                         </h1>
 
-                        {/* Descripción más persuasiva */}
-                        <p className="text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto mb-12 leading-relaxed opacity-0 translate-y-8 animate-fadeInUp" style={{ animationDelay: '0.2s' }}>
-                            <span className="text-[#25a86b] font-semibold">Transforma visitantes en ventas</span>{' '}
-                            con un sitio web profesional para hacer crecer tu negocio.
+                        {/* Descripción */}
+                        <p className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-12 leading-relaxed opacity-0 translate-y-8 animate-fadeInUp" style={{ animationDelay: '0.2s' }}>
+                            Cuéntanos qué tienes en mente. Respondemos en menos de 24 horas con una propuesta o con preguntas — lo que necesite tu proyecto.
                         </p>
 
-                        {/* Botones de acción modernos */}
+                        {/* Botones de acción */}
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16 opacity-0 translate-y-8 animate-fadeInUp" style={{ animationDelay: '0.4s' }}>
                             <a
                                 href="#contacto"
                                 className="bg-[#25a86b] hover:bg-[#1a8a54] text-white font-semibold px-10 py-4 rounded-lg transition-all duration-300 cursor-pointer border-none focus:outline-none focus:ring-2 focus:ring-[#25a86b]/50 focus:ring-offset-2 focus:ring-offset-gray-900 transform hover:scale-105 hover:-translate-y-1 hover:shadow-lg hover:shadow-[#25a86b]/25"
                             >
                                 <span className="flex items-center">
-                                    <i className="fi fi-ss-rocket mr-3"></i>
-                                    Quiero mi sitio web ahora
+                                    <i className="fi fi-ss-paper-plane mr-3"></i>
+                                    Iniciar mi proyecto
                                 </span>
                             </a>
                             <a
@@ -103,7 +99,7 @@ const ContactoBanner: React.FC = () => {
                             >
                                 <span className="flex items-center">
                                     <i className="fi fi-brands-whatsapp mr-3"></i>
-                                    Consulta gratis por WhatsApp
+                                    Consulta por WhatsApp
                                 </span>
                             </a>
                         </div>

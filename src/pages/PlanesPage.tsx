@@ -301,10 +301,9 @@ const PlanesPage: React.FC = () => {
                             </p>
 
                             {/* Stats rápidas */}
-                            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+                            <div className="grid grid-cols-2 md:grid-cols-3 gap-8 max-w-3xl mx-auto">
                                 {[
-                                    { number: '4', label: 'Planes Disponibles' },
-                                    { number: '0', label: 'Costos Ocultos' },
+                                    { number: '5+', label: 'Años de experiencia' },
                                     { number: '24/7', label: 'Soporte Técnico' },
                                     { number: '99.9%', label: 'Uptime Garantizado' }
                                 ].map((stat, index) => (
@@ -323,6 +322,21 @@ const PlanesPage: React.FC = () => {
 
 
                         </div>
+                    </div>
+                </section>
+
+                {/* Sección "¿Necesitas algo diferente?" — antes de los planes */}
+                <section className="py-12 bg-white border-b border-gray-100">
+                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                        <p className="text-lg text-gray-600 mb-2">
+                            No existe el plan "universal". Por eso cada opción está diseñada para un tipo de proyecto distinto — con lo que necesita y sin lo que no.
+                        </p>
+                        <p className="text-base text-gray-500">
+                            Si ninguno encaja perfectamente,{' '}
+                            <button onClick={handleContactAction} className="text-[#25a86b] font-semibold hover:underline">
+                                diseñamos uno a tu medida.
+                            </button>
+                        </p>
                     </div>
                 </section>
 
@@ -480,17 +494,32 @@ const PlanesPage: React.FC = () => {
                         <div className="space-y-6">
                             <div className="bg-white rounded-lg shadow-md p-6">
                                 <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Qué incluye el hosting gratuito?</h3>
-                                <p className="text-gray-600">El hosting incluye certificado SSL, copias de seguridad automáticas, soporte técnico 24/7 y garantía de uptime del 99.9%.</p>
+                                <p className="text-gray-600">El hosting incluye certificado SSL, copias de seguridad automáticas, soporte técnico y garantía de uptime del 99.9%. A partir del segundo año aplica un costo de renovación anual — contáctanos para conocer el valor exacto.</p>
                             </div>
 
                             <div className="bg-white rounded-lg shadow-md p-6">
                                 <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Puedo cambiar de plan después?</h3>
-                                <p className="text-gray-600">Sí, puedes actualizar tu plan en cualquier momento. Solo pagas la diferencia y obtienes todas las características adicionales.</p>
+                                <p className="text-gray-600">Sí, puedes actualizar tu plan en cualquier momento. Solo pagas la diferencia y obtienes todas las características adicionales. Tu sitio y contenido se mantienen intactos.</p>
                             </div>
 
                             <div className="bg-white rounded-lg shadow-md p-6">
                                 <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Cuánto tiempo toma desarrollar mi sitio web?</h3>
-                                <p className="text-gray-600">El tiempo de desarrollo varía según el plan: Básico (5-7 días), Medio (10-14 días), Avanzado (15-21 días), Premium (21-30 días).</p>
+                                <p className="text-gray-600">El tiempo varía según el proyecto: planes de entrada (7–10 días hábiles), planes intermedios (10–15 días hábiles), planes avanzados (15–25 días hábiles). Siempre acordamos el plazo antes de empezar.</p>
+                            </div>
+
+                            <div className="bg-white rounded-lg shadow-md p-6">
+                                <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Qué necesito tener listo para empezar?</h3>
+                                <p className="text-gray-600">En la primera reunión te guiamos sobre qué información necesitamos. Lo básico: logo, colores de marca, textos del negocio y algunas imágenes. Si no tienes todo, podemos trabajar con lo que tengas.</p>
+                            </div>
+
+                            <div className="bg-white rounded-lg shadow-md p-6">
+                                <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Qué pasa si necesito cambios después del lanzamiento?</h3>
+                                <p className="text-gray-600">Cada plan incluye un período de soporte post-lanzamiento. Después de ese período, puedes contratar actualizaciones o mantenimiento según lo que necesites.</p>
+                            </div>
+
+                            <div className="bg-white rounded-lg shadow-md p-6">
+                                <h3 className="text-xl font-semibold text-[#2f3240] mb-3">¿Puedo pagar en cuotas?</h3>
+                                <p className="text-gray-600">Contáctanos para conocer las opciones de pago disponibles. Trabajamos con clientes en Guatemala y podemos adaptarnos a diferentes modalidades según el proyecto.</p>
                             </div>
 
                         </div>

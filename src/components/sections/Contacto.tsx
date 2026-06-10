@@ -118,13 +118,13 @@ const Contacto: React.FC<ContactoProps> = ({
 
                             <div>
                                 <label htmlFor="tipoPlan" className="block text-sm font-medium text-[#2f3240] mb-2">
-                                    Plan de Interés *
-                                </label>                                <select
+                                    ¿Qué tipo de proyecto tienes en mente?
+                                </label>
+                                <select
                                     id="tipoPlan"
                                     name="tipoPlan"
                                     value={formData.tipoPlan}
                                     onChange={handleInputChange}
-                                    required
                                     className={`w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#25a86b] focus:border-transparent transition-all appearance-none bg-white cursor-pointer ${!formData.tipoPlan ? 'text-gray-400' : 'text-gray-900'}`}
                                     style={{
                                         backgroundImage: `url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e")`,
@@ -133,13 +133,17 @@ const Contacto: React.FC<ContactoProps> = ({
                                         backgroundSize: '1.5em 1.5em'
                                     }}
                                 >
-                                    <option value="">Selecciona un plan</option>
-                                    <option value="Plan Emprendedores">Plan Emprendedores - $250</option>
-                                    <option value="Web Starter">Web Starter - $299</option>
-                                    <option value="Web Professional">Web Professional - $449</option>
-                                    <option value="Web Enterprise">Web Enterprise - $699 (Más Popular)</option>
-                                    <option value="Web Ultimate">Web Ultimate - $999</option>
-                                    <option value="Consulta Personalizada">Consulta Personalizada</option>
+                                    <option value="">Selecciona una opción</option>
+                                    <option value="Sitio informativo / corporativo">Sitio informativo / corporativo</option>
+                                    <option value="Tienda en línea">Tienda en línea</option>
+                                    <option value="Sistema o aplicación web">Sistema o aplicación web</option>
+                                    <option value="Plataforma educativa">Plataforma educativa</option>
+                                    <option value="Plan Emprendedores">Plan Emprendedores ($250)</option>
+                                    <option value="Web Starter">Web Starter ($299)</option>
+                                    <option value="Web Professional">Web Professional ($449)</option>
+                                    <option value="Web Enterprise">Web Enterprise ($699)</option>
+                                    <option value="Web Ultimate">Web Ultimate ($999)</option>
+                                    <option value="Todavía no estoy seguro">Todavía no estoy seguro</option>
                                 </select>
                             </div>
 
@@ -166,6 +170,10 @@ const Contacto: React.FC<ContactoProps> = ({
                             >
                                 {isSubmitting ? 'Enviando...' : 'Enviar Mensaje'}
                             </button>
+
+                            <p className="text-xs text-gray-400 text-center mt-2">
+                                Recibirás una confirmación por correo de inmediato. Nos pondremos en contacto en menos de 24 horas hábiles con los próximos pasos.
+                            </p>
 
                             <p className="text-sm text-gray-500 text-center">
                                 * Campos obligatorios.
@@ -282,10 +290,10 @@ const Contacto: React.FC<ContactoProps> = ({
                                 {/* Call to Action integrado con fondo verde */}
                                 <div className="bg-[#25a86b] p-6 rounded-lg text-center hover:bg-[#1a8a54] transform hover:scale-105 transition-all duration-300">
                                     <h4 className="text-xl font-bold text-white mb-4">
-                                        ¿Necesitas ayuda inmediata?
+                                        ¿Prefieres hablar directo?
                                     </h4>
                                     <p className="text-green-100 mb-6">
-                                        Nuestro equipo está listo para atenderte. ¡Contáctanos ahora mismo!
+                                        Escríbenos por WhatsApp cuando gustes. Respuesta típica en menos de 2 h en horario hábil.
                                     </p>
                                     <a
                                         href="https://wa.me/50247507745"

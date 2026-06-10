@@ -91,16 +91,7 @@ function AppContent() {
       <Routes>
         <Route
           path="/"
-          element={
-            <Home
-              formData={formData}
-              isSubmitting={isSubmitting}
-              submitMessage={submitMessage}
-              handlePlanSelection={handlePlanSelection}
-              handleFormSubmit={handleSubmit}
-              handleInputChange={handleInputChange}
-            />
-          }
+          element={<Home handlePlanSelection={handlePlanSelection} />}
         />
         <Route path="/nosotros" element={<NosotrosPage />} />
         <Route path="/tecnologia" element={<TecnologiaPage />} />
